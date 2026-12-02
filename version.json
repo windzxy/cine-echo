@@ -1,29 +1,29 @@
 {
-  "version": "1.4.0",
-  "buildNumber": 5,
+  "version": "1.5.0",
+  "buildNumber": 6,
   "releasedAt": "2026-12-02",
-  "title": "25 支真原声电影库（A2–C1 全梯度）+ 深度审核 7 项核心修复",
+  "title": "35 支真原声全景片库（新增 NASA 科普纪录专栏）+ 回原片直跳与 -3 秒重听",
   "notes": [
-    "100% 真人原声片库扩容至 25 支！新增 C1 突发新闻播报《活死人之夜》、奥斯卡追梦独白《一个明星的诞生》、《贝蒂娃娃灰姑娘》《大力水手》《恐怖小店》《福尔摩斯·华生》等 10 支新原声切片。",
-    "深度审核修复 Android 帧级精准跳转（SEEK_CLOSEST），单句 A-B 循环不再跳回前一句；新增时间轴防抖、跟读自动暂停与小屏长字幕零溢出。",
-    "语料闪卡升级 Anki 队列轮转（「还需巩固」移至队尾并显示出处片名），片库新增全局关键词搜索。",
-    "「我的」页新增词卡美/英音切换、默认精听语速偏好与一键清缓存二次确认保护。"
+    "100% 真人原声片库震撼扩容至 35 支！全新上线「科普纪录」专栏：新增 NASA 火星古海洋、海平面上升、韦伯太空望远镜、阿尔忒弥斯月球基地与阿波罗 11 号登月无线电原声等 10 支精选切片。",
+    "新增「语料 → 回原片重听」直跳闭环：在艾宾浩斯闪卡、表达库与仿写笔记中点击电影图标，一键回到原片语境精听。",
+    "影院播放新增「-3 秒一键回退重听」、Android 音频焦点与切后台自动暂停保护，以及通勤离线包「一键批量缓存」能力。",
+    "全新 CEFR 难度分色徽标（A2 翠绿 / B1 蔚蓝 / B2 鎏金 / C1 绯红），随时可在「我的 → 存储与缓存管理」安全释放空间。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "61AEF4BCB44F2DA0CB8EFD03EA904863EBBCF9DADBB11C483A36B96D662B460D",
-      "sizeBytes": 22330678
+      "sha256": "5C3E940D50428B9C4B050E5E6E1A887CC371C3CFC1F98CC78A2F769A88D1F542",
+      "sizeBytes": 22396518
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "A502F30A1610F53289729E0F9875968FBE8B25B06D079A113FF2214A6E4C41E4",
-      "sizeBytes": 19974504
+      "sha256": "F94338BA9C4790E7E34F4D86CD2AA491150B56CC2DD8C96F944043859A6B796B",
+      "sizeBytes": 20040340
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "BDDCAE9A5529D3DAB91A2742FDA20D75F67D2656C92CCD820AEA252470F7BA66",
-      "sizeBytes": 23763833
+      "sha256": "C5FAF653C09F544DB1695DA8802A6DCF5186FE513967A22DC814C0BD0E074347",
+      "sizeBytes": 23829673
     }
   }
 }

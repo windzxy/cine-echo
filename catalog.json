@@ -1,7 +1,7 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-02",
-  "description": "CineEcho 100% 真实原声云端动态片库（22 支云端切片 + 3 支内置 = 25 支电影原声，覆盖 A2–C1 全梯度）",
+  "description": "CineEcho 100% 真实原声云端动态片库（32 支云端切片 + 3 支内置 = 35 支电影/NASA 科普原声，覆盖 A2–C1 与五大题材）",
   "clips": [
     {
       "id": "charade_alpine_cafe",
@@ -2655,6 +2655,1109 @@
       "thumbnailAssetPath": "",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/night_dead_broadcast.jpg",
       "licenseAttribution": "Night of the Living Dead (1968) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_travel_moon",
+      "dayTag": "科普纪录 · 1.16 MB",
+      "titleZh": "NASA 科普 · 去月球要飞多久",
+      "titleEn": "NASA · How Long to the Moon",
+      "sceneTitle": "NASA 科学家问答 · 现代清晰科普美音",
+      "summaryZh": "NASA 官方公有领域科普原声：科学家用极度清晰自然的现代美音讲解飞往月球的时间与轨道省油策略，精学 it depends、just under 与 trajectories。",
+      "durationLabel": "00:38",
+      "level": "b1",
+      "category": "scienceDocumentary",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "ntm_1",
+          "startMs": 200,
+          "endMs": 6700,
+          "en": "So how long does it take to get from Earth to the Moon, to Mars, or to Jupiter?",
+          "zh": "那么从地球飞到月球、火星，或者木星，究竟需要多长时间呢？",
+          "linkingTip": "how long does it take to...（做某事要花多久）英语最实用提问句型！",
+          "clozeTarget": "how long does it take",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "how long does it take"
+          ]
+        },
+        {
+          "id": "ntm_2",
+          "startMs": 6750,
+          "endMs": 10200,
+          "en": "As with most things in life, the answer is: it depends.",
+          "zh": "就像生活中的大多数事情一样，答案是：看情况。",
+          "linkingTip": "As with most things in life（一如世间万事）；it depends（视情况而定）！",
+          "clozeTarget": "it depends",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "it depends"
+          ]
+        },
+        {
+          "id": "ntm_3",
+          "startMs": 10250,
+          "endMs": 17100,
+          "en": "During the Apollo program, when NASA sent humans to the Moon, those missions took several days to reach the Moon.",
+          "zh": "在阿波罗计划期间，当 NASA 送人类登月时，那些任务花了好几天才抵达月球。",
+          "linkingTip": "took several days to reach 清晰示范时间花费动词 take 的过去式用法。",
+          "clozeTarget": "several days to reach",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "missions"
+          ]
+        },
+        {
+          "id": "ntm_4",
+          "startMs": 17150,
+          "endMs": 24400,
+          "en": "The fastest of these was Apollo 8, which took just under three days to go from Earth orbit to orbit around the Moon.",
+          "zh": "其中最快的是阿波罗 8 号，从地球轨道飞抵绕月轨道花了不到三天时间。",
+          "linkingTip": "just under three days（略少于三天/不到三天），雅思托福图表高频表达！",
+          "clozeTarget": "just under three days",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "just under",
+            "orbit"
+          ]
+        },
+        {
+          "id": "ntm_5",
+          "startMs": 24600,
+          "endMs": 32000,
+          "en": "Now it's possible to save some fuel by flying different kinds of trajectories to the Moon that are shaped in such a way to save fuel.",
+          "zh": "如今可以通过飞不同种类的奔月轨道来节省燃料，这些轨道专门设计成省油的形状。",
+          "linkingTip": "trajectory /trəˈdʒektəri/（轨道/轨迹）；in such a way（以这样的方式）。",
+          "clozeTarget": "save some fuel",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "trajectories"
+          ]
+        },
+        {
+          "id": "ntm_6",
+          "startMs": 32100,
+          "endMs": 37800,
+          "en": "And those trajectories can take more time, potentially weeks or months, to reach the Moon, depending on how you do it.",
+          "zh": "而这些轨道会花更长时间，可能需要几周甚至几个月才能到达月球，取决于你采取的方式。",
+          "linkingTip": "potentially（潜在地/可能地）；depending on how you do it 实用收尾结构。",
+          "clozeTarget": "depending on",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "potentially",
+            "depending on"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ntm_1",
+          "clipId": "nasa_travel_moon",
+          "term": "just under",
+          "ipa": "/dʒʌst ˈʌndər/",
+          "pos": "phr.",
+          "meaningZh": "不到……；略少于……",
+          "collocationNote": "精准数字汇报利器：just under an hour（不到一小时）、just over（略超）。",
+          "exampleEn": "The flight from Shanghai to Tokyo took just under three hours.",
+          "exampleZh": "从上海飞东京花了不到三个小时。"
+        },
+        {
+          "id": "v_ntm_2",
+          "clipId": "nasa_travel_moon",
+          "term": "trajectory",
+          "ipa": "/trəˈdʒektəri/",
+          "pos": "n.",
+          "meaningZh": "轨道；弹道；发展轨迹",
+          "collocationNote": "既用于航天轨道，也常用于商业语境：career trajectory（职业轨迹）。",
+          "exampleEn": "Consistent daily listening completely changed my English trajectory.",
+          "exampleZh": "持之以恒的每日精听彻底改变了我学英语的成长轨迹。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "As with most things in life, the answer is: it depends on...",
+        "scenarioZh": "在面试或讨论中，用客观专业的方式回答一个没有单一标准答案的问题。",
+        "modelAnswer": "As with most things in life, how fast you become fluent depends on how consistently you practice."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_travel_moon.mp4",
+      "remoteSizeBytes": 1219584,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_travel_moon.jpg",
+      "licenseAttribution": "NASA / Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_sea_level_causes",
+      "dayTag": "科普纪录 · 1.67 MB",
+      "titleZh": "NASA 气候 · 海平面为何上升",
+      "titleEn": "NASA · Sea Level Rising",
+      "sceneTitle": "雅思托福级科普 · 热膨胀与冰盖融化",
+      "summaryZh": "NASA 气候科学家原声讲解（公有领域）：雅思/托福听力高频环保题材范本，精学 on global scales、thermal expansion、absorbed 与 meltwater。",
+      "durationLabel": "00:35",
+      "level": "b2",
+      "category": "scienceDocumentary",
+      "palette": "emeraldBench",
+      "lines": [
+        {
+          "id": "nsl_1",
+          "startMs": 200,
+          "endMs": 6700,
+          "en": "So on global scales, sea level is rising really because of our warming climate. There's two main factors causing sea level to change.",
+          "zh": "从全球尺度来看，海平面上升真正的原因是气候变暖。有两个主要因素导致海平面变化。",
+          "linkingTip": "on global scales（在全球尺度上）；two main factors（两大主要因素）。",
+          "clozeTarget": "two main factors",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "global scales",
+            "factors"
+          ]
+        },
+        {
+          "id": "nsl_2",
+          "startMs": 6850,
+          "endMs": 13200,
+          "en": "The first is what we call thermal expansion. So as more heat gets trapped by the atmosphere, a lot of that heat gets absorbed by the ocean.",
+          "zh": "第一个就是我们所说的热膨胀。随着更多热量被大气层锁住，其中很大一部分会被海洋吸收。",
+          "linkingTip": "get trapped / get absorbed 用 get + 过去分词表被动，极自然口语化！",
+          "clozeTarget": "thermal expansion",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "thermal expansion",
+            "absorbed"
+          ]
+        },
+        {
+          "id": "nsl_3",
+          "startMs": 13250,
+          "endMs": 20200,
+          "en": "When water warms, it actually expands and that causes sea level to go up. The other reason that sea level is rising is because of melting ice.",
+          "zh": "海水受热时会发生膨胀，进而导致海平面升高。海平面上升的另一个原因是冰雪融化。",
+          "linkingTip": "cause ... to go up（导致……上升）；melting ice（正在融化的冰）。",
+          "clozeTarget": "melting ice",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "expands"
+          ]
+        },
+        {
+          "id": "nsl_4",
+          "startMs": 20400,
+          "endMs": 28200,
+          "en": "So we have a lot of ice contained in the ice sheets, the Antarctic, Greenland ice sheets and different mountain regions. As the Earth warms, these regions are also warming.",
+          "zh": "大量冰储存于冰盖中，包括南极、格陵兰冰盖及各大山脉区域。地球变暖时，这些区域也在升温。",
+          "linkingTip": "contained in（蕴含/储存于……之中），学术英语极简后置定语！",
+          "clozeTarget": "ice sheets",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "ice sheets"
+          ]
+        },
+        {
+          "id": "nsl_5",
+          "startMs": 28400,
+          "endMs": 34700,
+          "en": "So what happens is this ice melts, and when it melts, that meltwater flows into the ocean. So again, this causes sea level to go up.",
+          "zh": "于是这些冰融化后，融水便汇入海洋，这同样促使海平面不断上升。",
+          "linkingTip": "So what happens is... 英语演讲解说因果关系的王牌衔接句！",
+          "clozeTarget": "flows into the ocean",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "what happens is"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nsl_1",
+          "clipId": "nasa_sea_level_causes",
+          "term": "thermal expansion",
+          "ipa": "/ˈθɜːrməl ɪkˈspænʃən/",
+          "pos": "n. phr.",
+          "meaningZh": "热膨胀（物体受热体积增大）",
+          "collocationNote": "雅思/托福物理与气候类高频术语：thermal（热的）+ expansion（膨胀）。",
+          "exampleEn": "Engineers leave small gaps on bridges to allow for thermal expansion.",
+          "exampleZh": "工程师在桥梁上留出伸缩缝以应对热胀冷缩。"
+        },
+        {
+          "id": "v_nsl_2",
+          "clipId": "nasa_sea_level_causes",
+          "term": "absorb",
+          "ipa": "/əbˈzɔːrb/",
+          "pos": "v.",
+          "meaningZh": "吸收（热量/液体/知识）",
+          "collocationNote": "比喻用法同样高频：absorb new vocabulary naturally（自然吸收新词）。",
+          "exampleEn": "Oceans absorb a massive share of the planet's excess heat.",
+          "exampleZh": "海洋吸收了地球上绝大部分多余的热量。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "There are two main factors causing ... The first is ..., and the other is ...",
+        "scenarioZh": "用清晰的两点结构，总结学好英语听力的两个核心因素。",
+        "modelAnswer": "There are two main factors driving listening progress: the first is real native audio, and the other is daily repetition."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_sea_level_causes.mp4",
+      "remoteSizeBytes": 1753677,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_sea_level_causes.jpg",
+      "licenseAttribution": "NASA / Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_sea_level_ocean",
+      "dayTag": "科普纪录 · 1.52 MB",
+      "titleZh": "NASA 海洋 · 海洋不是大浴缸",
+      "titleEn": "NASA · Ocean Dynamics",
+      "sceneTitle": "形象比喻科普 · 为什么各地海平面涨幅不同",
+      "summaryZh": "NASA 科学家生动科普原声（公有领域）：用“海洋不像浴缸一样均匀灌满”绝妙比喻解析洋流与冰盖重力，精学 regional scales、like a bathtub 与 distributed。",
+      "durationLabel": "00:32",
+      "level": "b2",
+      "category": "scienceDocumentary",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "nso_1",
+          "startMs": 200,
+          "endMs": 5500,
+          "en": "On regional scales, the rates of sea level rise can actually be quite different. The ocean doesn't fill like a bathtub.",
+          "zh": "在区域尺度上，海平面上升的速率其实差异很大。海洋并不是像浴缸那样均匀注满的。",
+          "linkingTip": "doesn't fill like a bathtub 顶级科普类比，一秒听懂复杂概念！",
+          "clozeTarget": "like a bathtub",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "regional scales",
+            "bathtub"
+          ]
+        },
+        {
+          "id": "nso_2",
+          "startMs": 5600,
+          "endMs": 12100,
+          "en": "Different parts of the ocean see more of an effect than others, depending on two main factors. The first of these is something we call ocean dynamics.",
+          "zh": "不同海域受到的影响有大有小，取决于两大主因。第一点就是我们称之为“海洋动力学”的因素。",
+          "linkingTip": "see more of an effect（承受更明显的影响），地道学术动词 see 用法！",
+          "clozeTarget": "ocean dynamics",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "ocean dynamics"
+          ]
+        },
+        {
+          "id": "nso_3",
+          "startMs": 12200,
+          "endMs": 22500,
+          "en": "So as the climate changes, there can be changes in our ocean circulation, the currents, and this actually changes how water is distributed and moved about the Earth.",
+          "zh": "气候变化会改变海洋环流也就是洋流，进而改变海水在全球的分布与流动方式。",
+          "linkingTip": "ocean circulation（海洋环流）；distributed /dɪˈstrɪbjuːtɪd/（分布/分配）。",
+          "clozeTarget": "water is distributed",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "circulation",
+            "distributed"
+          ]
+        },
+        {
+          "id": "nso_4",
+          "startMs": 22600,
+          "endMs": 31500,
+          "en": "The other reason that we see differences in the rates from one region to the next is something we call the ice sheet fingerprints.",
+          "zh": "不同区域涨幅存在差异的另一个原因，就是我们所说的“冰盖指纹效应”。",
+          "linkingTip": "from one region to the next（从一个地区到另一个地区），极优雅的对比表达！",
+          "clozeTarget": "from one region to the next",
+          "speaker": "NASA Scientist",
+          "highlightTerms": [
+            "fingerprints"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nso_1",
+          "clipId": "nasa_sea_level_ocean",
+          "term": "distribute",
+          "ipa": "/dɪˈstrɪbjuːt/",
+          "pos": "v.",
+          "meaningZh": "分布；分发；分配",
+          "collocationNote": "技术与商业超高频词：distributed systems（分布式系统）、evenly distributed。",
+          "exampleEn": "Ocean currents help distribute warm water across the globe.",
+          "exampleZh": "洋流帮助将温暖的海水输送并分布到全球各地。"
+        },
+        {
+          "id": "v_nso_2",
+          "clipId": "nasa_sea_level_ocean",
+          "term": "circulation",
+          "ipa": "/ˌsɜːrkjəˈleɪʃən/",
+          "pos": "n.",
+          "meaningZh": "循环；环流；流通",
+          "collocationNote": "搭配：blood circulation（血液循环）、air circulation（空气流通）。",
+          "exampleEn": "Open a window to improve air circulation in the study room.",
+          "exampleZh": "开扇窗改善一下书房的空气流通。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Different ... see more of an effect than others, depending on...",
+        "scenarioZh": "用科学清晰的表达，说明不同学习者进步速度不同的原因。",
+        "modelAnswer": "Different learners see faster listening gains than others, depending on how actively they shadow."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_sea_level_ocean.mp4",
+      "remoteSizeBytes": 1592551,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_sea_level_ocean.jpg",
+      "licenseAttribution": "NASA / Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_mars_ocean",
+      "dayTag": "科普纪录 · 1.27 MB",
+      "titleZh": "NASA 火星 · 远古海洋之谜",
+      "titleEn": "NASA · Mars' Ancient Ocean",
+      "sceneTitle": "星际探索纪录片 · 火星曾有海洋吗",
+      "summaryZh": "NASA 戈达德太空飞行中心原声纪录片（公有领域）：充满电影感的科幻级科普旁白与科学家访谈，精学 beneath、enigma、shaped by 与 indications。",
+      "durationLabel": "00:37",
+      "level": "b2",
+      "category": "scienceDocumentary",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "nmo_1",
+          "startMs": 100,
+          "endMs": 6900,
+          "en": "Beneath the thin atmosphere of Mars lies an enigma: a desert landscape shaped by flowing water.",
+          "zh": "在火星稀薄的大气层之下藏着一个谜团：一片曾被流动之水雕琢出的沙漠地貌。",
+          "linkingTip": "Beneath ... lies an enigma 倒装修辞！电影预告与高分写作神级句式！",
+          "clozeTarget": "shaped by flowing water",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "enigma",
+            "landscape"
+          ]
+        },
+        {
+          "id": "nmo_2",
+          "startMs": 7000,
+          "endMs": 15000,
+          "en": "In the distant past, Mars must have had a warmer, wetter climate, but scientists wonder: just how wet was ancient Mars?",
+          "zh": "在遥远的过去，火星必定曾拥有更温暖湿润的气候，但科学家们好奇：远古火星究竟有多湿润？",
+          "linkingTip": "must have had（当时必定曾有……）对过去事实的强烈推测情态动词！",
+          "clozeTarget": "in the distant past",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "distant past",
+            "must have had"
+          ]
+        },
+        {
+          "id": "nmo_3",
+          "startMs": 15100,
+          "endMs": 25300,
+          "en": "So in the ancient past, we have some indications that water was flowing on the surface, but how much water was there? Are we talking about oceans, small rivers, or a little rain?",
+          "zh": "在远古时期我们有迹象表明地表曾有水流，但水量究竟有多少？是汪洋大海、小溪，还是寥寥细雨？",
+          "linkingTip": "indications（迹象/线索）；Are we talking about... 极自然口语追问！",
+          "clozeTarget": "some indications",
+          "speaker": "Dr. Villanueva",
+          "highlightTerms": [
+            "indications"
+          ]
+        },
+        {
+          "id": "nmo_4",
+          "startMs": 29600,
+          "endMs": 37100,
+          "en": "A major question has been: how much water did Mars actually have when it was young, and how did it lose that water?",
+          "zh": "一个核心问题一直是：火星年轻时究竟拥有多少水，后来又是如何失去那些水的？",
+          "linkingTip": "A major question has been... 学术汇报引出核心议题的黄金开场！",
+          "clozeTarget": "major question",
+          "speaker": "Dr. Mumma",
+          "highlightTerms": [
+            "actually"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nmo_1",
+          "clipId": "nasa_mars_ocean",
+          "term": "enigma",
+          "ipa": "/ɪˈnɪɡmə/",
+          "pos": "n.",
+          "meaningZh": "谜团；难以捉摸的人或事",
+          "collocationNote": "比 mystery 更具文学与纪录片质感：remain an enigma（仍是个谜）。",
+          "exampleEn": "How ancient Mars lost its atmosphere remained an enigma for decades.",
+          "exampleZh": "远古火星如何失去大气层数十年来一直是个谜团。"
+        },
+        {
+          "id": "v_nmo_2",
+          "clipId": "nasa_mars_ocean",
+          "term": "indication",
+          "ipa": "/ˌɪndɪˈkeɪʃən/",
+          "pos": "n.",
+          "meaningZh": "迹象；指示；征兆",
+          "collocationNote": "高频搭配：clear indication（明显迹象）、early indications（早期迹象）。",
+          "exampleEn": "There is every indication that this new feature will help learners.",
+          "exampleZh": "种种迹象表明，这项新功能将极大帮助学习者。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Beneath ... lies ... / A major question has been...",
+        "scenarioZh": "模仿纪录片旁白，引出一个你一直很好奇的科学或技术问题。",
+        "modelAnswer": "Beneath every fluent speaker lies thousands of hours of listening — a major question has been how to make those hours enjoyable."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_mars_ocean.mp4",
+      "remoteSizeBytes": 1336936,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_mars_ocean.jpg",
+      "licenseAttribution": "NASA Goddard Space Flight Center / Public Domain",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_holiday_lights",
+      "dayTag": "科普纪录 · 2.05 MB",
+      "titleZh": "NASA 太空 · 俯瞰地球节日灯光",
+      "titleEn": "NASA · Holiday Lights",
+      "sceneTitle": "温暖太空纪录 · 从宇宙看人类灯火与能源",
+      "summaryZh": "NASA 卫星视觉科普原声（公有领域）：温暖迷人的旁白，带你从太空看人类节日的璀璨灯火，精学 give us cheer、energy usage、all aglow 与 big picture。",
+      "durationLabel": "00:36",
+      "level": "b1",
+      "category": "scienceDocumentary",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "nhl_1",
+          "startMs": 100,
+          "endMs": 8100,
+          "en": "When seen from the ground, holiday lights give us cheer and help us celebrate the season. But from space, over time, they can tell us something about both culture and energy usage.",
+          "zh": "从地面仰望，节日灯光带来欢愉与节庆气息；但若从太空长期俯瞰，它们却能揭示人类文化与能源消耗的秘密。",
+          "linkingTip": "over time（随着时间推移）；both ... and ... 平衡工整的纪录片解说。",
+          "clozeTarget": "energy usage",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "over time",
+            "energy usage"
+          ]
+        },
+        {
+          "id": "nhl_2",
+          "startMs": 12000,
+          "endMs": 20200,
+          "en": "Three years ago, a new satellite called Suomi NPP began to give us brilliant new views of the Earth by day and by night.",
+          "zh": "三年前，一颗名为 Suomi NPP 的新卫星开始为我们传回地球昼夜交替的璀璨新视角。",
+          "linkingTip": "by day and by night（无论白昼黑夜）；brilliant（绚丽夺目的）。",
+          "clozeTarget": "by day and by night",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "brilliant"
+          ]
+        },
+        {
+          "id": "nhl_3",
+          "startMs": 20250,
+          "endMs": 28300,
+          "en": "But as stunning as it is to see Earth all aglow, this is still just one composite image averaging observations over a period of months.",
+          "zh": "尽管看到灯火通明的地球令人惊叹，但这仍只是汇总数月观测数据合成的一张图像。",
+          "linkingTip": "as stunning as it is（尽管它如此惊艳）高级让步状语！all aglow（灯火通明）。",
+          "clozeTarget": "stunning as it is",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "stunning",
+            "composite"
+          ]
+        },
+        {
+          "id": "nhl_4",
+          "startMs": 28400,
+          "endMs": 36000,
+          "en": "Getting the big picture from space is always helpful, but we can learn even more seeing that picture change over time.",
+          "zh": "从太空纵览全局固然很有帮助，但观察这幅画面随时间演变能让我们学到更多。",
+          "linkingTip": "the big picture（大局/全貌）职场与战略讨论绝对核心短语！",
+          "clozeTarget": "the big picture",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "big picture"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nhl_1",
+          "clipId": "nasa_holiday_lights",
+          "term": "big picture",
+          "ipa": "/bɪɡ ˈpɪktʃər/",
+          "pos": "n. phr.",
+          "meaningZh": "大局；全局；整体画面",
+          "collocationNote": "外企沟通必背：step back and look at the big picture（退一步看大局）。",
+          "exampleEn": "Don't get stuck on one single word — focus on the big picture first.",
+          "exampleZh": "别死磕某一个生词——先把握整句话的大意。"
+        },
+        {
+          "id": "v_nhl_2",
+          "clipId": "nasa_holiday_lights",
+          "term": "stunning",
+          "ipa": "/ˈstʌnɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "令人惊叹的；美得令人震撼的",
+          "collocationNote": "形容风景、视觉设计或精彩表现：a stunning view / stunning visuals。",
+          "exampleEn": "The night view of the coastline from the airplane was truly stunning.",
+          "exampleZh": "从飞机上俯瞰海岸线的夜景真是震撼人心。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Getting the big picture is helpful, but we can learn even more by...",
+        "scenarioZh": "结合“先看大意再抠细节”的精听理念，造一句实用英文。",
+        "modelAnswer": "Getting the big picture on the first blind listen is helpful, and we learn even more by checking the script afterward."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_holiday_lights.mp4",
+      "remoteSizeBytes": 2149828,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_holiday_lights.jpg",
+      "licenseAttribution": "NASA / Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_holiday_suburbs",
+      "dayTag": "科普纪录 · 1.37 MB",
+      "titleZh": "NASA 访谈 · 郊区与城市夜光",
+      "titleEn": "NASA · Suburbs at Night",
+      "sceneTitle": "真实科学家访谈 · 自然语流与对比表达",
+      "summaryZh": "NASA 研究员真实访谈原声（公有领域）：沉浸训练自然非朗读式的美式访谈语流，精学 expecting to see、vibrant increase、single-family homes 与 shades of green。",
+      "durationLabel": "00:33",
+      "level": "b1",
+      "category": "scienceDocumentary",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "nhs_1",
+          "startMs": 100,
+          "endMs": 4200,
+          "en": "We were expecting to see a lot of stability in the nighttime lights.",
+          "zh": "我们原本以为夜间灯光数据会非常稳定。",
+          "linkingTip": "expecting to see（原本预期会看到……），数据分析与汇报高频开场！",
+          "clozeTarget": "expecting to see",
+          "speaker": "Dr. Román",
+          "highlightTerms": [
+            "stability"
+          ]
+        },
+        {
+          "id": "nhs_2",
+          "startMs": 4250,
+          "endMs": 12200,
+          "en": "And we were really surprised to see this really vibrant increase in activity during the holidays, particularly around areas in the suburbs.",
+          "zh": "但我们非常惊讶地看到假期期间活动量出现蓬勃增长，尤其是在郊区一带。",
+          "linkingTip": "vibrant（充满活力的/鲜明的）；particularly（尤其/特别是）。",
+          "clozeTarget": "vibrant increase",
+          "speaker": "Dr. Román",
+          "highlightTerms": [
+            "vibrant",
+            "suburbs"
+          ]
+        },
+        {
+          "id": "nhs_3",
+          "startMs": 12250,
+          "endMs": 20200,
+          "en": "You have a lot of single-family homes with a lot of yard space to put in lights.",
+          "zh": "郊区有很多独栋住宅，有着宽敞的院子可以装点彩灯。",
+          "linkingTip": "single-family homes（独栋住宅）；yard space（庭院空间）超地道美式生活词！",
+          "clozeTarget": "single-family homes",
+          "speaker": "Dr. Román",
+          "highlightTerms": [
+            "single-family homes"
+          ]
+        },
+        {
+          "id": "nhs_4",
+          "startMs": 20250,
+          "endMs": 32500,
+          "en": "Comparing the six weeks between Thanksgiving and New Years to the rest of the year, the team noticed large areas where night lights were 20, 30, even 50 percent brighter over the holidays, as shown here in shades of green.",
+          "zh": "将感恩节到新年这六周与全年其他时间对比后，团队发现大片区域的夜灯亮度暴增 20%、30% 甚至 50%，如图所示呈深浅不一的绿色。",
+          "linkingTip": "Comparing A to B（将 A 与 B 对比）；shades of green（深浅不一的绿色）。",
+          "clozeTarget": "the rest of the year",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "shades of"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nhs_1",
+          "clipId": "nasa_holiday_suburbs",
+          "term": "vibrant",
+          "ipa": "/ˈvaɪbrənt/",
+          "pos": "adj.",
+          "meaningZh": "充满生机的；鲜艳活跃的",
+          "collocationNote": "形容城市、社区或色彩：a vibrant community（充满活力的社区）。",
+          "exampleEn": "The night market turns the quiet harbor into a vibrant plaza.",
+          "exampleZh": "夜市把宁静的港湾变成了一座生机勃勃的广场。"
+        },
+        {
+          "id": "v_nhs_2",
+          "clipId": "nasa_holiday_suburbs",
+          "term": "stability",
+          "ipa": "/stəˈbɪləti/",
+          "pos": "n.",
+          "meaningZh": "稳定性；稳固",
+          "collocationNote": "科技与金融核心词：system stability（系统稳定性）、long-term stability。",
+          "exampleEn": "Automated tests protect long-term stability as the codebase grows.",
+          "exampleZh": "自动化测试能在代码库不断扩大时守住长期稳定性。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "We were expecting to see ..., and we were surprised to find ...",
+        "scenarioZh": "分享一次让你惊喜的观察发现或数据复盘结论。",
+        "modelAnswer": "I was expecting to feel tired after two weeks, and I was surprised to see how naturally my ears adapted."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_holiday_suburbs.mp4",
+      "remoteSizeBytes": 1440769,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_holiday_suburbs.jpg",
+      "licenseAttribution": "NASA / Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_jwst_stars",
+      "dayTag": "科普纪录 · C1 · 1.12 MB",
+      "titleZh": "NASA 韦伯 · 见证宇宙初亮",
+      "titleEn": "NASA · James Webb Telescope",
+      "sceneTitle": "高阶 C1 天文科普 · 红外线与百亿光年",
+      "summaryZh": "Science@NASA 官方原声科普（公有领域）：高含金量 C1 科技英语，精学 underway、infrared、billions of light years away 与 light up for the first time。",
+      "durationLabel": "00:34",
+      "level": "c1",
+      "category": "scienceDocumentary",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "njw_1",
+          "startMs": 100,
+          "endMs": 6600,
+          "en": "Assembly of the next great space observatory is now underway at NASA's Goddard Space Flight Center.",
+          "zh": "下一代伟大太空天文台的组装工作，目前正在 NASA 戈达德太空飞行中心紧锣密鼓地进行中。",
+          "linkingTip": "underway /ˌʌndərˈweɪ/（正在进行中），新闻与项目管理顶级高频词！",
+          "clozeTarget": "now underway",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "underway",
+            "observatory"
+          ]
+        },
+        {
+          "id": "njw_2",
+          "startMs": 6700,
+          "endMs": 16400,
+          "en": "JWST is an infrared telescope, which means it will sense the heat of stars and galaxies millions and even billions of light years away.",
+          "zh": "韦伯是一台红外望远镜，这意味着它能感知数百万乃至数十亿光年外恒星与星系的热辐射。",
+          "linkingTip": "which means（这意味着……）口语解释专业名词的神级定语从句！",
+          "clozeTarget": "sense the heat",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "infrared",
+            "galaxies"
+          ]
+        },
+        {
+          "id": "njw_3",
+          "startMs": 16500,
+          "endMs": 24500,
+          "en": "Eric Smith, JWST Program Director and Program Scientist at NASA Headquarters in Washington, D.C., says:",
+          "zh": "位于华盛顿特区 NASA 总部的韦伯项目主任兼首席科学家埃里克·史密斯表示：",
+          "linkingTip": "清晰掌握多层头衔与机构专有名词的英文连贯断句节奏。",
+          "clozeTarget": "NASA Headquarters",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "headquarters"
+          ]
+        },
+        {
+          "id": "njw_4",
+          "startMs": 24600,
+          "endMs": 33600,
+          "en": "\"It will show us the first stars and galaxies that formed in the early universe. We'll be able to watch the universe light up for the first time!\"",
+          "zh": "“它将向我们展示早期宇宙诞生的第一批恒星与星系。我们将亲眼见证宇宙第一次被点亮！”",
+          "linkingTip": "light up for the first time（首次亮起/被点亮），充满诗意的科学金句！",
+          "clozeTarget": "light up for the first time",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "light up"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_njw_1",
+          "clipId": "nasa_jwst_stars",
+          "term": "underway",
+          "ipa": "/ˌʌndərˈweɪ/",
+          "pos": "adj.",
+          "meaningZh": "正在进行中的；已经启动的",
+          "collocationNote": "替代 in progress 的高级新闻/职场词：Preparations are well underway.",
+          "exampleEn": "Construction of the new science museum is already underway.",
+          "exampleZh": "新科技馆的建设工程已经启动。"
+        },
+        {
+          "id": "v_njw_2",
+          "clipId": "nasa_jwst_stars",
+          "term": "infrared",
+          "ipa": "/ˌɪnfrəˈred/",
+          "pos": "adj. / n.",
+          "meaningZh": "红外线的；红外辐射",
+          "collocationNote": "前缀 infra-（在……之下）+ red，即红光之下的波段。",
+          "exampleEn": "Infrared cameras can reveal tiny heat leaks inside a building.",
+          "exampleZh": "红外摄像机能发现建筑物内部微小的热量泄漏。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "... is now underway, which means we will be able to ...",
+        "scenarioZh": "用简练专业的科技新闻语气，介绍一项正在推进中的项目或个人升级计划。",
+        "modelAnswer": "Our daily shadowing challenge is now underway, which means we will be able to understand fast dialogues effortlessly."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_jwst_stars.mp4",
+      "remoteSizeBytes": 1172445,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_jwst_stars.jpg",
+      "licenseAttribution": "Science@NASA / Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_jwst_exoplanets",
+      "dayTag": "科普纪录 · C1 · 1.04 MB",
+      "titleZh": "NASA 韦伯 · 呼吸系外行星大气",
+      "titleEn": "NASA · Alien Atmospheres",
+      "sceneTitle": "高阶 C1 学术表达 · 系外行星与光谱探测",
+      "summaryZh": "Science@NASA 进阶科普原声（公有领域）：托福/GRE 级绝佳精听片段，精学 in addition to、carry out、myriad of exoplanets 与 taking a deep breath。",
+      "durationLabel": "00:34",
+      "level": "c1",
+      "category": "scienceDocumentary",
+      "palette": "spotlightStage",
+      "lines": [
+        {
+          "id": "nje_1",
+          "startMs": 100,
+          "endMs": 11000,
+          "en": "In addition to showing us the universe's first fireworks, the world's largest infrared telescope will be a canny explorer of planets circling faraway stars.",
+          "zh": "除了向我们展示宇宙最初的“烟火”，这台世界最大红外望远镜还将化身精明的探险家，探索环绕遥远恒星的行星。",
+          "linkingTip": "In addition to + doing（除了……之外还）；circling faraway stars 精妙分词定语！",
+          "clozeTarget": "In addition to",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "in addition to",
+            "faraway"
+          ]
+        },
+        {
+          "id": "nje_2",
+          "startMs": 11100,
+          "endMs": 21200,
+          "en": "JWST will be able to carry out detailed, high-precision follow-up studies of the myriad of exoplanets other telescopes have been flushing out of hiding.",
+          "zh": "韦伯将能对其他望远镜陆续发掘出的海量系外行星开展精细、高精度的追踪研究。",
+          "linkingTip": "carry out（开展/执行）；myriad of（不计其数的）；flush out（发掘/逼出）。",
+          "clozeTarget": "carry out",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "carry out",
+            "myriad"
+          ]
+        },
+        {
+          "id": "nje_3",
+          "startMs": 21300,
+          "endMs": 28000,
+          "en": "Smith says: \"It will be like taking a deep breath of an alien planet's atmosphere.\"",
+          "zh": "史密斯说道：“这就像深深吸了一口外星行星的大气。”",
+          "linkingTip": "taking a deep breath of... 极富画面感的浪漫科学比喻！",
+          "clozeTarget": "taking a deep breath",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "atmosphere"
+          ]
+        },
+        {
+          "id": "nje_4",
+          "startMs": 28100,
+          "endMs": 33800,
+          "en": "The JWST telescope will be very good at observing and taking spectra of gas giant planets.",
+          "zh": "韦伯望远镜将非常擅长观测气态巨行星并采集它们的光谱数据。",
+          "linkingTip": "be good at observing（擅长观测）；spectra 是 spectrum（光谱）的复数！",
+          "clozeTarget": "gas giant planets",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "observing"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nje_1",
+          "clipId": "nasa_jwst_exoplanets",
+          "term": "myriad",
+          "ipa": "/ˈmɪriəd/",
+          "pos": "n. / adj.",
+          "meaningZh": "无数；海量；千千万万",
+          "collocationNote": "比 a lot of 高阶得多：a myriad of possibilities（无数种可能）。",
+          "exampleEn": "Real movies expose learners to a myriad of natural accents and idioms.",
+          "exampleZh": "真实电影让学习者接触到千变万化的地道口音与习语。"
+        },
+        {
+          "id": "v_nje_2",
+          "clipId": "nasa_jwst_exoplanets",
+          "term": "carry out",
+          "ipa": "/ˈkæri aʊt/",
+          "pos": "phr. v.",
+          "meaningZh": "执行；开展；实施（研究/任务/实验）",
+          "collocationNote": "学术与职场高频动词短语：carry out an audit / carry out research。",
+          "exampleEn": "The engineers carried out a deep code audit before shipping the update.",
+          "exampleZh": "工程师们在发布更新前开展了一次深度代码审核。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "In addition to ..., it will be able to carry out ...",
+        "scenarioZh": "介绍一款工具或一项技能除了核心功能外，还能帮你完成哪些高阶任务。",
+        "modelAnswer": "In addition to playing original film clips, CineEcho lets me carry out shadowing and dictation anywhere offline."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_jwst_exoplanets.mp4",
+      "remoteSizeBytes": 1086460,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_jwst_exoplanets.jpg",
+      "licenseAttribution": "Science@NASA / Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "apollo11_eagle_descent",
+      "dayTag": "科普纪录 · 966 KB",
+      "titleZh": "阿波罗 11 号 · 鹰号着陆静海",
+      "titleEn": "Apollo 11 · The Eagle (1969)",
+      "sceneTitle": "历史真实无线电原声 · 登月惊险倒计时",
+      "summaryZh": "1969 NASA 阿波罗 11 号历史纪实原声（仅 966 KB，公有领域）：亲耳聆听休斯顿地面控制与奥尔德林真实登月通话，精学 slow it down、keep up with 与 Roger, copy。",
+      "durationLabel": "00:41",
+      "level": "b2",
+      "category": "scienceDocumentary",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "ap_1",
+          "startMs": 300,
+          "endMs": 7000,
+          "en": "The Moon landing craft rocket engine fires to slow it down, and to place it on the pathway to the landing site in the Sea of Tranquility.",
+          "zh": "登月舱火箭引擎点火减速，将其送入飞往月球“静海”着陆点的航道。",
+          "linkingTip": "slow it down（使其减速）；Sea of Tranquility（宁静海/静海）。",
+          "clozeTarget": "slow it down",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "slow it down",
+            "tranquility"
+          ]
+        },
+        {
+          "id": "ap_2",
+          "startMs": 7100,
+          "endMs": 17200,
+          "en": "There is tension and caution as the Eagle flies lower. Warning lights blink on as the computer tries to keep up with the demand for control data, but the status remains \"Go!\"",
+          "zh": "随着鹰号不断降低高度，气氛紧绷而谨慎。计算机拼命跟上控制数据的运算需求，警示灯闪烁，但状态依然是“允许继续！”",
+          "linkingTip": "keep up with（跟上……的节奏/需求），高频职场与生活动词短语！",
+          "clozeTarget": "keep up with",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "keep up with",
+            "caution"
+          ]
+        },
+        {
+          "id": "ap_3",
+          "startMs": 17300,
+          "endMs": 26500,
+          "en": "Eagle, we've got you now. It's looking good. Over. — Roger. Copy.",
+          "zh": "鹰号，我们锁定你们的信号了，一切看着很棒，完毕。——收到，明白。",
+          "linkingTip": "Roger / Copy（收到/明白）真实航空航天无线电原声，燃到起鸡皮疙瘩！",
+          "clozeTarget": "looking good",
+          "speaker": "Houston & Buzz Aldrin",
+          "highlightTerms": [
+            "roger"
+          ]
+        },
+        {
+          "id": "ap_4",
+          "startMs": 29200,
+          "endMs": 40500,
+          "en": "Roger. You're a Go to continue powered descent. You're a Go to continue powered descent.",
+          "zh": "收到。批准继续动力下降。重复，批准继续动力下降。",
+          "linkingTip": "powered descent（动力下降）；You are a Go（批准放行/一切就绪）。",
+          "clozeTarget": "powered descent",
+          "speaker": "Houston CAPCOM",
+          "highlightTerms": [
+            "descent"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ap_1",
+          "clipId": "apollo11_eagle_descent",
+          "term": "keep up with",
+          "ipa": "/kiːp ʌp wɪð/",
+          "pos": "phr. v.",
+          "meaningZh": "跟上（进度、潮流、语速、需求）",
+          "collocationNote": "学英语与职场必备短语：keep up with native speed（跟上母语语速）。",
+          "exampleEn": "Slowing the clip to 0.85x helps beginners keep up with fast speech.",
+          "exampleZh": "把片段放慢到 0.85 倍速有助于新手跟上较快的语速。"
+        },
+        {
+          "id": "v_ap_2",
+          "clipId": "apollo11_eagle_descent",
+          "term": "tranquility",
+          "ipa": "/træŋˈkwɪləti/",
+          "pos": "n.",
+          "meaningZh": "宁静；安宁；静谧",
+          "collocationNote": "形容安静治愈的氛围：enjoy a moment of tranquility by the sea。",
+          "exampleEn": "Early morning brings a rare sense of tranquility to the city.",
+          "exampleZh": "清晨为这座城市带来一份难得的宁静。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "There is tension as ..., trying to keep up with ...",
+        "scenarioZh": "描述一次在紧张节奏下沉着应对、最终顺利过关的经历。",
+        "modelAnswer": "There was tension during the live demo as we tried to keep up with every question, yet every check stayed \"Go!\""
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/apollo11_eagle_descent.mp4",
+      "remoteSizeBytes": 989159,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/apollo11_eagle_descent.jpg",
+      "licenseAttribution": "The Eagle Has Landed: Flight of Apollo 11 (1969) · NASA Public Domain",
+      "isCustom": false
+    },
+    {
+      "id": "nasa_artemis_moonbase",
+      "dayTag": "科普纪录 · C1 · 1.86 MB",
+      "titleZh": "NASA 阿尔忒弥斯 · 人类首座月球基地",
+      "titleEn": "NASA · Artemis Moon Base",
+      "sceneTitle": "现代 NASA 史诗预告 · 重返月球迈向火星",
+      "summaryZh": "NASA 官方阿尔忒弥斯月球基地史诗预告原声（公有领域）：极具大片史诗感，精学 sustained presence、harsh terrain、lead the way 与 celestial body。",
+      "durationLabel": "00:45",
+      "level": "c1",
+      "category": "scienceDocumentary",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "nam_1",
+          "startMs": 200,
+          "endMs": 5200,
+          "en": "A golden age of lunar exploration has begun. Four brave explorers ready to ride the most powerful rocket NASA has ever launched.",
+          "zh": "月球探索的黄金时代已经开启。四位勇敢的探险家正准备搭乘 NASA 有史以来最强大的火箭。",
+          "linkingTip": "golden age（黄金时代）；has ever launched（迄今发射过的最……）。",
+          "clozeTarget": "lunar exploration",
+          "speaker": "NASA Launch Control",
+          "highlightTerms": [
+            "golden age",
+            "lunar"
+          ]
+        },
+        {
+          "id": "nam_2",
+          "startMs": 5300,
+          "endMs": 10500,
+          "en": "The near-impossible will become possible. And liftoff! The crew of Artemis II, now bound for the Moon.",
+          "zh": "近乎不可能的梦想将变为现实。点火升空！阿尔忒弥斯 2 号乘组正式奔赴月球。",
+          "linkingTip": "liftoff（火箭升空）；bound for（驶向/前往……），极富史诗感！",
+          "clozeTarget": "bound for the Moon",
+          "speaker": "NASA Launch Control",
+          "highlightTerms": [
+            "liftoff",
+            "bound for"
+          ]
+        },
+        {
+          "id": "nam_3",
+          "startMs": 10600,
+          "endMs": 24200,
+          "en": "As we build a sustained human presence at the lunar south pole — a land of extremes: harsh terrain, extreme cold, variable lighting.",
+          "zh": "我们将在月球南极建立长期人类驻留基地——一片充满极限挑战的土地：险峻地形、极度严寒与多变光照。",
+          "linkingTip": "sustained presence（持久驻留）；harsh terrain（险峻恶劣地形）高分 C1 搭配！",
+          "clozeTarget": "sustained human presence",
+          "speaker": "NASA Narration",
+          "highlightTerms": [
+            "sustained",
+            "harsh terrain"
+          ]
+        },
+        {
+          "id": "nam_4",
+          "startMs": 24300,
+          "endMs": 34600,
+          "en": "Rich with potential for scientific discovery and resources. Robotic missions will lead the way — scouting, testing, preparing.",
+          "zh": "这里蕴藏着丰富的科学发现与资源潜力。机器人任务将率先探路——侦察、测试、筹备。",
+          "linkingTip": "lead the way（率先引领/打头阵）；三连动名词 scouting, testing, preparing 气势磅礴！",
+          "clozeTarget": "lead the way",
+          "speaker": "NASA Narration",
+          "highlightTerms": [
+            "lead the way",
+            "scouting"
+          ]
+        },
+        {
+          "id": "nam_5",
+          "startMs": 34700,
+          "endMs": 44600,
+          "en": "Humans will follow. We will learn how to live and work on another celestial body.",
+          "zh": "人类随后跟进。我们将学会如何在另一颗天体上生活与工作。",
+          "linkingTip": "celestial body（天体/星球），天文学与科幻电影核心名词！",
+          "clozeTarget": "celestial body",
+          "speaker": "NASA Narration",
+          "highlightTerms": [
+            "celestial body"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nam_1",
+          "clipId": "nasa_artemis_moonbase",
+          "term": "bound for",
+          "ipa": "/baʊnd fɔːr/",
+          "pos": "adj. phr.",
+          "meaningZh": "前往……的；开往……的",
+          "collocationNote": "机场、车站与文学常用：a train bound for London（开往伦敦的列车）。",
+          "exampleEn": "Flight 802, now boarding at Gate 14, is bound for Vancouver.",
+          "exampleZh": "14 号登机口正在登机的 802 次航班即将飞往温哥华。"
+        },
+        {
+          "id": "v_nam_2",
+          "clipId": "nasa_artemis_moonbase",
+          "term": "lead the way",
+          "ipa": "/liːd ðə weɪ/",
+          "pos": "idiom",
+          "meaningZh": "带路；率先引领；树立典范",
+          "collocationNote": "商业与创新高频短语：lead the way in clean energy（引领清洁能源）。",
+          "exampleEn": "Open-source tools often lead the way in developer productivity.",
+          "exampleZh": "开源工具常常在提升开发者效率方面走在前沿。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "The near-impossible will become possible as we build ...",
+        "scenarioZh": "写一句鼓舞人心的英文宣言，描述一个靠持续积累就能实现的远大目标。",
+        "modelAnswer": "The near-impossible will become possible as we build a sustained habit of fifteen minutes of real listening every day."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nasa_artemis_moonbase.mp4",
+      "remoteSizeBytes": 1951054,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_artemis_moonbase.jpg",
+      "licenseAttribution": "NASA Artemis Official Trailer / Public Domain",
       "isCustom": false
     }
   ]
