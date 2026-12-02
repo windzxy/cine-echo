@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updatedAt": "2026-12-02",
   "clips": [
     {
@@ -6558,6 +6558,959 @@
       "thumbnailAssetPath": "",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/stem_nutrition_kids.jpg",
       "licenseAttribution": "STEMonstration: Nutrition (NASA ISS) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "elmo_maria_stretch",
+      "dayTag": "亲子百科 · 1.94 MB",
+      "titleZh": "芝麻街 · Elmo 惊喜登场讲故事",
+      "titleEn": "Elmo & Maria Read Stretch",
+      "sceneTitle": "A2 亲子互动启蒙 · 寻找红毛小伙伴",
+      "summaryZh": "芝麻街 Maria 与 Elmo 现场亲子互动原声（Public Domain）：语速温和、充满童趣，最适合小朋友和零基础家庭日常磨耳朵，精学 special friend、playing around 与 quick song。",
+      "durationLabel": "00:30",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "centralPerk",
+      "lines": [
+        {
+          "id": "ems_1",
+          "startMs": 300,
+          "endMs": 7500,
+          "en": "Now, I was going to meet a very special friend of mine from Sesame Street, but I have not seen him.",
+          "zh": "对了，我本来约了芝麻街的一位非常特别的好朋友见面，但我还没看到他。",
+          "linkingTip": "a very special friend of mine（我的一位特别好友），双重所有格超地道！",
+          "clozeTarget": "special friend of mine",
+          "speaker": "Maria",
+          "highlightTerms": [
+            "friend of mine"
+          ]
+        },
+        {
+          "id": "ems_2",
+          "startMs": 7600,
+          "endMs": 15100,
+          "en": "Anybody see him? He is red and he is always playing around Sesame Street.",
+          "zh": "有人看见他了吗？他浑身红彤彤的，总爱在芝麻街四处玩耍。",
+          "linkingTip": "playing around（四处嬉戏玩耍），亲子日常极常用动词短语。",
+          "clozeTarget": "always playing around",
+          "speaker": "Maria",
+          "highlightTerms": [
+            "play around"
+          ]
+        },
+        {
+          "id": "ems_3",
+          "startMs": 15200,
+          "endMs": 24200,
+          "en": "Hey, Maria! Hi, everybody! — Everybody, say hi, Elmo! — Hi, Elmo!",
+          "zh": "嘿，玛丽亚！大家好呀！——大家快跟艾摩打招呼！——嗨，艾摩！",
+          "linkingTip": "热情爽朗的打招呼语调，模仿 Elmo 上扬的句尾超有趣！",
+          "clozeTarget": "say hi, Elmo",
+          "speaker": "Elmo & Maria",
+          "highlightTerms": []
+        },
+        {
+          "id": "ems_4",
+          "startMs": 24300,
+          "endMs": 29800,
+          "en": "Hi! Oh, Maria, before we read, can Elmo sing a really quick song?",
+          "zh": "嗨！玛丽亚，在我们开始读绘本之前，艾摩可以先唱一首很快的小歌吗？",
+          "linkingTip": "before we read（在我们阅读之前）；a really quick song（一首简短轻快的歌）。",
+          "clozeTarget": "a really quick song",
+          "speaker": "Elmo",
+          "highlightTerms": [
+            "quick song"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ems_1",
+          "clipId": "elmo_maria_stretch",
+          "term": "friend of mine",
+          "ipa": "/frend ʌv maɪn/",
+          "pos": "n. phr.",
+          "meaningZh": "我的一位朋友（双重所有格）",
+          "collocationNote": "英语日常高频表达，比 one of my friends 更简短亲切。",
+          "exampleEn": "A good friend of mine taught me how to bake banana bread.",
+          "exampleZh": "我的一位好朋友教了我怎么做香蕉面包。"
+        },
+        {
+          "id": "v_ems_2",
+          "clipId": "elmo_maria_stretch",
+          "term": "play around",
+          "ipa": "/pleɪ əˈraʊnd/",
+          "pos": "v. phr.",
+          "meaningZh": "四处玩耍；闹着玩",
+          "collocationNote": "既可形容孩子玩闹，也可形容轻松尝试新工具（play around with）。",
+          "exampleEn": "The puppies love to play around in the sunny backyard.",
+          "exampleZh": "小狗们喜欢在阳光明媚的后院里四处玩耍。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Before we ..., can I ... a really quick ...?",
+        "scenarioZh": "用轻松礼貌的亲子/日常请求句型，在开始一件事之前提一个小建议。",
+        "modelAnswer": "Before we start dinner, can I tell you a really quick story from school?"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/elmo_maria_stretch.mp4",
+      "remoteSizeBytes": 2038684,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/elmo_maria_stretch.jpg",
+      "licenseAttribution": "Elmo & Maria Read Stretch (White House) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "sesame_just_one_you",
+      "dayTag": "亲子百科 · 2.80 MB",
+      "titleZh": "芝麻街 · 元气早安热身故事会",
+      "titleEn": "Sesame Street: Good Morning Warm-Up",
+      "sceneTitle": "A2 晨间互动英语 · 拉伸身体与唤醒大脑",
+      "summaryZh": "芝麻街霍珀商店店主 Alan 晨间绘本会原声（Public Domain）：极其清澈温和的美式发音，适合亲子早晨唤醒跟读，精学 work out、warm up 与 favorite story。",
+      "durationLabel": "00:41",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "emeraldBench",
+      "lines": [
+        {
+          "id": "sjy_1",
+          "startMs": 200,
+          "endMs": 9500,
+          "en": "Good morning, you guys. I am Alan, and I run Hooper’s Store on Sesame Street. Everybody say good morning, Alan!",
+          "zh": "大家早上好！我是艾伦，我在芝麻街经营霍珀小店。大家一起说“早上好，艾伦”！",
+          "linkingTip": "run a store（经营一家小店），run 的超高频日常熟词僻义！",
+          "clozeTarget": "run Hooper’s Store",
+          "speaker": "Alan Muraoka",
+          "highlightTerms": [
+            "run a store"
+          ]
+        },
+        {
+          "id": "sjy_2",
+          "startMs": 9600,
+          "endMs": 16200,
+          "en": "I heard the adults. Let us hear the kids now! One, two, three, good morning, Alan! — Good job, you guys, really good.",
+          "zh": "我听到大人们的声音啦，现在来听听小朋友的！一、二、三，早上好艾伦！——太棒了小伙伴们，真不错！",
+          "linkingTip": "Good job, you guys!（干得漂亮小伙伴们！），最暖心的美式日常夸奖。",
+          "clozeTarget": "Good job, you guys",
+          "speaker": "Alan & Kids",
+          "highlightTerms": [
+            "Good job"
+          ]
+        },
+        {
+          "id": "sjy_3",
+          "startMs": 16300,
+          "endMs": 30500,
+          "en": "This morning I am going to read you one of my favorite Sesame Street stories, okay? Are you guys just a little bit tired? You just woke up and had your breakfast?",
+          "zh": "今天早上我要给你们读一个我最喜欢的芝麻街故事，好吗？你们还有一点点困吗？刚起床吃完早饭对吧？",
+          "linkingTip": "just woke up（刚刚醒来）；had your breakfast（吃完早饭）。",
+          "clozeTarget": "just had your breakfast",
+          "speaker": "Alan Muraoka",
+          "highlightTerms": [
+            "wake up"
+          ]
+        },
+        {
+          "id": "sjy_4",
+          "startMs": 30600,
+          "endMs": 40800,
+          "en": "Let us all stand up. We are going to stretch our bodies, warm up our voices, and then warm up our minds, okay?",
+          "zh": "我们大家都站起来。先伸展身体，再开嗓热热声带，然后唤醒我们的小脑袋瓜，好不好？",
+          "linkingTip": "warm up（热身/预热），stretch our bodies（舒展身体），韵律感极佳！",
+          "clozeTarget": "warm up our minds",
+          "speaker": "Alan Muraoka",
+          "highlightTerms": [
+            "warm up",
+            "stretch"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_sjy_1",
+          "clipId": "sesame_just_one_you",
+          "term": "warm up",
+          "ipa": "/wɔːrm ʌp/",
+          "pos": "v. phr.",
+          "meaningZh": "热身；预热；活跃气氛",
+          "collocationNote": "运动前热身、唱歌前开嗓、上课前破冰都用 warm up！",
+          "exampleEn": "Let us listen to a short clip to warm up our ears.",
+          "exampleZh": "让我们先听一小段原声，给耳朵热热身。"
+        },
+        {
+          "id": "v_sjy_2",
+          "clipId": "sesame_just_one_you",
+          "term": "run a store",
+          "ipa": "/rʌn ə stɔːr/",
+          "pos": "v. phr.",
+          "meaningZh": "经营一家店铺（run = 经营/管理）",
+          "collocationNote": "高频一词多义：run a cafe / run a team / run a family business。",
+          "exampleEn": "Her grandparents have run a cozy bakery on this corner for decades.",
+          "exampleZh": "她的祖父母在这个街角经营一家温馨的面包店几十年了。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "First we are going to ..., and then we are going to ...",
+        "scenarioZh": "用温暖清晰的步骤表达，描述你早晨或周末的亲子/学习安排。",
+        "modelAnswer": "First we are going to stretch our bodies, and then we are going to read a fun storybook together."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/sesame_just_one_you.mp4",
+      "remoteSizeBytes": 2940668,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sesame_just_one_you.jpg",
+      "licenseAttribution": "2015 White House Easter Egg Roll Sesame Street · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "sesame_storytime_2016",
+      "dayTag": "亲子百科 · 2.43 MB",
+      "titleZh": "芝麻街 · 点名你的好朋友",
+      "titleEn": "Sesame Street Storytime Friends",
+      "sceneTitle": "A2 课堂互动英语 · 大声喊出角色名",
+      "summaryZh": "芝麻街 2016 故事舞台互动原声（Public Domain）：简短明快的日常问答，精学 all the way from、say hello to 与 shout it out。",
+      "durationLabel": "00:26",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "ss6_1",
+          "startMs": 100,
+          "endMs": 4200,
+          "en": "Hi, you guys. Can you guys say, \"Hello, Alan?\" — Hi, Alan!",
+          "zh": "嗨，小伙伴们！你们能跟我说“你好，艾伦”吗？——嗨，艾伦！",
+          "linkingTip": "you guys 是美式日常称呼大家（无论男女老少）最自然的说法。",
+          "clozeTarget": "Can you guys say",
+          "speaker": "Alan & Kids",
+          "highlightTerms": [
+            "you guys"
+          ]
+        },
+        {
+          "id": "ss6_2",
+          "startMs": 4300,
+          "endMs": 11800,
+          "en": "So I have come all the way from Sesame Street. I am the owner of Hooper’s Store, and I have a question for you guys.",
+          "zh": "我大老远从芝麻街赶过来。我是霍珀商店的店主，我有个问题想问问大家。",
+          "linkingTip": "all the way from（一路远道而来），旅行和自我介绍极高频词组！",
+          "clozeTarget": "all the way from",
+          "speaker": "Alan Muraoka",
+          "highlightTerms": [
+            "all the way from"
+          ]
+        },
+        {
+          "id": "ss6_3",
+          "startMs": 11900,
+          "endMs": 19400,
+          "en": "I have a lot of friends on Sesame Street who want to say hello to you today. Can you name some of those friends — just shout it out!",
+          "zh": "我在芝麻街有很多好朋友今天都想跟你们打招呼。你们能说出几个他们的名字吗——直接大声喊出来！",
+          "linkingTip": "shout it out 连续辅元连读（shout‿it‿out），意为“大声喊出来”。",
+          "clozeTarget": "just shout it out",
+          "speaker": "Alan Muraoka",
+          "highlightTerms": [
+            "shout it out"
+          ]
+        },
+        {
+          "id": "ss6_4",
+          "startMs": 19500,
+          "endMs": 26200,
+          "en": "Who? I heard Elmo! — Abby! — Abby?",
+          "zh": "谁呀？我听到艾摩了！——艾比！——艾比吗？",
+          "linkingTip": "简短欢快的互动回应，最适合模仿真实课堂的停顿与重音。",
+          "clozeTarget": "I heard Elmo",
+          "speaker": "Alan & Kids",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ss6_1",
+          "clipId": "sesame_storytime_2016",
+          "term": "all the way from",
+          "ipa": "/ɔːl ðə weɪ frɒm/",
+          "pos": "prep. phr.",
+          "meaningZh": "一路从……远道而来",
+          "collocationNote": "强调路途遥远或专程赶来，欢迎客人或分享旅途必用表达。",
+          "exampleEn": "Thank you for traveling all the way from Guangzhou to join us!",
+          "exampleZh": "感谢你一路从广州远道而来参加我们的活动！"
+        },
+        {
+          "id": "v_ss6_2",
+          "clipId": "sesame_storytime_2016",
+          "term": "shout it out",
+          "ipa": "/ʃaʊt ɪt aʊt/",
+          "pos": "v. phr.",
+          "meaningZh": "大声喊出来；痛快说出口",
+          "collocationNote": "课堂互动、猜谜游戏和亲子问答里的超级高频鼓劲短语。",
+          "exampleEn": "If you know the answer to this riddle, just shout it out!",
+          "exampleZh": "如果你知道这个谜语的答案，直接大声喊出来吧！"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I have come all the way from ..., and I have a question for you.",
+        "scenarioZh": "模仿主持人开场，向新认识的朋友做一个幽默热情的自我介绍。",
+        "modelAnswer": "I have come all the way from Chengdu, and I have a fun question for you about pandas."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/sesame_storytime_2016.mp4",
+      "remoteSizeBytes": 2544712,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sesame_storytime_2016.jpg",
+      "licenseAttribution": "Sesame Street at the 2016 Easter Egg Roll · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "sesame_perform_2014",
+      "dayTag": "亲子百科 · 0.93 MB",
+      "titleZh": "芝麻街 · 草坪欢唱迎宾曲",
+      "titleEn": "Sesame Street: Welcome Song",
+      "sceneTitle": "A2 亲子音乐英语 · 欢快问候与致谢",
+      "summaryZh": "芝麻街演员 Mando 现场吉他弹唱迎宾互动原声（Public Domain）：旋律轻快、句式温暖，精学 Are you happy / Me too 与 come what may。",
+      "durationLabel": "00:24",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "sp4_1",
+          "startMs": 200,
+          "endMs": 5600,
+          "en": "Welcome, everybody, to the White House. Welcome to the Easter Egg Roll.",
+          "zh": "欢迎大家来到白宫，欢迎参加复活节滚彩蛋派对！",
+          "linkingTip": "Welcome, everybody（欢迎大家），放慢语速清晰咬字。",
+          "clozeTarget": "Welcome, everybody",
+          "speaker": "Mando",
+          "highlightTerms": []
+        },
+        {
+          "id": "sp4_2",
+          "startMs": 5700,
+          "endMs": 10200,
+          "en": "Are you happy? — Yes! — Me too!",
+          "zh": "你们开心吗？——开心！——我也是！",
+          "linkingTip": "最经典 A2 亲子问答，三拍一问一答朗朗上口。",
+          "clozeTarget": "Are you happy",
+          "speaker": "Mando & Kids",
+          "highlightTerms": [
+            "Me too"
+          ]
+        },
+        {
+          "id": "sp4_3",
+          "startMs": 10300,
+          "endMs": 23600,
+          "en": "I want to say thank you, thank you just for coming. Thank you for the good things we will share, come what may.",
+          "zh": "我想说声谢谢，谢谢你们的到来；谢谢我们将要一起分享的美好时光，无论未来如何。",
+          "linkingTip": "come what may（无论发生什么/风雨无阻），极富诗意的英文习语！",
+          "clozeTarget": "thank you just for coming",
+          "speaker": "Mando",
+          "highlightTerms": [
+            "come what may"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_sp4_1",
+          "clipId": "sesame_perform_2014",
+          "term": "come what may",
+          "ipa": "/kʌm wɒt meɪ/",
+          "pos": "idiom",
+          "meaningZh": "无论发生什么；风雨无阻",
+          "collocationNote": "优雅简洁的经典习语，表达坚定陪伴或承诺。",
+          "exampleEn": "We will keep practicing ten minutes every day, come what may.",
+          "exampleZh": "无论发生什么，我们都会坚持每天精听十分钟。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Thank you just for ..., and for the good things we share.",
+        "scenarioZh": "向家人或朋友写一句简单温暖的英文感谢卡。",
+        "modelAnswer": "Thank you just for listening, and for all the laughs we share every weekend."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/sesame_perform_2014.mp4",
+      "remoteSizeBytes": 973906,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sesame_perform_2014.jpg",
+      "licenseAttribution": "2014 White House Easter Egg Roll Sesame Street · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "popeye_aladdin_1939",
+      "dayTag": "经典动画 · 1.51 MB",
+      "titleZh": "大力水手 · 阿拉丁与神灯（高清重制）",
+      "titleEn": "Popeye: Aladdin (1939 HD)",
+      "sceneTitle": "经典韵文动画 · 选角大冒险",
+      "summaryZh": "1939 年派拉蒙经典彩绘动画高清重制原声（Public Domain）：奥莉薇韵文写剧本选大力水手演阿拉丁，幽默生动，精学 decide who、handsome and smart 与 great for the part。",
+      "durationLabel": "00:30",
+      "level": "b1",
+      "category": "classicCartoon",
+      "palette": "spotlightStage",
+      "lines": [
+        {
+          "id": "pal_1",
+          "startMs": 500,
+          "endMs": 6500,
+          "en": "Gosh, but this story of mine should be great! I really do not know how the people can wait.",
+          "zh": "天哪，我写的这个故事肯定超精彩！真不知道观众们怎么等得及呢。",
+          "linkingTip": "Gosh!（天哪！温和可爱的美式感叹词）；great 与 wait 押韵！",
+          "clozeTarget": "story of mine should be great",
+          "speaker": "Olive Oyl",
+          "highlightTerms": [
+            "Gosh"
+          ]
+        },
+        {
+          "id": "pal_2",
+          "startMs": 9200,
+          "endMs": 16500,
+          "en": "I have to decide who the actors will be. I think I will make the heroine me!",
+          "zh": "我得决定让谁来当演员。我想女主角就由我自己来演吧！",
+          "linkingTip": "heroine（女主角），注意读音 /ˈheroʊɪn/，与 me 俏皮押韵。",
+          "clozeTarget": "decide who the actors will be",
+          "speaker": "Olive Oyl",
+          "highlightTerms": [
+            "heroine"
+          ]
+        },
+        {
+          "id": "pal_3",
+          "startMs": 18000,
+          "endMs": 29800,
+          "en": "The hero Aladdin is handsome and smart. Why, Popeye the Sailor is great for the part!",
+          "zh": "男主角阿拉丁英俊又机智。哎呀，大力水手演这个角色再合适不过啦！",
+          "linkingTip": "great for the part（非常适合这个角色），影视与职场夸人胜任都好用！",
+          "clozeTarget": "great for the part",
+          "speaker": "Olive Oyl",
+          "highlightTerms": [
+            "great for the part"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_pal_1",
+          "clipId": "popeye_aladdin_1939",
+          "term": "great for the part",
+          "ipa": "/ɡreɪt fɔːr ðə pɑːrt/",
+          "pos": "adj. phr.",
+          "meaningZh": "非常适合这个角色/职位",
+          "collocationNote": "part 在影视戏剧中指“角色”，如 play a part / audition for the part。",
+          "exampleEn": "With her warm voice, she is great for the part of the narrator.",
+          "exampleZh": "她声音如此温暖，非常适合担任旁白一角。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I have to decide who ... will be. ... is great for the part!",
+        "scenarioZh": "如果把你和朋友的故事拍成一部小短剧，你会把哪个角色交给谁来演？",
+        "modelAnswer": "I have to decide who our tour guide will be. Alex knows every café in town — he is great for the part!"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/popeye_aladdin_1939.mp4",
+      "remoteSizeBytes": 1583109,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/popeye_aladdin_1939.jpg",
+      "licenseAttribution": "Popeye the Sailor: Aladdin and His Wonderful Lamp (1939) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "jobrani_standup_special",
+      "dayTag": "名家演讲 · 0.88 MB",
+      "titleZh": "喜剧专场 · 23 年脱口秀追梦记",
+      "titleEn": "Maz Jobrani: Stand-Up Comedy",
+      "sceneTitle": "现代美式单口喜剧 · 《老友记》式快节奏口语",
+      "summaryZh": "著名喜剧演员马兹·乔布拉尼好莱坞喜剧俱乐部专场原声（CC BY 3.0）：零距离体验纯正现代美式喜剧口语节奏与幽默自嘲，精学 in the making 与 become a regular。",
+      "durationLabel": "00:22",
+      "level": "b1",
+      "category": "publicSpeaking",
+      "palette": "spotlightStage",
+      "lines": [
+        {
+          "id": "jst_1",
+          "startMs": 300,
+          "endMs": 8500,
+          "en": "Oh my gosh, you guys listen — I am so excited because this comedy special is about 23 years in the making.",
+          "zh": "天哪大家听我说——我太激动了，因为这场喜剧专场足足酝酿了 23 年之久！",
+          "linkingTip": "23 years in the making（历时 23 年酝酿打磨），美剧和纪录片超高频地道表达！",
+          "clozeTarget": "23 years in the making",
+          "speaker": "Maz Jobrani",
+          "highlightTerms": [
+            "in the making"
+          ]
+        },
+        {
+          "id": "jst_2",
+          "startMs": 8600,
+          "endMs": 16200,
+          "en": "I will tell you what I mean by that: 23 years ago is when I first came to the Comedy Store and became a regular,",
+          "zh": "我跟你们说说这是什么意思：23 年前我第一次来到喜剧商店俱乐部，并成了这里的常驻演员，",
+          "linkingTip": "become a regular（成为常客/常驻熟面孔），像《老友记》咖啡馆常客一样地道！",
+          "clozeTarget": "became a regular",
+          "speaker": "Maz Jobrani",
+          "highlightTerms": [
+            "a regular"
+          ]
+        },
+        {
+          "id": "jst_3",
+          "startMs": 16300,
+          "endMs": 22200,
+          "en": "and became a comedian, and disappointed my Iranian immigrant parents!",
+          "zh": "成了一名喜剧演员，并且成功让我的伊朗移民父母大失所望！",
+          "linkingTip": "先铺垫梦想再反转自嘲，经典美式脱口秀幽默三连击！",
+          "clozeTarget": "immigrant parents",
+          "speaker": "Maz Jobrani",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_jst_1",
+          "clipId": "jobrani_standup_special",
+          "term": "in the making",
+          "ipa": "/ɪn ðə ˈmeɪkɪŋ/",
+          "pos": "prep. phr.",
+          "meaningZh": "正在酝酿中；历时……打磨而成",
+          "collocationNote": "常搭配 years in the making（酝酿多年）或 a champion in the making（未来的冠军）。",
+          "exampleEn": "Their neighborhood coffee shop was five years in the making.",
+          "exampleZh": "他们那家社区咖啡馆足足筹备了五年。"
+        },
+        {
+          "id": "v_jst_2",
+          "clipId": "jobrani_standup_special",
+          "term": "a regular",
+          "ipa": "/ə ˈreɡjələr/",
+          "pos": "n.",
+          "meaningZh": "常客；老顾客；常驻成员",
+          "collocationNote": "咖啡馆、餐厅、健身房和剧集里超高频名词：I am a regular here.",
+          "exampleEn": "The barista already knows my order because I am a regular.",
+          "exampleZh": "咖啡师已经记得我要点什么了，因为我是这儿的常客。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I am so excited because ... is ... in the making.",
+        "scenarioZh": "分享一件你筹备或坚持了很久、终于迎来收获的小成就。",
+        "modelAnswer": "I am so excited because our family road trip is two years in the making."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/jobrani_standup_special.mp4",
+      "remoteSizeBytes": 918937,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/jobrani_standup_special.jpg",
+      "licenseAttribution": "Maz Jobrani Stand-Up Special · CC BY 3.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "the_divorcee_1930",
+      "dayTag": "好莱坞经典 · 0.95 MB",
+      "titleZh": "《离婚女人》· 出发纽约前打包拌嘴",
+      "titleEn": "The Divorcee (1930) · Packing Banter",
+      "sceneTitle": "奥斯卡最佳女主 · 日常出行与生活口语",
+      "summaryZh": "1930 年奥斯卡金像奖经典对白原声（Public Domain）：像极了美剧室友/伴侣出发前抢箱子、提醒带毛衣的真实生活斗嘴，精学 Let us get going、leave it out 与 make New York。",
+      "durationLabel": "00:31",
+      "level": "b1",
+      "category": "hollywoodClassic",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "div_1",
+          "startMs": 200,
+          "endMs": 9200,
+          "en": "Tom, come on up here and pack this thing. Let us get going! — I will be right up. — Hurry!",
+          "zh": "汤姆，快上来把这箱子收好，我们该出发啦！——我马上就上来！——快点呀！",
+          "linkingTip": "Let us get going（咱们出发吧）；I will be right up（我马上上来），日常神句！",
+          "clozeTarget": "I will be right up",
+          "speaker": "Jerry & Tom",
+          "highlightTerms": [
+            "get going",
+            "be right up"
+          ]
+        },
+        {
+          "id": "div_2",
+          "startMs": 9300,
+          "endMs": 19900,
+          "en": "Okay, I am gonna put some of these things in your bag, can I? — Say, Helen, I have everything packed but my sweater. May I put it in your bag?",
+          "zh": "好啦，我把这些东西塞一点进你包里，行吗？——喂，海伦，除了毛衣我都收拾好了，能放你包里吗？",
+          "linkingTip": "everything packed but my sweater（除了毛衣都打包好了），but = except！",
+          "clozeTarget": "everything packed but my sweater",
+          "speaker": "Friends",
+          "highlightTerms": [
+            "gonna"
+          ]
+        },
+        {
+          "id": "div_3",
+          "startMs": 20000,
+          "endMs": 26400,
+          "en": "You better leave it out. It is a long ride back, and it gets cold around midnight.",
+          "zh": "你最好别收进去。回程路远着呢，半夜前后会变冷的。",
+          "linkingTip": "leave it out（留在外头别收起来）；gets cold around midnight（午夜转凉）。",
+          "clozeTarget": "leave it out",
+          "speaker": "Helen",
+          "highlightTerms": [
+            "leave it out"
+          ]
+        },
+        {
+          "id": "div_4",
+          "startMs": 26500,
+          "endMs": 30800,
+          "en": "Oh, we will make New York by ten-thirty if we get started on time.",
+          "zh": "哦，要是我们准点出发，十点半就能赶到纽约。",
+          "linkingTip": "make New York by 10:30（在十点半前赶到纽约），make 表示“及时抵达”超地道！",
+          "clozeTarget": "get started on time",
+          "speaker": "Friend",
+          "highlightTerms": [
+            "make it by"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_div_1",
+          "clipId": "the_divorcee_1930",
+          "term": "be right up",
+          "ipa": "/bi raɪt ʌp/",
+          "pos": "v. phr.",
+          "meaningZh": "马上就上来（同系列：be right there / be right back）",
+          "collocationNote": "美剧日常高频三件套：I’ll be right there（马上到）/ right back（马上回来）/ right up（马上上来）。",
+          "exampleEn": "Wait two seconds, I will be right down with the keys!",
+          "exampleZh": "等我两秒钟，我拿着钥匙马上就下来！"
+        },
+        {
+          "id": "v_div_2",
+          "clipId": "the_divorcee_1930",
+          "term": "leave it out",
+          "ipa": "/liːv ɪt aʊt/",
+          "pos": "v. phr.",
+          "meaningZh": "把它留在外面（别收进去 / 别漏掉）",
+          "collocationNote": "旅行打包和做饭备料都常用，辅元连读 leave‿it‿out！",
+          "exampleEn": "Leave your umbrella out by the door — it might rain later.",
+          "exampleZh": "把雨伞留在门边吧，待会儿可能会下雨。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "You better leave ... out. It gets ... around ...",
+        "scenarioZh": "出发自驾游或露营前，提醒同行朋友留一件实用物品在手边。",
+        "modelAnswer": "You better leave your light jacket out. It gets breezy by the lake around sunset."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/the_divorcee_1930.mp4",
+      "remoteSizeBytes": 991669,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/the_divorcee_1930.jpg",
+      "licenseAttribution": "The Divorcee (1930) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "mclintock_comedy_1963",
+      "dayTag": "好莱坞经典 · 0.91 MB",
+      "titleZh": "《麦林托克》· 小镇邻里幽默寒暄",
+      "titleEn": "McLintock! (1963) · Town Banter",
+      "sceneTitle": "约翰·韦恩喜剧 · 调侃与熟人问候",
+      "summaryZh": "1963 年经典西部家庭喜剧原声（Public Domain）：轻松诙谐的小镇熟人闲聊与调侃，精学 milk of human kindness、in good health 与 contrary to。",
+      "durationLabel": "00:26",
+      "level": "b1",
+      "category": "hollywoodClassic",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "mcl_1",
+          "startMs": 300,
+          "endMs": 8000,
+          "en": "Wish I knew where I had seen his face before. He has just been around town a couple of years.",
+          "zh": "真想不起来以前在哪儿见过他这张脸。他在镇上也就待了那么一两年。",
+          "linkingTip": "Wish I knew（真希望我知道，口语省略 I）；a couple of years（一两年）。",
+          "clozeTarget": "seen his face before",
+          "speaker": "Drago & McLintock",
+          "highlightTerms": [
+            "a couple of"
+          ]
+        },
+        {
+          "id": "mcl_2",
+          "startMs": 8100,
+          "endMs": 12800,
+          "en": "Aw, you have no milk of human kindness!",
+          "zh": "得了吧，你可真是一点恻隐之心都没有！",
+          "linkingTip": "milk of human kindness（人性之善/恻隐之心），源自莎士比亚《麦克白》的经典幽默习语！",
+          "clozeTarget": "milk of human kindness",
+          "speaker": "McLintock",
+          "highlightTerms": [
+            "milk of human kindness"
+          ]
+        },
+        {
+          "id": "mcl_3",
+          "startMs": 12900,
+          "endMs": 18500,
+          "en": "Morning, Mr. McLintock! — Morning, Bunny. Well, I can see you are in good health.",
+          "zh": "早啊，麦林托克先生！——早，邦尼。哟，看得出来你身体挺硬朗嘛。",
+          "linkingTip": "in good health（身体健康硬朗），地道礼貌的熟人寒暄。",
+          "clozeTarget": "in good health",
+          "speaker": "Bunny & McLintock",
+          "highlightTerms": [
+            "in good health"
+          ]
+        },
+        {
+          "id": "mcl_4",
+          "startMs": 18600,
+          "endMs": 25500,
+          "en": "Never felt better, contrary to what you may hear!",
+          "zh": "感觉好极了，跟你可能听到的传闻恰恰相反！",
+          "linkingTip": "Never felt better!（状态好得不能再好！）；contrary to（与……相反）。",
+          "clozeTarget": "Never felt better",
+          "speaker": "Bunny",
+          "highlightTerms": [
+            "Never felt better",
+            "contrary to"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_mcl_1",
+          "clipId": "mclintock_comedy_1963",
+          "term": "Never felt better",
+          "ipa": "/ˈnevər felt ˈbetər/",
+          "pos": "idiom",
+          "meaningZh": "感觉棒极了；从未如此神清气爽",
+          "collocationNote": "别人问你 How are you feeling? 时的超级元气地道回答！",
+          "exampleEn": "How is your cold? — All gone! Never felt better.",
+          "exampleZh": "你感冒好了吗？——全好啦！感觉从未这么棒。"
+        },
+        {
+          "id": "v_mcl_2",
+          "clipId": "mclintock_comedy_1963",
+          "term": "contrary to",
+          "ipa": "/ˈkɒntreri tuː/",
+          "pos": "prep. phr.",
+          "meaningZh": "与……相反（如 contrary to popular belief）",
+          "collocationNote": "打破刻板印象或澄清误解时的核心高级短语。",
+          "exampleEn": "Contrary to popular belief, listening does not require memorizing thick dictionaries.",
+          "exampleZh": "与普遍看法相反，练好听力并不需要死背厚字典。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Never felt better, contrary to ...",
+        "scenarioZh": "写一句幽默回应朋友对你近况或工作状态的关心。",
+        "modelAnswer": "Never felt better, contrary to what my sleepy Monday face might suggest!"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/mclintock_comedy_1963.mp4",
+      "remoteSizeBytes": 955742,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/mclintock_comedy_1963.jpg",
+      "licenseAttribution": "McLintock! (1963) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "love_affair_1939",
+      "dayTag": "好莱坞经典 · 0.68 MB",
+      "titleZh": "《恋恋不忘》· 伦敦播音员八卦速递",
+      "titleEn": "Love Affair (1939) · London Radio",
+      "sceneTitle": "英式幽默广播 · 经典浪漫喜剧开篇",
+      "summaryZh": "1939 年奥斯卡六项提名浪漫喜剧原声（Public Domain）：伦敦老派英音播音员幽默调侃名流婚讯，精学 tidbit、by the way 与 rumored that。",
+      "durationLabel": "00:32",
+      "level": "b2",
+      "category": "hollywoodClassic",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "laf_1",
+          "startMs": 200,
+          "endMs": 6800,
+          "en": "Well, here we are, ladies and gentlemen. And a nice, crisp little tidbit has just come in.",
+          "zh": "好了各位女士先生，我们又见面了。刚刚收到一则新鲜爽口的小八卦。",
+          "linkingTip": "tidbit（趣闻/小八卦，英式亦作 titbit）；just come in（刚传进来）。",
+          "clozeTarget": "a nice, crisp little tidbit",
+          "speaker": "London Broadcaster",
+          "highlightTerms": [
+            "tidbit"
+          ]
+        },
+        {
+          "id": "laf_2",
+          "startMs": 6900,
+          "endMs": 11200,
+          "en": "Oh, by the way, I might mention, I am speaking from dear old London, as usual.",
+          "zh": "哦顺便提一句，我照例是在亲爱的老伦敦为大家播音。",
+          "linkingTip": "I might mention（我顺便提一句），极其儒雅的英式客套插入语！",
+          "clozeTarget": "speaking from dear old London",
+          "speaker": "London Broadcaster",
+          "highlightTerms": [
+            "by the way",
+            "as usual"
+          ]
+        },
+        {
+          "id": "laf_3",
+          "startMs": 11300,
+          "endMs": 22500,
+          "en": "Well, it is rumored that Michel Marnay sails for America tonight to enter into matrimony, at last, with one of America’s industrial nobility,",
+          "zh": "据说米歇尔·马奈今晚启航前往美国，终于要与美国工业界名门望族的一位千金步入婚姻殿堂，",
+          "linkingTip": "it is rumored that（据传闻……）；enter into matrimony（步入婚姻，幽默正式）。",
+          "clozeTarget": "it is rumored that",
+          "speaker": "London Broadcaster",
+          "highlightTerms": [
+            "it is rumored that"
+          ]
+        },
+        {
+          "id": "laf_4",
+          "startMs": 22600,
+          "endMs": 32000,
+          "en": "a Miss Lois Clarke — the rock and gravel heiress. Stone and sand, you know.",
+          "zh": "就是洛伊斯·克拉克小姐——砂石大王的女继承人。就是石头和沙子嘛，你懂的。",
+          "linkingTip": "Stone and sand, you know — 经典英式冷幽默收尾！",
+          "clozeTarget": "Stone and sand, you know",
+          "speaker": "London Broadcaster",
+          "highlightTerms": [
+            "heiress"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_laf_1",
+          "clipId": "love_affair_1939",
+          "term": "tidbit",
+          "ipa": "/ˈtɪdbɪt/",
+          "pos": "n.",
+          "meaningZh": "趣闻轶事；小道消息；美味小点",
+          "collocationNote": "新闻播客与聊天中指“有意思的一小条信息”（an interesting tidbit）。",
+          "exampleEn": "Our tour guide shared a fascinating tidbit about the old clock tower.",
+          "exampleZh": "导游分享了一则关于古老钟楼的迷人趣闻。"
+        },
+        {
+          "id": "v_laf_2",
+          "clipId": "love_affair_1939",
+          "term": "it is rumored that",
+          "ipa": "/ɪt ɪz ˈruːmərd ðæt/",
+          "pos": "clause",
+          "meaningZh": "据传；听说……",
+          "collocationNote": "英美媒体与日常闲聊引出小道消息的经典被动句型。",
+          "exampleEn": "It is rumored that the director is filming a sequel in Rome.",
+          "exampleZh": "据传导演正在罗马拍摄续集。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Oh, by the way, I might mention, a nice little tidbit just came in...",
+        "scenarioZh": "模仿英伦电台主播口吻，播报一条你身边有趣的新鲜事。",
+        "modelAnswer": "Oh, by the way, I might mention, a nice little tidbit just came in: our favorite bakery is launching matcha croissants tomorrow."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/love_affair_1939.mp4",
+      "remoteSizeBytes": 715442,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/love_affair_1939.jpg",
+      "licenseAttribution": "Love Affair (1939, Leo McCarey) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "sherlock_secret_weapon",
+      "dayTag": "好莱坞经典 · 1.29 MB",
+      "titleZh": "《福尔摩斯》· 藏在最显眼的地方",
+      "titleEn": "Sherlock Holmes: In Plain View",
+      "sceneTitle": "纯正英伦 RP · 最危险处最安全",
+      "summaryZh": "巴兹尔·拉斯伯恩版经典福尔摩斯原声（Public Domain）：教科书级英式 RP 发音演绎“灯下黑”推理名言，精学 untidy fellow、elementary nature 与 in plain view。",
+      "durationLabel": "00:41",
+      "level": "b2",
+      "category": "hollywoodClassic",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "ssw_1",
+          "startMs": 300,
+          "endMs": 10500,
+          "en": "Dr. Watson’s. A very untidy fellow. — And what are we going to do with these? — A problem of the most elementary nature, my dear Dr. Tobel.",
+          "zh": "华生医生的东西，他可真是个邋遢家伙。——那我们该怎么处理这些呢？——这是一个再基础不过的问题，我亲爱的托贝尔博士。",
+          "linkingTip": "most elementary nature（最基础简单的性质），纯正福尔摩斯英伦神韵！",
+          "clozeTarget": "most elementary nature",
+          "speaker": "Holmes & Dr. Tobel",
+          "highlightTerms": [
+            "elementary"
+          ]
+        },
+        {
+          "id": "ssw_2",
+          "startMs": 16200,
+          "endMs": 29500,
+          "en": "You are not going to keep them here? — I have always believed in the theory originally projected by Edgar Allan Poe, that the best place to hide anything is where everyone can see it.",
+          "zh": "你不会打算把它们就放在这儿吧？——我一向深信爱伦·坡最初提出的理论：藏东西最好的地方，就是每个人都能看见的地方。",
+          "linkingTip": "the best place to hide anything（藏东西的最佳去处），绝佳英语金句！",
+          "clozeTarget": "where everyone can see it",
+          "speaker": "Tobel & Holmes",
+          "highlightTerms": [
+            "believe in"
+          ]
+        },
+        {
+          "id": "ssw_3",
+          "startMs": 29600,
+          "endMs": 41200,
+          "en": "You will remember, no doubt, in Poe’s story The Purloined Letter, the missing paper in question was always in plain view.",
+          "zh": "你无疑还记得爱伦·坡的小说《失窃的信》，那份遗失的关键文件自始至终都摆在显而易见之处。",
+          "linkingTip": "in question（所讨论的/涉事的）；in plain view（显而易见/众目睽睽之下）！",
+          "clozeTarget": "always in plain view",
+          "speaker": "Holmes",
+          "highlightTerms": [
+            "in question",
+            "in plain view"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ssw_1",
+          "clipId": "sherlock_secret_weapon",
+          "term": "in plain view",
+          "ipa": "/ɪn pleɪn vjuː/",
+          "pos": "prep. phr.",
+          "meaningZh": "在显眼处；众目睽睽之下（同义：in plain sight）",
+          "collocationNote": "悬疑剧、新闻和日常找东西（如眼镜就在桌上）必用词组：hiding in plain sight/view！",
+          "exampleEn": "I looked for my keys for ten minutes, and they were in plain view on the table.",
+          "exampleZh": "我找了十分钟钥匙，结果它们就明晃晃地摆在桌子上。"
+        },
+        {
+          "id": "v_ssw_2",
+          "clipId": "sherlock_secret_weapon",
+          "term": "in question",
+          "ipa": "/ɪn ˈkwestʃən/",
+          "pos": "prep. phr.",
+          "meaningZh": "正在讨论中的；涉事的（置于名词后）",
+          "collocationNote": "英美正式与推理语境高频表达：the document in question / the day in question。",
+          "exampleEn": "The clue in question had been sitting inside the book the whole time.",
+          "exampleZh": "那条关键线索其实一直夹在书里。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I have always believed that the best place to ... is ..., in plain view.",
+        "scenarioZh": "写一句关于“最显眼的地方反而最容易被忽略”的趣味生活感悟。",
+        "modelAnswer": "I have always believed that the best English idioms are hiding in plain view inside everyday movie lines."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/sherlock_secret_weapon.mp4",
+      "remoteSizeBytes": 1350926,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sherlock_secret_weapon.jpg",
+      "licenseAttribution": "Sherlock Holmes and the Secret Weapon (1943) · Public Domain via Wikimedia Commons",
       "isCustom": false
     }
   ]
