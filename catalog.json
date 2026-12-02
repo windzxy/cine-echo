@@ -1,7 +1,6 @@
 {
-  "version": 7,
+  "version": 8,
   "updatedAt": "2026-12-02",
-  "description": "CineEcho 100% 真实原声云端动态片库（42 支云端切片 + 3 支内置 = 45 支全景原声，覆盖 A2–C1 与七大题材）",
   "clips": [
     {
       "id": "charade_alpine_cafe",
@@ -4771,6 +4770,1794 @@
       "thumbnailAssetPath": "",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/niosh_nurses_recovery.jpg",
       "licenseAttribution": "NIOSH Workplace Safety Training (CDC) · US Government Public Domain",
+      "isCustom": false
+    },
+    {
+      "id": "ai_explained_2min",
+      "dayTag": "科技创想 · 0.52 MB",
+      "titleZh": "2 分钟看懂人工智能（AI）",
+      "titleEn": "What Exactly Is AI?",
+      "sceneTitle": "前沿科技入门 · 清晰英音定义拆解",
+      "summaryZh": "现代人工智能核心概念原声科普（CC BY-SA 4.0）：语速适中、逻辑清晰，精学 engage in dialogue、be equipped with 与 step by step。",
+      "durationLabel": "00:34",
+      "level": "b1",
+      "category": "techInnovation",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "ai2_1",
+          "startMs": 300,
+          "endMs": 4100,
+          "en": "What exactly is artificial intelligence?",
+          "zh": "人工智能究竟是什么？",
+          "linkingTip": "What exactly 连读时 t 弱化，清晰重读 exactly 引导提问。",
+          "clozeTarget": "artificial intelligence",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "artificial intelligence"
+          ]
+        },
+        {
+          "id": "ai2_2",
+          "startMs": 4150,
+          "endMs": 10600,
+          "en": "We speak of AI when computer systems perform tasks that usually require human intelligence.",
+          "zh": "当计算机系统执行通常需要人类智慧的任务时，我们就称之为人工智能。",
+          "linkingTip": "speak of AI 辅元连读（speak‿of‿AI）；perform tasks（执行任务）。",
+          "clozeTarget": "perform tasks",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "perform tasks"
+          ]
+        },
+        {
+          "id": "ai2_3",
+          "startMs": 10650,
+          "endMs": 17300,
+          "en": "This includes, for example, recognising images, making decisions, or engaging in dialogue.",
+          "zh": "例如，这包括识别图像、做出决策，或者进行对话交流。",
+          "linkingTip": "engaging in dialogue（参与对话），三个动名词并列排比极适合跟读。",
+          "clozeTarget": "engaging in dialogue",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "engage in dialogue"
+          ]
+        },
+        {
+          "id": "ai2_4",
+          "startMs": 17350,
+          "endMs": 25400,
+          "en": "To do this, the AI systems must be equipped with knowledge and experience. This can be achieved in two ways:",
+          "zh": "为此，AI 系统必须具备知识与经验。这可以通过两种方式实现：",
+          "linkingTip": "be equipped with（配备/具备……），职场科技表达高频搭配。",
+          "clozeTarget": "equipped with knowledge",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "be equipped with"
+          ]
+        },
+        {
+          "id": "ai2_5",
+          "startMs": 26200,
+          "endMs": 34400,
+          "en": "you can programme each individual instruction, so that the machines solve the tasks step by step. This is comparable to a cooking recipe.",
+          "zh": "你可以为每一条独立指令编程，让机器一步步解决任务，这就像一份烹饪食谱。",
+          "linkingTip": "step by step（一步步地）；comparable to（类似于/可比作）。",
+          "clozeTarget": "comparable to a cooking recipe",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "comparable to"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ai2_1",
+          "clipId": "ai_explained_2min",
+          "term": "be equipped with",
+          "ipa": "/bi ɪˈkwɪpt wɪð/",
+          "pos": "v. phr.",
+          "meaningZh": "配备有；具备（某种能力/知识）",
+          "collocationNote": "科技与产品介绍核心词组，可接硬件设备也可接抽象技能。",
+          "exampleEn": "Modern drones are equipped with high-precision obstacle sensors.",
+          "exampleZh": "现代无人机配备了高精度避障传感器。"
+        },
+        {
+          "id": "v_ai2_2",
+          "clipId": "ai_explained_2min",
+          "term": "engage in dialogue",
+          "ipa": "/ɪnˈɡeɪdʒ ɪn ˈdaɪəlɒɡ/",
+          "pos": "v. phr.",
+          "meaningZh": "展开对话；进行深度交流",
+          "collocationNote": "比 talk 更正式地道，常用于 AI 交互、外交与团队沟通语境。",
+          "exampleEn": "Voice assistants can now engage in natural dialogue with users.",
+          "exampleZh": "语音助手如今能够与用户进行自然的对话。"
+        },
+        {
+          "id": "v_ai2_3",
+          "clipId": "ai_explained_2min",
+          "term": "comparable to",
+          "ipa": "/ˈkɒmpərəbəl tuː/",
+          "pos": "adj. phr.",
+          "meaningZh": "可与……相媲美；类似于",
+          "collocationNote": "做类比解释复杂概念时极好用的书面与演讲过渡表达。",
+          "exampleEn": "An algorithm is comparable to a step-by-step recipe.",
+          "exampleZh": "算法类似于一份循序渐进的食谱。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "This can be achieved in two ways: ...",
+        "scenarioZh": "用该逻辑框架解释你工作或学习中解决某个难题的两种思路。",
+        "modelAnswer": "Fluent listening can be achieved in two ways: intensive dictation and daily shadowing."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/ai_explained_2min.mp4",
+      "remoteSizeBytes": 542871,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/ai_explained_2min.jpg",
+      "licenseAttribution": "Artificial intelligence explained in 2 minutes · CC BY-SA 4.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "robots_outsmart_us",
+      "dayTag": "科技创想 · 1.33 MB",
+      "titleZh": "机器人会比人类更聪明吗？",
+      "titleEn": "Will Robots Outsmart Us?",
+      "sceneTitle": "欧洲高校公开课 · 机器人智能前沿",
+      "summaryZh": "荷兰大学机器人工程教授英语公开课原声（CC BY-SA 4.0）：锻炼非美式国际学术口音听力，精学 outsmart、replicate 与 strive to。",
+      "durationLabel": "00:39",
+      "level": "b2",
+      "category": "techInnovation",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "rob_1",
+          "startMs": 400,
+          "endMs": 10500,
+          "en": "New technologies emerge quickly, and movies show frightening scenarios in which robots are smarter than humans and are taking over control.",
+          "zh": "新技术层出不穷，电影里也描绘出令人恐惧的场景：机器人比人类更聪明，甚至接管了控制权。",
+          "linkingTip": "taking over control（接管控制权）；frightening scenarios（骇人情景）。",
+          "clozeTarget": "taking over control",
+          "speaker": "Professor",
+          "highlightTerms": [
+            "take over"
+          ]
+        },
+        {
+          "id": "rob_2",
+          "startMs": 10550,
+          "endMs": 16200,
+          "en": "Some movies even go a step further and predict that robots can replicate themselves.",
+          "zh": "有些电影甚至更进一步，预言机器人还能自我复制。",
+          "linkingTip": "go a step further（更进一步），议论文与演讲超高频过渡语。",
+          "clozeTarget": "go a step further",
+          "speaker": "Professor",
+          "highlightTerms": [
+            "go a step further",
+            "replicate"
+          ]
+        },
+        {
+          "id": "rob_3",
+          "startMs": 16600,
+          "endMs": 22100,
+          "en": "However, will this ever become reality? Will robots outsmart us?",
+          "zh": "然而，这一切真的会成为现实吗？机器人会比人类更聪明吗？",
+          "linkingTip": "outsmart us 辅元连读（outsmart‿us），outsmart 指在智谋上胜过。",
+          "clozeTarget": "outsmart us",
+          "speaker": "Professor",
+          "highlightTerms": [
+            "outsmart"
+          ]
+        },
+        {
+          "id": "rob_4",
+          "startMs": 22150,
+          "endMs": 28400,
+          "en": "As an applied mathematician and mechanical engineer, I am trying to answer this question.",
+          "zh": "作为一名应用数学家和机械工程师，我正试图回答这个问题。",
+          "linkingTip": "applied mathematician（应用数学家）；mechanical engineer（机械工程师）。",
+          "clozeTarget": "applied mathematician",
+          "speaker": "Professor",
+          "highlightTerms": []
+        },
+        {
+          "id": "rob_5",
+          "startMs": 28800,
+          "endMs": 39200,
+          "en": "Together with the team we work on recreating intelligence in robots. We strive to build robots that can learn, make decisions, and recognize environments.",
+          "zh": "我与团队一起致力于在机器人中重现智能。我们力求打造能够学习、做决策并识别环境的机器人。",
+          "linkingTip": "strive to do sth.（努力/力求做到），比 try 更具学术与使命感。",
+          "clozeTarget": "strive to build robots",
+          "speaker": "Professor",
+          "highlightTerms": [
+            "strive to"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_rob_1",
+          "clipId": "robots_outsmart_us",
+          "term": "outsmart",
+          "ipa": "/ˌaʊtˈsmɑːrt/",
+          "pos": "v.",
+          "meaningZh": "在智力上胜过；智取",
+          "collocationNote": "前缀 out- 表示“超过、胜过”，如 outperform / outgrow / outlive。",
+          "exampleEn": "Chess engines can now easily outsmart world champions.",
+          "exampleZh": "国际象棋引擎如今可以轻松在棋艺上击败世界冠军。"
+        },
+        {
+          "id": "v_rob_2",
+          "clipId": "robots_outsmart_us",
+          "term": "go a step further",
+          "ipa": "/ɡoʊ ə step ˈfɜːrðər/",
+          "pos": "v. phr.",
+          "meaningZh": "更进一步；深入推进",
+          "collocationNote": "用于层层递进展开观点，雅思托福口语写作提分金句。",
+          "exampleEn": "Our next release will go a step further by adding offline AI feedback.",
+          "exampleZh": "我们的下一个版本将更进一步，加入离线智能反馈。"
+        },
+        {
+          "id": "v_rob_3",
+          "clipId": "robots_outsmart_us",
+          "term": "strive to",
+          "ipa": "/straɪv tuː/",
+          "pos": "v. phr.",
+          "meaningZh": "力求；不懈努力去做",
+          "collocationNote": "正式高阶动词短语，表达长期愿景与专业追求。",
+          "exampleEn": "We strive to make authentic English accessible to every learner.",
+          "exampleZh": "我们力求让每位学习者都能触手可及地道原声英语。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "We strive to build ... that can ...",
+        "scenarioZh": "用 strive to 描述你在团队或个人项目中力求打造的作品或目标。",
+        "modelAnswer": "We strive to build tools that can simplify complex daily workflows."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/robots_outsmart_us.mp4",
+      "remoteSizeBytes": 1391717,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/robots_outsmart_us.jpg",
+      "licenseAttribution": "Will robots outsmart us (University of the Netherlands) · CC BY-SA 4.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "quantum_future",
+      "dayTag": "科技创想 · 0.39 MB",
+      "titleZh": "IBM 研究院 · 量子计算时代",
+      "titleEn": "The Future of Quantum Computing",
+      "sceneTitle": "高阶科技峰会 · 商务与前沿研判",
+      "summaryZh": "IBM 研究院负责人 Dario Gil 量子计算主题演讲开场原声（CC BY 3.0）：高阶科技与商业表达范本，精学 serve as、emerging era 与 implications for。",
+      "durationLabel": "00:25",
+      "level": "c1",
+      "category": "techInnovation",
+      "palette": "spotlightStage",
+      "lines": [
+        {
+          "id": "qnt_1",
+          "startMs": 100,
+          "endMs": 7100,
+          "en": "Hello, I am Dario Gil and I am speaking with you from the Yorktown Heights Research Laboratory.",
+          "zh": "大家好，我是达里奥·吉尔，此刻正在约克敦高地研究实验室与大家连线。",
+          "linkingTip": "speaking with you 相比 talking to you 显得更平等礼貌，适合商务开场。",
+          "clozeTarget": "Research Laboratory",
+          "speaker": "Dario Gil",
+          "highlightTerms": []
+        },
+        {
+          "id": "qnt_2",
+          "startMs": 7150,
+          "endMs": 11000,
+          "en": "It serves as the headquarters of IBM Research.",
+          "zh": "这里是 IBM 研究院的总部所在地。",
+          "linkingTip": "serve as（作为/充当），替代 is 瞬间提升正式表达质感。",
+          "clozeTarget": "serves as the headquarters",
+          "speaker": "Dario Gil",
+          "highlightTerms": [
+            "serve as"
+          ]
+        },
+        {
+          "id": "qnt_3",
+          "startMs": 11050,
+          "endMs": 17900,
+          "en": "And today it is a great pleasure for me to share with you a perspective of the quantum computing era that is emerging,",
+          "zh": "今天我非常荣幸能与大家分享我对正在兴起的量子计算时代的一点观察，",
+          "linkingTip": "share with you a perspective（分享一个视角）；emerging（新兴的/崭露头角的）。",
+          "clozeTarget": "era that is emerging",
+          "speaker": "Dario Gil",
+          "highlightTerms": [
+            "emerging"
+          ]
+        },
+        {
+          "id": "qnt_4",
+          "startMs": 17950,
+          "endMs": 24700,
+          "en": "and the implications that it will have for science, for discovery, and for business at large.",
+          "zh": "以及它将给科学、探索发现和整个商业界带来的深远影响。",
+          "linkingTip": "implications for（对……的深远影响）；at large（整体而言/整个社会）。",
+          "clozeTarget": "business at large",
+          "speaker": "Dario Gil",
+          "highlightTerms": [
+            "implications for",
+            "at large"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_qnt_1",
+          "clipId": "quantum_future",
+          "term": "serve as",
+          "ipa": "/sɜːrv æz/",
+          "pos": "v. phr.",
+          "meaningZh": "充当；作为……使用",
+          "collocationNote": "科技、建筑与职场履历中极常用的高频高阶动词词组。",
+          "exampleEn": "This notebook serves as my daily vocabulary journal.",
+          "exampleZh": "这本笔记本充当我的每日词汇手账。"
+        },
+        {
+          "id": "v_qnt_2",
+          "clipId": "quantum_future",
+          "term": "implications for",
+          "ipa": "/ˌɪmplɪˈkeɪʃənz fɔːr/",
+          "pos": "n. phr.",
+          "meaningZh": "对……的深远影响/潜在含义",
+          "collocationNote": "常用于科技趋势、政策分析与商业汇报（have profound implications for）。",
+          "exampleEn": "Breakthroughs in battery chemistry have huge implications for aviation.",
+          "exampleZh": "电池化学的突破对航空业具有巨大影响。"
+        },
+        {
+          "id": "v_qnt_3",
+          "clipId": "quantum_future",
+          "term": "at large",
+          "ipa": "/æt lɑːrdʒ/",
+          "pos": "adv. phr.",
+          "meaningZh": "整体上；广泛地（如 society at large）",
+          "collocationNote": "置于名词之后修饰整体范围，如 business at large / the public at large。",
+          "exampleEn": "Open science benefits society at large, not just universities.",
+          "exampleZh": "开放科学造福整个社会，而不仅仅是大学。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "It is a great pleasure to share a perspective on ..., and the implications it has for ...",
+        "scenarioZh": "用高管级开场句式介绍一项你关注的技术或行业趋势。",
+        "modelAnswer": "It is a great pleasure to share a perspective on open-source AI and the implications it has for education at large."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/quantum_future.mp4",
+      "remoteSizeBytes": 411569,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/quantum_future.jpg",
+      "licenseAttribution": "What's Next – The Future of Quantum Computing · CC BY 3.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "aluminum_can_design",
+      "dayTag": "科技创想 · 0.90 MB",
+      "titleZh": "易拉罐的绝妙工业设计",
+      "titleEn": "Design of the Aluminum Can",
+      "sceneTitle": "硬核工程美学 · 为什么是圆柱体？",
+      "summaryZh": "知名工程科普博主 Engineerguy 教授经典原声（CC BY 3.0）：将几何、压强与制造工程讲得引人入勝，精学 overlook、superb 与 uniformly。",
+      "durationLabel": "00:37",
+      "level": "b2",
+      "category": "techInnovation",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "can_1",
+          "startMs": 200,
+          "endMs": 10800,
+          "en": "Every year nearly a half trillion of these cans are manufactured — that is about 15,000 per second — so many that we overlook the can’s superb engineering.",
+          "zh": "每年全球生产近五千亿个这样的易拉罐——大约每秒一万五千个——如此常见，以至于我们忽略了它绝妙的工程设计。",
+          "linkingTip": "so many that we overlook（如此之多以致忽略），经典因果表达。",
+          "clozeTarget": "overlook the superb engineering",
+          "speaker": "Bill Hammack",
+          "highlightTerms": [
+            "overlook",
+            "superb"
+          ]
+        },
+        {
+          "id": "can_2",
+          "startMs": 10850,
+          "endMs": 16300,
+          "en": "Let us start with why the can is shaped like it is. Why a cylinder?",
+          "zh": "让我们先从易拉罐为什么是这个形状说起：为什么是圆柱体？",
+          "linkingTip": "shaped like it is（呈现在这个样子），地道口语化工程提问。",
+          "clozeTarget": "Why a cylinder",
+          "speaker": "Bill Hammack",
+          "highlightTerms": [
+            "cylinder"
+          ]
+        },
+        {
+          "id": "can_3",
+          "startMs": 16350,
+          "endMs": 25800,
+          "en": "An engineer might like to make a spherical can: it has the smallest surface area for a given volume and so it uses the least amount of material.",
+          "zh": "工程师或许想做个球形易拉罐：在同等容积下它的表面积最小，因此耗材最少。",
+          "linkingTip": "for a given volume（在给定体积下），理工科高频精准表达。",
+          "clozeTarget": "smallest surface area",
+          "speaker": "Bill Hammack",
+          "highlightTerms": [
+            "given volume"
+          ]
+        },
+        {
+          "id": "can_4",
+          "startMs": 25850,
+          "endMs": 31400,
+          "en": "And it also has no corners and so no weak points because the pressure in the can uniformly stresses the walls.",
+          "zh": "而且它没有棱角，因而没有薄弱点，因为罐内气压会均匀地作用在罐壁上。",
+          "linkingTip": "weak points（薄弱点）；uniformly stresses（均匀施压）。",
+          "clozeTarget": "no weak points",
+          "speaker": "Bill Hammack",
+          "highlightTerms": [
+            "weak points",
+            "uniformly"
+          ]
+        },
+        {
+          "id": "can_5",
+          "startMs": 31450,
+          "endMs": 37300,
+          "en": "But a sphere is not practical to manufacture. And, of course, it will roll off the table.",
+          "zh": "但球形罐并不便于批量制造，而且，它当然会直接从桌上滚下去。",
+          "linkingTip": "roll off the table（从桌上滚落），幽默收尾的画面感动词短语。",
+          "clozeTarget": "roll off the table",
+          "speaker": "Bill Hammack",
+          "highlightTerms": [
+            "practical"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_can_1",
+          "clipId": "aluminum_can_design",
+          "term": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "pos": "v.",
+          "meaningZh": "忽略；未注意到（也指“俯瞰”）",
+          "collocationNote": "在语境中常指“因为习以为常而忽略了关键细节”。",
+          "exampleEn": "It is easy to overlook how much engineering goes into a paperclip.",
+          "exampleZh": "人们很容易忽略一枚回形针背后蕴含了多少工程巧思。"
+        },
+        {
+          "id": "v_can_2",
+          "clipId": "aluminum_can_design",
+          "term": "weak points",
+          "ipa": "/wiːk pɔɪnts/",
+          "pos": "n. phr.",
+          "meaningZh": "薄弱环节；结构弱点",
+          "collocationNote": "工程结构与个人技能复盘通用（identify your weak points）。",
+          "exampleEn": "Dictation quickly reveals the weak points in your listening.",
+          "exampleZh": "听写能迅速暴露你听力中的薄弱环节。"
+        },
+        {
+          "id": "v_can_3",
+          "clipId": "aluminum_can_design",
+          "term": "uniformly",
+          "ipa": "/ˈjuːnɪfɔːrmli/",
+          "pos": "adv.",
+          "meaningZh": "均匀地；一致地",
+          "collocationNote": "STEM 与产品评测高频副词，形容受力、受热或光线分布均匀。",
+          "exampleEn": "Make sure the sauce covers the pasta uniformly.",
+          "exampleZh": "确保酱汁均匀地裹在意面上。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "So many ... that we overlook ...",
+        "scenarioZh": "观察一件日常用品，写出我们习以为常却充满巧思的设计细节。",
+        "modelAnswer": "We see zippers so often that we overlook their clever mechanical design."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/aluminum_can_design.mp4",
+      "remoteSizeBytes": 941963,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/aluminum_can_design.jpg",
+      "licenseAttribution": "The Ingenious Design of the Aluminum Beverage Can (Bill Hammack) · CC BY 3.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "zero_g_coffee_cup",
+      "dayTag": "科技创想 · 1.00 MB",
+      "titleZh": "太空里的零重力咖啡杯",
+      "titleEn": "The Zero Gravity Coffee Cup",
+      "sceneTitle": "NASA 趣味物理 · 失重环境下的日常",
+      "summaryZh": "Science@NASA 原声趣味科普（Public Domain）：字正腔圆的美式播音腔，精学 in the realm of、do not apply 与地道俚语 cuppa Joe。",
+      "durationLabel": "00:32",
+      "level": "b1",
+      "category": "techInnovation",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "zgc_1",
+          "startMs": 200,
+          "endMs": 4200,
+          "en": "The Zero Gravity Coffee Cup, presented by Science at NASA.",
+          "zh": "《零重力咖啡杯》，由 NASA 科学频道呈献。",
+          "linkingTip": "presented by（由……呈献），纪录片经典开场措辞。",
+          "clozeTarget": "Zero Gravity Coffee Cup",
+          "speaker": "Science@NASA",
+          "highlightTerms": []
+        },
+        {
+          "id": "zgc_2",
+          "startMs": 4250,
+          "endMs": 12100,
+          "en": "High above our planet, in the realm of satellites and space stations, the familiar rules of Earth do not apply.",
+          "zh": "在我们星球的高空之上，在卫星与空间站所在的领域，地球上熟悉的物理法则不再适用。",
+          "linkingTip": "in the realm of（在……的领域中）；do not apply（不适用）。",
+          "clozeTarget": "rules of Earth do not apply",
+          "speaker": "Science@NASA",
+          "highlightTerms": [
+            "in the realm of",
+            "apply"
+          ]
+        },
+        {
+          "id": "zgc_3",
+          "startMs": 12150,
+          "endMs": 18000,
+          "en": "The midday sky is as black as night. There is no up and no down.",
+          "zh": "正午的天空如黑夜般漆黑。这里没有上下之分。",
+          "linkingTip": "as black as night（漆黑如夜），明喻修辞，节奏短促有力。",
+          "clozeTarget": "as black as night",
+          "speaker": "Science@NASA",
+          "highlightTerms": [
+            "as black as night"
+          ]
+        },
+        {
+          "id": "zgc_4",
+          "startMs": 18050,
+          "endMs": 22000,
+          "en": "Dropped objects do not fall, and hot air does not rise.",
+          "zh": "松手的物体不会下落，热空气也不会上升。",
+          "linkingTip": "Dropped objects 爆破音 d 轻微失爆，直接衔接 objects。",
+          "clozeTarget": "hot air does not rise",
+          "speaker": "Science@NASA",
+          "highlightTerms": []
+        },
+        {
+          "id": "zgc_5",
+          "startMs": 22050,
+          "endMs": 32200,
+          "en": "Of all the strange things that happen up there, however, it is possible that the strangest happens to coffee. In microgravity, a simple morning cuppa Joe...",
+          "zh": "然而，在太空发生的种种奇事中，最奇妙的或许发生在咖啡身上。在微重力下，一杯简单的晨间咖啡……",
+          "linkingTip": "cuppa Joe（美式地道口语“一杯咖啡”，源自 cup of Joe）！",
+          "clozeTarget": "a simple morning cuppa Joe",
+          "speaker": "Science@NASA",
+          "highlightTerms": [
+            "cuppa Joe"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_zgc_1",
+          "clipId": "zero_g_coffee_cup",
+          "term": "in the realm of",
+          "ipa": "/ɪn ðə relm ʌv/",
+          "pos": "prep. phr.",
+          "meaningZh": "在……领域；在……范畴内",
+          "collocationNote": "高级书面与纪录片旁白词组，替换 in the field of。",
+          "exampleEn": "We are entering a new era in the realm of clean energy.",
+          "exampleZh": "我们正在迈入清洁能源领域的全新时代。"
+        },
+        {
+          "id": "v_zgc_2",
+          "clipId": "zero_g_coffee_cup",
+          "term": "cuppa Joe",
+          "ipa": "/ˈkʌpə dʒoʊ/",
+          "pos": "n. (idiom)",
+          "meaningZh": "一杯咖啡（地道美式口语）",
+          "collocationNote": "美剧和日常对话极常见的咖啡昵称，cuppa = cup of 弱读连读！",
+          "exampleEn": "Nothing wakes me up faster than a hot cuppa Joe.",
+          "exampleZh": "没有什么比一杯热咖啡更能让我迅速清醒了。"
+        },
+        {
+          "id": "v_zgc_3",
+          "clipId": "zero_g_coffee_cup",
+          "term": "do not apply",
+          "ipa": "/duː nɒt əˈplaɪ/",
+          "pos": "v. phr.",
+          "meaningZh": "不适用；不起作用",
+          "collocationNote": "apply 除“申请”外，还高频表示“规则/条件适用”。",
+          "exampleEn": "The old discount rules do not apply to holiday tickets.",
+          "exampleZh": "旧的折扣规则不适用于节假日票。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Of all the ... that happen ..., the strangest happens to ...",
+        "scenarioZh": "用这个纪录片悬念句型引出一个有趣的生活现象或冷知识。",
+        "modelAnswer": "Of all the strange things that happen in winter, the strangest happens to hot water thrown into freezing air."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/zero_g_coffee_cup.mp4",
+      "remoteSizeBytes": 1048196,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/zero_g_coffee_cup.jpg",
+      "licenseAttribution": "ScienceCasts: The Zero Gravity Coffee Cup (NASA) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "song_of_the_clouds",
+      "dayTag": "环球人文 · 1.17 MB",
+      "titleZh": "云端之歌 · 1956 英式航空纪录片",
+      "titleEn": "Song of the Clouds (1956)",
+      "sceneTitle": "纯正英伦 RP 旁白 · 人类航空黄金时代",
+      "summaryZh": "壳牌电影部 1956 经典英式航空人文纪录片原声（Public Domain）：优雅纯正的英式 RP 发音与诗意排比，精学 at your doorstep、shimmering 与 get in focus。",
+      "durationLabel": "00:25",
+      "level": "b2",
+      "category": "cultureTravel",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "soc_1",
+          "startMs": 300,
+          "endMs": 6300,
+          "en": "This world of air travel, now at everybody’s doorstep, has been created in fifty years or less.",
+          "zh": "这个如今近在每个人门前的航空旅行世界，是在短短不到五十年的时间里创造出来的。",
+          "linkingTip": "at everybody’s doorstep（近在咫尺/就在家门口），极其生动的英式表达。",
+          "clozeTarget": "at everybody’s doorstep",
+          "speaker": "British Narrator",
+          "highlightTerms": [
+            "at your doorstep"
+          ]
+        },
+        {
+          "id": "soc_2",
+          "startMs": 6350,
+          "endMs": 13700,
+          "en": "A world of flashing propellers, shimmering jet streams, gleaming shapes;",
+          "zh": "一个充满旋转螺旋桨、微光喷射气流与闪耀机身的世界；",
+          "linkingTip": "flashing / shimmering / gleaming 三个光影质感现在分词排比，极具画面感！",
+          "clozeTarget": "shimmering jet streams",
+          "speaker": "British Narrator",
+          "highlightTerms": [
+            "shimmering",
+            "gleaming"
+          ]
+        },
+        {
+          "id": "soc_3",
+          "startMs": 13750,
+          "endMs": 24500,
+          "en": "a world so exciting that it is sometimes hard to get it in focus.",
+          "zh": "一个如此激动人心的世界，有时甚至让人一时难以将其全部收入焦点。",
+          "linkingTip": "get it in focus 连续辅元连读（get‿it‿in），意为“看清全貌/聚焦”。",
+          "clozeTarget": "get it in focus",
+          "speaker": "British Narrator",
+          "highlightTerms": [
+            "get it in focus"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_soc_1",
+          "clipId": "song_of_the_clouds",
+          "term": "at your doorstep",
+          "ipa": "/æt jɔːr ˈdɔːrstep/",
+          "pos": "prep. phr.",
+          "meaningZh": "就在家门口；近在咫尺、触手可及",
+          "collocationNote": "旅游与生活方式媒体极高频词组（right on your doorstep）。",
+          "exampleEn": "High-speed rail puts mountain trails right at our doorstep.",
+          "exampleZh": "高铁让山间步道近在我们的家门口。"
+        },
+        {
+          "id": "v_soc_2",
+          "clipId": "song_of_the_clouds",
+          "term": "shimmering",
+          "ipa": "/ˈʃɪmərɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "微光闪烁的；波光粼粼的",
+          "collocationNote": "描写阳光下的海面、雪原或喷气尾迹的文学级形容词。",
+          "exampleEn": "We watched the shimmering reflection of the skyline on the river.",
+          "exampleZh": "我们凝望着河面上波光粼粼的城市天际线倒影。"
+        },
+        {
+          "id": "v_soc_3",
+          "clipId": "song_of_the_clouds",
+          "term": "get it in focus",
+          "ipa": "/ɡet ɪt ɪn ˈfoʊkəs/",
+          "pos": "v. phr.",
+          "meaningZh": "对准焦点；理清并看清全貌",
+          "collocationNote": "源自摄影对焦，常引申为“在思想上清晰把握快速变化的事物”。",
+          "exampleEn": "Take a step back to get the whole project in focus.",
+          "exampleZh": "退后一步，才能把整个项目的全貌看清楚。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "A world of ..., now at everybody’s doorstep, has been created in ...",
+        "scenarioZh": "模仿英式纪录片旁白，描绘移动支付、高铁或远程协作带来的时代变迁。",
+        "modelAnswer": "A world of instant global knowledge, now at everybody’s doorstep, has been created in thirty years or less."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/song_of_the_clouds.mp4",
+      "remoteSizeBytes": 1230498,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/song_of_the_clouds.jpg",
+      "licenseAttribution": "Song of the Clouds (1956, Shell Film Unit) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "yellowstone_volcano",
+      "dayTag": "环球人文 · 0.52 MB",
+      "titleZh": "美国黄石国家公园地理巡礼",
+      "titleEn": "Yellowstone National Park",
+      "sceneTitle": "USGS 地质学家导览 · 认识超级火山口",
+      "summaryZh": "美国地质调查局专家介绍黄石国家公园地理风貌原声（CC BY 3.0）：自然口语夹杂真实地理尺度对比，精学 relative to、caldera 与 outline。",
+      "durationLabel": "00:35",
+      "level": "b2",
+      "category": "cultureTravel",
+      "palette": "emeraldBench",
+      "lines": [
+        {
+          "id": "yel_1",
+          "startMs": 200,
+          "endMs": 5000,
+          "en": "For the next hour or so, we are going to talk about Yellowstone.",
+          "zh": "在接下来的大约一小时里，我们来聊聊黄石国家公园。",
+          "linkingTip": "hour or so（大约一小时左右），极地道自然的模糊时间口语。",
+          "clozeTarget": "next hour or so",
+          "speaker": "Jake Lowenstern",
+          "highlightTerms": [
+            "or so"
+          ]
+        },
+        {
+          "id": "yel_2",
+          "startMs": 5050,
+          "endMs": 17000,
+          "en": "Yellowstone, for those who have not been there, is in the northwest corner of Wyoming, about 1,000 miles to the northeast of us here.",
+          "zh": "对于没去过的人来说，黄石位于怀俄明州的西北角，大约在我们这里东北方向一千英里处。",
+          "linkingTip": "in the northwest corner of（在……的西北角），方位描述经典句型。",
+          "clozeTarget": "northwest corner of Wyoming",
+          "speaker": "Jake Lowenstern",
+          "highlightTerms": [
+            "northwest corner"
+          ]
+        },
+        {
+          "id": "yel_3",
+          "startMs": 17050,
+          "endMs": 23600,
+          "en": "And it is a pretty big park. It is about 9,000 square kilometers, or something like 3,600 square miles.",
+          "zh": "而且它是一个相当大的公园，面积约九千平方公里，大概三千六百平方英里。",
+          "linkingTip": "or something like（或大概相当于），口语换算数字的润滑表达。",
+          "clozeTarget": "square kilometers",
+          "speaker": "Jake Lowenstern",
+          "highlightTerms": [
+            "something like"
+          ]
+        },
+        {
+          "id": "yel_4",
+          "startMs": 23650,
+          "endMs": 34800,
+          "en": "And for this Bay Area audience it might be useful to look at Yellowstone relative to the Bay Area itself. So that is Yellowstone National Park. The pink line in the middle is the caldera.",
+          "zh": "对在座的湾区听众来说，把黄石公园和湾区本身放在一起对比会很直观。这就是黄石国家公园，中间的粉线就是火山口。",
+          "linkingTip": "relative to（相对于/与……对照），数据展示与旅行介绍超高频介词短语。",
+          "clozeTarget": "relative to the Bay Area",
+          "speaker": "Jake Lowenstern",
+          "highlightTerms": [
+            "relative to",
+            "caldera"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_yel_1",
+          "clipId": "yellowstone_volcano",
+          "term": "or so",
+          "ipa": "/ɔːr soʊ/",
+          "pos": "adv. phr.",
+          "meaningZh": "大约；左右（置于数量词之后）",
+          "collocationNote": "比 about 更口语轻松，如 ten minutes or so / a week or so。",
+          "exampleEn": "The hike to the viewpoint takes twenty minutes or so.",
+          "exampleZh": "徒步到观景台大约需要二十分钟左右。"
+        },
+        {
+          "id": "v_yel_2",
+          "clipId": "yellowstone_volcano",
+          "term": "relative to",
+          "ipa": "/ˈrelətɪv tuː/",
+          "pos": "prep. phr.",
+          "meaningZh": "相对于；与……相比",
+          "collocationNote": "做空间尺度、价格或数据对比时的核心表达。",
+          "exampleEn": "Ticket prices are quite affordable relative to big city hotels.",
+          "exampleZh": "与大城市酒店相比，这里的门票价格非常实惠。"
+        },
+        {
+          "id": "v_yel_3",
+          "clipId": "yellowstone_volcano",
+          "term": "caldera",
+          "ipa": "/kælˈderə/",
+          "pos": "n.",
+          "meaningZh": "破火山口；大型火山盆地",
+          "collocationNote": "地理纪录片高频词，指大型火山喷发后塌陷形成的巨型洼地。",
+          "exampleEn": "Yellowstone’s giant caldera powers hundreds of geothermal geysers.",
+          "exampleZh": "黄石巨大的破火山口驱动着数以百计的地热间歇泉。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "For those who have not been there, ... is in the ... corner of ..., about ...",
+        "scenarioZh": "向外国朋友介绍你家乡或最喜欢的一座国家公园/景点的地理位置与规模。",
+        "modelAnswer": "For those who have not been there, Jiuzhaigou is in the northern corner of Sichuan, famous for its emerald alpine lakes."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/yellowstone_volcano.mp4",
+      "remoteSizeBytes": 542663,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/yellowstone_volcano.jpg",
+      "licenseAttribution": "The Yellowstone Volcano - Past, Present and Future (USGS) · CC BY 3.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "slovenia_rogla_travel",
+      "dayTag": "环球人文 · 2.27 MB",
+      "titleZh": "斯洛文尼亚 · 罗格拉雪山秘境",
+      "titleEn": "Rogla Mountain Retreat, Slovenia",
+      "sceneTitle": "现代欧洲旅行 Vlog · 高山静谧假期",
+      "summaryZh": "欧洲高山旅行评测 Vlog 原声（CC BY 4.0）：地道旅行英语与场景描绘，精学 a true escape、crisp air 与 fun fact。",
+      "durationLabel": "00:34",
+      "level": "b1",
+      "category": "cultureTravel",
+      "palette": "autumnIvy",
+      "lines": [
+        {
+          "id": "slv_1",
+          "startMs": 300,
+          "endMs": 4600,
+          "en": "Rogla sits on the Pohorje Mountains on the eastern side of Slovenia.",
+          "zh": "罗格拉坐落在斯洛文尼亚东部的波霍列山脉之上。",
+          "linkingTip": "sits on（坐落于），比 is located on 更有旅行杂志的灵动感。",
+          "clozeTarget": "sits on the Mountains",
+          "speaker": "Travel Host",
+          "highlightTerms": [
+            "sits on"
+          ]
+        },
+        {
+          "id": "slv_2",
+          "startMs": 4650,
+          "endMs": 11200,
+          "en": "This is a true all-mountain destination — a quiet, focused place that feels like a true escape from the valley.",
+          "zh": "这是一处真正的全山度假胜地——宁静而纯粹，让人感觉彻底逃离了山谷的喧嚣。",
+          "linkingTip": "a true escape from（真正逃离……的世外桃源），旅行博主持频表达。",
+          "clozeTarget": "a true escape from",
+          "speaker": "Travel Host",
+          "highlightTerms": [
+            "escape from"
+          ]
+        },
+        {
+          "id": "slv_3",
+          "startMs": 11250,
+          "endMs": 22400,
+          "en": "Access takes around one and a half hours from Ljubljana, but you drive straight up the slopes. The feeling of clean, crisp air and tranquility is immediate.",
+          "zh": "从卢布尔雅那出发车程约一个半小时，可以一路直接开上雪道顶。清冽洁净的空气与静谧之感扑面而来。",
+          "linkingTip": "clean, crisp air（清冽洁净的空气）；tranquility（宁静祥和）。",
+          "clozeTarget": "clean, crisp air and tranquility",
+          "speaker": "Travel Host",
+          "highlightTerms": [
+            "crisp air",
+            "tranquility"
+          ]
+        },
+        {
+          "id": "slv_4",
+          "startMs": 22450,
+          "endMs": 34200,
+          "en": "Here is a great fun fact about Rogla that surprised me the first time I was here. The main parking area is actually at the top of the mountain, unlike most resorts where you park at the base and take a lift up.",
+          "zh": "分享一个我第一次来罗格拉时很惊讶的冷知识：主停车场其实就在山顶，不像大多数雪场需要把车停在山脚再坐缆车上去。",
+          "linkingTip": "fun fact（趣闻/冷知识）；take a lift up（乘缆车上山）。",
+          "clozeTarget": "at the top of the mountain",
+          "speaker": "Travel Host",
+          "highlightTerms": [
+            "fun fact"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_slv_1",
+          "clipId": "slovenia_rogla_travel",
+          "term": "crisp air",
+          "ipa": "/krɪsp er/",
+          "pos": "n. phr.",
+          "meaningZh": "清冽爽朗的空气",
+          "collocationNote": "crisp 形容食物是“酥脆”，形容秋冬或高山空气则是“清新冷冽”。",
+          "exampleEn": "I love stepping outside early to breathe the crisp autumn air.",
+          "exampleZh": "我喜欢清晨走出门，呼吸清冽的秋日空气。"
+        },
+        {
+          "id": "v_slv_2",
+          "clipId": "slovenia_rogla_travel",
+          "term": "tranquility",
+          "ipa": "/træŋˈkwɪləti/",
+          "pos": "n.",
+          "meaningZh": "宁静；安谧",
+          "collocationNote": "比 quiet 更有意境和画面感，适合旅行日记与自然描写。",
+          "exampleEn": "The lakeside cabin offered rare tranquility away from city traffic.",
+          "exampleZh": "湖畔木屋带来远离城市车流的难得安谧。"
+        },
+        {
+          "id": "v_slv_3",
+          "clipId": "slovenia_rogla_travel",
+          "term": "fun fact",
+          "ipa": "/fʌn fækt/",
+          "pos": "n. phr.",
+          "meaningZh": "趣味冷知识；小彩蛋",
+          "collocationNote": "日常聊天、导览讲解和视频脚本引出亮点信息的万能开头！",
+          "exampleEn": "Fun fact: honey is one of the few foods that almost never spoils.",
+          "exampleZh": "趣味冷知识：蜂蜜是极少数几乎永不变质的食物之一。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Here is a great fun fact about ... that surprised me the first time I was there.",
+        "scenarioZh": "分享一个你去过某座城市或景点时最让你惊喜的旅行趣闻。",
+        "modelAnswer": "Here is a great fun fact about Kyoto that surprised me the first time I was there: many historic streets hide tiny century-old tea houses."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/slovenia_rogla_travel.mp4",
+      "remoteSizeBytes": 2379866,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/slovenia_rogla_travel.jpg",
+      "licenseAttribution": "Rogla Ski Resort Review: Slovenia's Peaceful Mountain Retreat · CC BY 4.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "glam_wiki_museums",
+      "dayTag": "环球人文 · 1.18 MB",
+      "titleZh": "大英博物馆 · 开源文化记忆计划",
+      "titleEn": "The GLAM-Wiki Revolution (UK)",
+      "sceneTitle": "现代英伦口音 · 博物馆与公共文化",
+      "summaryZh": "维基媒体英国分会与大英博物馆合作纪录片原声（CC BY-SA 4.0）：沉浸式体验现代伦敦英音，精学 acronym、outreach 与 dip your toes in the water。",
+      "durationLabel": "00:43",
+      "level": "b2",
+      "category": "cultureTravel",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "glm_1",
+          "startMs": 400,
+          "endMs": 8400,
+          "en": "I am Jonathan Cardy and I am the GLAM Organiser for Wikimedia UK. I am Daria Cybulska and I am the Programme Manager at Wikimedia UK.",
+          "zh": "我是乔纳森·卡迪，维基媒体英国分会的 GLAM 项目组织者。我是达莉亚，项目经理。",
+          "linkingTip": "注意英式拼写与发音 Organiser / Programme，感受清晰轻快的伦敦英音。",
+          "clozeTarget": "Programme Manager",
+          "speaker": "Jonathan & Daria",
+          "highlightTerms": []
+        },
+        {
+          "id": "glm_2",
+          "startMs": 8450,
+          "endMs": 19300,
+          "en": "GLAM is an acronym for Galleries, Libraries, Archives, and Museums — and it is a very convenient acronym for Wikimedia to use because we want to do outreach to the cultural sector.",
+          "zh": "GLAM 是美术馆、图书馆、档案馆与博物馆的首字母缩写——对维基媒体来说非常实用，因为我们希望向文化机构开展外展合作。",
+          "linkingTip": "acronym（首字母缩略词）；do outreach to（开展对外拓展合作）。",
+          "clozeTarget": "outreach to the cultural sector",
+          "speaker": "Daria Cybulska",
+          "highlightTerms": [
+            "acronym",
+            "outreach"
+          ]
+        },
+        {
+          "id": "glm_3",
+          "startMs": 19350,
+          "endMs": 24600,
+          "en": "GLAM institutions often start working with us by dipping their toes in the water.",
+          "zh": "文化机构与我们合作时，往往会先“试水”迈出第一步。",
+          "linkingTip": "dip your toes in the water（下水试探/小规模试水），超地道英美习语！",
+          "clozeTarget": "dipping their toes in the water",
+          "speaker": "Jonathan Cardy",
+          "highlightTerms": [
+            "dip your toes in the water"
+          ]
+        },
+        {
+          "id": "glm_4",
+          "startMs": 24650,
+          "endMs": 38400,
+          "en": "For example, hosting a one-off event like an editathon or a backstage pass, and if it feels like the right sort of cooperation, they often move on to hosting a Wikipedian in Residence.",
+          "zh": "比如举办一次性的编辑马拉松或幕后开放日活动，如果觉得这种合作模式很契合，他们通常会进一步设立常驻维基学者。",
+          "linkingTip": "one-off event（一次性活动，超常见英式表达）；backstage pass（幕后通行证）。",
+          "clozeTarget": "hosting a one-off event",
+          "speaker": "Jonathan Cardy",
+          "highlightTerms": [
+            "one-off"
+          ]
+        },
+        {
+          "id": "glm_5",
+          "startMs": 38450,
+          "endMs": 43200,
+          "en": "The chapter’s first involvement with GLAM was a programme that was run at the British Museum.",
+          "zh": "英国分会最初参与 GLAM 项目，正是在大英博物馆开展的一项合作计划。",
+          "linkingTip": "British Museum（大英博物馆），英音中 Museum 重音在第二音节 /mjuːˈziːəm/。",
+          "clozeTarget": "at the British Museum",
+          "speaker": "Daria Cybulska",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_glm_1",
+          "clipId": "glam_wiki_museums",
+          "term": "dip your toes in the water",
+          "ipa": "/dɪp jɔːr toʊz ɪn ðə ˈwɔːtər/",
+          "pos": "idiom",
+          "meaningZh": "试水；先小规模尝试一下",
+          "collocationNote": "职场、投资与新技能入门极高频习语，画面感极强。",
+          "exampleEn": "Try a two-minute clip first to dip your toes in the water.",
+          "exampleZh": "先试试两分钟短片，小步试水感受一下。"
+        },
+        {
+          "id": "v_glm_2",
+          "clipId": "glam_wiki_museums",
+          "term": "one-off",
+          "ipa": "/ˌwʌnˈɒf/",
+          "pos": "adj. / n.",
+          "meaningZh": "一次性的；独一无二的（英式高频）",
+          "collocationNote": "常搭配 one-off event / one-off payment / one-off opportunity。",
+          "exampleEn": "The museum opened its archives for a special one-off tour.",
+          "exampleZh": "博物馆为一次特别的一次性导览开放了珍贵档案室。"
+        },
+        {
+          "id": "v_glm_3",
+          "clipId": "glam_wiki_museums",
+          "term": "outreach",
+          "ipa": "/ˈaʊtriːtʃ/",
+          "pos": "n.",
+          "meaningZh": "外展活动；面向公众的推广合作",
+          "collocationNote": "常见于公益、教育、博物馆与开源社区语境（community outreach）。",
+          "exampleEn": "Their science outreach program visits thirty rural schools a year.",
+          "exampleZh": "他们的科普外展项目每年走进三十所乡村学校。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "People often start ... by dipping their toes in the water, and then move on to ...",
+        "scenarioZh": "分享一个你通过“先试水再深入”掌握新爱好或新项目的经历。",
+        "modelAnswer": "Learners often start shadowing by dipping their toes in the water with thirty-second clips, and then move on to full speeches."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/glam_wiki_museums.mp4",
+      "remoteSizeBytes": 1240872,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/glam_wiki_museums.jpg",
+      "licenseAttribution": "The GLAM-Wiki Revolution (Wikimedia UK) · CC BY-SA 4.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "shosenkyo_japan",
+      "dayTag": "环球人文 · 1.41 MB",
+      "titleZh": "日本昇仙峡与武士古寺纪行",
+      "titleEn": "Shosenkyo Gorge & Samurai Temple",
+      "sceneTitle": "东亚文化旅拍 · 跨文化交流视角",
+      "summaryZh": "日本山梨县昇仙峡与武士古寺文化导览原声（Public Domain）：清晰平缓的旅行叙事，精学 once-in-a-lifetime、discounted cost 与 host culture。",
+      "durationLabel": "00:27",
+      "level": "b1",
+      "category": "cultureTravel",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "sho_1",
+          "startMs": 200,
+          "endMs": 7400,
+          "en": "Yokota’s Force Support Squadron hosted a historical tour to Shosenkyo Gorge and Samurai Temple.",
+          "zh": "横田基地保障中队主办了一次前往昇仙峡与武士古寺的历史文化之旅。",
+          "linkingTip": "hosted a historical tour（主办一场历史文化游览），注意 historical 轻读 h。",
+          "clozeTarget": "hosted a historical tour",
+          "speaker": "Travel Reporter",
+          "highlightTerms": [
+            "historical tour"
+          ]
+        },
+        {
+          "id": "sho_2",
+          "startMs": 7450,
+          "endMs": 15200,
+          "en": "Through their Information, Tickets, and Travel office, I spent the day exploring a small portion of Japan’s history and culture through the trip.",
+          "zh": "通过他们的旅游票务中心，我花了一整天在旅途中探访日本历史与文化的一角。",
+          "linkingTip": "spent the day exploring（花一整天探索……），spend time doing 结构必背！",
+          "clozeTarget": "spent the day exploring",
+          "speaker": "Travel Reporter",
+          "highlightTerms": [
+            "spend the day exploring"
+          ]
+        },
+        {
+          "id": "sho_3",
+          "startMs": 15250,
+          "endMs": 21200,
+          "en": "The travel office has countless once-in-a-lifetime trips like this throughout the year at a discounted cost.",
+          "zh": "旅游中心全年都会以优惠价格推出无数这样千载难逢的精彩行程。",
+          "linkingTip": "once-in-a-lifetime（一生难遇的/千载难逢的）；at a discounted cost（以折扣价）。",
+          "clozeTarget": "once-in-a-lifetime trips",
+          "speaker": "Travel Reporter",
+          "highlightTerms": [
+            "once-in-a-lifetime",
+            "discounted cost"
+          ]
+        },
+        {
+          "id": "sho_4",
+          "startMs": 21250,
+          "endMs": 27200,
+          "en": "Even outside of duty hours, understanding the culture of your host nation builds lasting respect.",
+          "zh": "即使在工作时间之外，了解东道国的文化也能建立长久的尊重。",
+          "linkingTip": "host nation（东道国/所在国），跨文化交流与留学高频表达。",
+          "clozeTarget": "culture of your host",
+          "speaker": "Travel Reporter",
+          "highlightTerms": [
+            "host nation"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_sho_1",
+          "clipId": "shosenkyo_japan",
+          "term": "once-in-a-lifetime",
+          "ipa": "/ˌwʌns ɪn ə ˈlaɪftaɪm/",
+          "pos": "adj.",
+          "meaningZh": "一生一次的；千载难逢的",
+          "collocationNote": "复合形容词作定语时加连字符，常搭配 trip / opportunity / experience。",
+          "exampleEn": "Watching the northern lights in Iceland was a once-in-a-lifetime experience.",
+          "exampleZh": "在冰岛看北极光是一生难忘的体验。"
+        },
+        {
+          "id": "v_sho_2",
+          "clipId": "shosenkyo_japan",
+          "term": "at a discounted cost",
+          "ipa": "/æt ə ˈdɪskaʊntɪd kɒst/",
+          "pos": "prep. phr.",
+          "meaningZh": "以优惠折扣价",
+          "collocationNote": "也常说 at a discounted price / at a fraction of the cost。",
+          "exampleEn": "Students can visit most national museums at a discounted cost.",
+          "exampleZh": "学生可以以折扣价参观大多数国家博物馆。"
+        },
+        {
+          "id": "v_sho_3",
+          "clipId": "shosenkyo_japan",
+          "term": "host nation",
+          "ipa": "/hoʊst ˈneɪʃən/",
+          "pos": "n. phr.",
+          "meaningZh": "东道国；客居所在国",
+          "collocationNote": "留学、外派、国际赛事与外交新闻高频词汇（也作 host country）。",
+          "exampleEn": "Learning a few greetings shows respect for your host nation.",
+          "exampleZh": "学几句当地问候语能表达对东道国的尊重。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I spent the day exploring ..., a once-in-a-lifetime trip through ...",
+        "scenarioZh": "用两句话写一段你在古镇、博物馆或名山大川的难忘游记。",
+        "modelAnswer": "I spent the day exploring the ancient stone bridges of Suzhou, a once-in-a-lifetime trip through classical garden culture."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/shosenkyo_japan.mp4",
+      "remoteSizeBytes": 1477756,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/shosenkyo_japan.jpg",
+      "licenseAttribution": "Shosenkyo Gorge and Samurai Temple (USAF Yokota) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "sesame_grand_canyon",
+      "dayTag": "亲子百科 · 1.86 MB",
+      "titleZh": "芝麻街 · 大峡谷小小护林员",
+      "titleEn": "Sesame Street: Grand Canyon",
+      "sceneTitle": "亲子趣味对话 · Elmo 与大峡谷护林员",
+      "summaryZh": "芝麻街 × 美国国家公园管理局合作真原声（Public Domain）：Elmo、Murray 与护林员的爆笑自然互动，最适合 A2 亲子共学，精学 picture sth. 与 not even close。",
+      "durationLabel": "00:38",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "centralPerk",
+      "lines": [
+        {
+          "id": "ssm_1",
+          "startMs": 200,
+          "endMs": 5800,
+          "en": "You want to play Park Ranger with Elmo and Murray? Great! Come on! Come on!",
+          "zh": "你想和艾摩、穆雷一起扮演国家公园护林员吗？太棒了！快来吧！",
+          "linkingTip": "want to 口语自然弱读成 wanna；Come on 辅元连读 /kʌm‿ɒn/！",
+          "clozeTarget": "play Park Ranger",
+          "speaker": "Elmo & Murray",
+          "highlightTerms": [
+            "Come on"
+          ]
+        },
+        {
+          "id": "ssm_2",
+          "startMs": 7400,
+          "endMs": 16000,
+          "en": "Say hello to Ranger Amala from Grand Canyon National Park. — Hello Ranger Amala! — Hi guys!",
+          "zh": "向来自大峡谷国家公园的阿玛拉护林员打个招呼吧！——你好，阿玛拉护林员！——嗨，小伙伴们！",
+          "linkingTip": "Say hello to（向……问好），日常打招呼最温暖的亲子启蒙句型。",
+          "clozeTarget": "Say hello to Ranger Amala",
+          "speaker": "Elmo & Ranger Amala",
+          "highlightTerms": [
+            "Say hello to"
+          ]
+        },
+        {
+          "id": "ssm_3",
+          "startMs": 16050,
+          "endMs": 25000,
+          "en": "Ooh, what park rangery stuff are we doing today, Ranger Amala? — Today we are going to find out about a special family that lives in Grand Canyon.",
+          "zh": "噢，阿玛拉护林员，我们今天要做些什么护林员任务呢？——今天我们要去认识一个住在大峡谷里的特别家庭。",
+          "linkingTip": "find out about（了解/发现关于……），going to 口语弱读成 gonna！",
+          "clozeTarget": "find out about a special family",
+          "speaker": "Murray & Ranger",
+          "highlightTerms": [
+            "find out"
+          ]
+        },
+        {
+          "id": "ssm_4",
+          "startMs": 25050,
+          "endMs": 35600,
+          "en": "Do not tell me, I can picture the family now: the mom is a lawyer, the dad is an accountant, and they live in a lovely split-level ranch.",
+          "zh": "先别告诉我，我脑海里已经有画面了：妈妈是律师，爸爸是会计师，住在一栋漂亮的错层牧场小屋里。",
+          "linkingTip": "I can picture ...（我能想象出画面），picture 作动词超地道！",
+          "clozeTarget": "I can picture the family now",
+          "speaker": "Murray",
+          "highlightTerms": [
+            "picture"
+          ]
+        },
+        {
+          "id": "ssm_5",
+          "startMs": 35650,
+          "endMs": 38400,
+          "en": "Not even close, Murray! — What?",
+          "zh": "差远啦，穆雷！——什么？",
+          "linkingTip": "Not even close!（差得远呢/完全猜错了！），美剧超高频幽默吐槽！",
+          "clozeTarget": "Not even close",
+          "speaker": "Ranger Amala",
+          "highlightTerms": [
+            "Not even close"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ssm_1",
+          "clipId": "sesame_grand_canyon",
+          "term": "Not even close",
+          "ipa": "/nɒt ˈiːvən kloʊs/",
+          "pos": "idiom",
+          "meaningZh": "差远了；完全不对边",
+          "collocationNote": "猜谜、估算或幽默回应别人猜错时的超级地道美式短语。",
+          "exampleEn": "Did you guess fifty dollars? Not even close — it was free!",
+          "exampleZh": "你猜五十美元？差远了——这是免费的！"
+        },
+        {
+          "id": "v_ssm_2",
+          "clipId": "sesame_grand_canyon",
+          "term": "picture",
+          "ipa": "/ˈpɪktʃər/",
+          "pos": "v.",
+          "meaningZh": "在脑海中想象；勾勒画面",
+          "collocationNote": "比 imagine 更具视觉画面感，如 I can picture it already!。",
+          "exampleEn": "Close your eyes and picture yourself speaking English effortlessly.",
+          "exampleZh": "闭上眼睛，想象自己毫不费力地说英语的画面。"
+        },
+        {
+          "id": "v_ssm_3",
+          "clipId": "sesame_grand_canyon",
+          "term": "find out",
+          "ipa": "/faɪnd aʊt/",
+          "pos": "v. phr.",
+          "meaningZh": "查明；弄清楚；发现",
+          "collocationNote": "find out 辅元连读 /faɪnd‿aʊt/，日常对话几乎每天都用。",
+          "exampleEn": "Let us explore the garden and find out what lives under this rock.",
+          "exampleZh": "让我们去花园探险，看看这块石头下面住着什么。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Today we are going to find out about ... — I can picture it now!",
+        "scenarioZh": "编一段和孩子或朋友去动物园/公园探险前的趣味对话。",
+        "modelAnswer": "Today we are going to find out about giant pandas! — I can picture them munching bamboo already!"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/sesame_grand_canyon.mp4",
+      "remoteSizeBytes": 1949236,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sesame_grand_canyon.jpg",
+      "licenseAttribution": "Sesame Street Explores National Parks (NPS) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "easter_story_reading",
+      "dayTag": "亲子百科 · 2.13 MB",
+      "titleZh": "经典绘本共读《棕熊，你看见什么？》",
+      "titleEn": "Brown Bear, What Do You See?",
+      "sceneTitle": "草坪亲子绘本实景 · 颜色与动物韵律",
+      "summaryZh": "白宫复活节草坪亲子共读实录原声（Public Domain）：现场朗读英语启蒙第一名作《Brown Bear, Brown Bear, What Do You See?》，A2 零压力亲子磨耳朵神作！",
+      "durationLabel": "00:33",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "emeraldBench",
+      "lines": [
+        {
+          "id": "brn_1",
+          "startMs": 300,
+          "endMs": 2800,
+          "en": "Is everybody ready? — YESSSS!",
+          "zh": "大家都准备好了吗？——准备好了！",
+          "linkingTip": "Is everybody ready?（升调互动提问），瞬间点燃亲子课堂气氛。",
+          "clozeTarget": "Is everybody ready",
+          "speaker": "Malia & Kids",
+          "highlightTerms": [
+            "everybody ready"
+          ]
+        },
+        {
+          "id": "brn_2",
+          "startMs": 2900,
+          "endMs": 12400,
+          "en": "Okay. Brown bear, brown bear, what do you see? — I see a red bird looking at me!",
+          "zh": "好啦。“棕熊，棕熊，你看见了什么？”——“我看见一只红鸟正看着我！”",
+          "linkingTip": "what do you 经典弱读 /wʌdʒu/；looking at me 辅元连读！",
+          "clozeTarget": "looking at me",
+          "speaker": "Malia & Sasha",
+          "highlightTerms": [
+            "looking at me"
+          ]
+        },
+        {
+          "id": "brn_3",
+          "startMs": 12450,
+          "endMs": 19200,
+          "en": "Red bird, red bird, what do you see? — I see a yellow duck looking at me!",
+          "zh": "“红鸟，红鸟，你看见了什么？”——“我看见一只黄鸭子正看着我！”",
+          "linkingTip": "强弱强弱的韵律节拍（RED bird, RED bird），绝佳语感与重音训练！",
+          "clozeTarget": "a yellow duck",
+          "speaker": "Malia & Sasha",
+          "highlightTerms": []
+        },
+        {
+          "id": "brn_4",
+          "startMs": 19250,
+          "endMs": 26100,
+          "en": "Yellow duck, yellow duck, what do you see? — I see a blue horse looking at me!",
+          "zh": "“黄鸭子，黄鸭子，你看见了什么？”——“我看见一匹蓝马正看着我！”",
+          "linkingTip": "a blue horse（一匹蓝马），体验英语绘本天马行空的想象力。",
+          "clozeTarget": "a blue horse",
+          "speaker": "Malia & Sasha",
+          "highlightTerms": []
+        },
+        {
+          "id": "brn_5",
+          "startMs": 26150,
+          "endMs": 33200,
+          "en": "Blue horse, blue horse, what do you see? — I see a green frog looking at me! — There is a theme going on here.",
+          "zh": "“蓝马，蓝马，你看见了什么？”——“我看见一只绿青蛙正看着我！”——“这里面有规律可循哦。”",
+          "linkingTip": "There is a theme going on here（这里有个一贯的套路/主题），超地道幽默感叹！",
+          "clozeTarget": "a theme going on here",
+          "speaker": "Malia, Sasha & Michelle",
+          "highlightTerms": [
+            "going on"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_brn_1",
+          "clipId": "easter_story_reading",
+          "term": "looking at me",
+          "ipa": "/ˈlʊkɪŋ æt miː/",
+          "pos": "v. phr.",
+          "meaningZh": "正看着我（现在分词作宾补）",
+          "collocationNote": "see + 某人/物 + doing sth. 表示“看见……正在做某事”。",
+          "exampleEn": "I saw a fluffy white cat looking at me from the window.",
+          "exampleZh": "我看见一只毛茸茸的白猫正从窗台看着我。"
+        },
+        {
+          "id": "v_brn_2",
+          "clipId": "easter_story_reading",
+          "term": "going on",
+          "ipa": "/ˈɡoʊɪŋ ɒn/",
+          "pos": "v. phr.",
+          "meaningZh": "正在发生；进行中",
+          "collocationNote": "日常口语高频短语，如 What is going on? / There is a theme going on.",
+          "exampleEn": "Something exciting is going on in the schoolyard today.",
+          "exampleZh": "今天校园里正在发生什么令人兴奋的事。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "..., ..., what do you see? I see a ... looking at me!",
+        "scenarioZh": "和孩子一起续写一段你们身边的动物或颜色韵律句！",
+        "modelAnswer": "Orange cat, orange cat, what do you see? I see a sleepy puppy looking at me!"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/easter_story_reading.mp4",
+      "remoteSizeBytes": 2232489,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/easter_story_reading.jpg",
+      "licenseAttribution": "2013 White House Easter Egg Roll Story Reading · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "elmo_healthy_food",
+      "dayTag": "亲子百科 · 0.83 MB",
+      "titleZh": "芝麻街 · 让孩子爱上蔬果计划",
+      "titleEn": "Sesame Workshop: Healthy Habits",
+      "sceneTitle": "儿童健康教育 · 免费公益授权",
+      "summaryZh": "白宫与芝麻街工作室合作倡导儿童健康饮食原声（Public Domain）：语速从容饱满，精学 answer the call、fulfill one’s potential 与 free of charge。",
+      "durationLabel": "00:39",
+      "level": "b1",
+      "category": "kidsFamily",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "elm_1",
+          "startMs": 300,
+          "endMs": 5800,
+          "en": "Sesame Workshop was the first organization to answer this call.",
+          "zh": "芝麻街工作室是第一个响应这一号召的机构。",
+          "linkingTip": "answer this call（响应号召），新闻与演讲极常用动词搭配。",
+          "clozeTarget": "answer this call",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "answer this call"
+          ]
+        },
+        {
+          "id": "elm_2",
+          "startMs": 5850,
+          "endMs": 14700,
+          "en": "Because that, more than anything else, is Sesame Workshop’s mission: to help our kids learn and grow and fulfill every last bit of their potential.",
+          "zh": "因为这比任何事情都更能代表芝麻街工作室的使命：帮助孩子们学习成长，充分发挥出他们的每一分潜能。",
+          "linkingTip": "more than anything else（胜过一切地）；fulfill their potential（发挥潜能）。",
+          "clozeTarget": "fulfill every last bit of their potential",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "fulfill potential"
+          ]
+        },
+        {
+          "id": "elm_3",
+          "startMs": 14750,
+          "endMs": 24200,
+          "en": "And that is why, nearly a decade ago, Sesame Workshop created their Healthy Habits for Life initiative to teach kids about healthy eating and exercise.",
+          "zh": "正因如此，近十年前芝麻街工作室发起了“终身健康习惯”倡议，教导孩子们健康饮食与积极运动。",
+          "linkingTip": "Healthy Habits for Life（终身健康习惯），流畅轻快的头韵节奏。",
+          "clozeTarget": "healthy eating and exercise",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "initiative"
+          ]
+        },
+        {
+          "id": "elm_4",
+          "startMs": 24250,
+          "endMs": 39200,
+          "en": "And today they are taking the unprecedented step of letting produce companies use Sesame Street Muppet characters to get kids excited about eating fruits and vegetables — and they are doing this free of charge. Yes!",
+          "zh": "今天他们迈出了史无前例的一步，允许蔬果企业使用芝麻街玩偶角色来激发孩子们吃水果和蔬菜的热情——而且完全免费。太棒了！",
+          "linkingTip": "free of charge（免费/不收取任何费用），商务与日常皆宜！",
+          "clozeTarget": "doing this free of charge",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "free of charge",
+            "unprecedented"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_elm_1",
+          "clipId": "elmo_healthy_food",
+          "term": "free of charge",
+          "ipa": "/friː ʌv tʃɑːrdʒ/",
+          "pos": "adv. phr.",
+          "meaningZh": "免费地；不收费用",
+          "collocationNote": "比 for free 更礼貌正式，酒店、服务与公益公告高频出现。",
+          "exampleEn": "All community library books can be borrowed free of charge.",
+          "exampleZh": "社区图书馆的所有图书均可免费借阅。"
+        },
+        {
+          "id": "v_elm_2",
+          "clipId": "elmo_healthy_food",
+          "term": "fulfill potential",
+          "ipa": "/fʊlˈfɪl pəˈtenʃəl/",
+          "pos": "v. phr.",
+          "meaningZh": "充分发挥潜能；实现潜力",
+          "collocationNote": "教育与个人成长演讲核心动宾搭配（reach/fulfill one’s full potential）。",
+          "exampleEn": "Encouragement helps young learners fulfill their full potential.",
+          "exampleZh": "鼓励能帮助年幼的学习者充分发挥全部潜能。"
+        },
+        {
+          "id": "v_elm_3",
+          "clipId": "elmo_healthy_food",
+          "term": "answer this call",
+          "ipa": "/ˈænsər ðɪs kɔːl/",
+          "pos": "v. phr.",
+          "meaningZh": "响应号召；回应呼吁",
+          "collocationNote": "call 在此处意为“呼吁/号召”，常搭配 answer the call to action。",
+          "exampleEn": "Hundreds of volunteers answered the call to clean up the coastline.",
+          "exampleZh": "数百名志愿者响应号召前来清理海岸线。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Our mission is to help ... learn and grow and fulfill their potential.",
+        "scenarioZh": "用该励志句式写下你对孩子、学生或自己成长的期待。",
+        "modelAnswer": "Our goal is to help kids get excited about reading and fulfill their creative potential."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/elmo_healthy_food.mp4",
+      "remoteSizeBytes": 865403,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/elmo_healthy_food.jpg",
+      "licenseAttribution": "The First Lady, Elmo, and Rosita Partner for Healthy Food Choices · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "space_needle_exp",
+      "dayTag": "亲子百科 · 0.60 MB",
+      "titleZh": "空间站毛衣针水滴绕轨实验",
+      "titleEn": "Space Knitting Needle Experiment",
+      "sceneTitle": "宇航员亲子科学秀 · 太空静电引力",
+      "summaryZh": "国际空间站宇航员 Don Pettit 趣味科学实验原声（Public Domain）：在太空用纸摩擦毛衣针让水滴像小行星一样绕圈旋转！精学 watch this、rub with 与 squirt out。",
+      "durationLabel": "00:38",
+      "level": "b1",
+      "category": "kidsFamily",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "ndl_1",
+          "startMs": 300,
+          "endMs": 11800,
+          "en": "And so, watch this. Here I have a piece of paper, and I rub the knitting needle with a piece of paper.",
+          "zh": "那么，看好了。我这里有一张纸，我用这张纸来摩擦这根毛衣针。",
+          "linkingTip": "watch this（看好了！），演示科学小实验最抓人的开场口语。",
+          "clozeTarget": "rub the knitting needle",
+          "speaker": "Astronaut Don Pettit",
+          "highlightTerms": [
+            "watch this",
+            "rub"
+          ]
+        },
+        {
+          "id": "ndl_2",
+          "startMs": 11850,
+          "endMs": 17000,
+          "en": "And this knitting needle is a polyethylene knitting needle. It is eight millimeters in diameter.",
+          "zh": "这是一根聚乙烯材质的毛衣针，直径是八毫米。",
+          "linkingTip": "in diameter（直径为……），测量物体尺寸的规范科学口语。",
+          "clozeTarget": "in diameter",
+          "speaker": "Astronaut Don Pettit",
+          "highlightTerms": [
+            "in diameter"
+          ]
+        },
+        {
+          "id": "ndl_3",
+          "startMs": 17050,
+          "endMs": 26800,
+          "en": "And now I am going to take a syringe, squirt drops of water out, and look what happens when those drops of water get close to that charged knitting needle.",
+          "zh": "现在我拿一支注射器挤出几滴水，看看当这些水滴靠近带静电的毛衣针时会发生什么。",
+          "linkingTip": "squirt out（挤出/喷出）；get close to（靠近……）。",
+          "clozeTarget": "look what happens when",
+          "speaker": "Astronaut Don Pettit",
+          "highlightTerms": [
+            "squirt out",
+            "get close to"
+          ]
+        },
+        {
+          "id": "ndl_4",
+          "startMs": 26850,
+          "endMs": 38200,
+          "en": "So this is like a little satellite going around a cylindrical shaped planet — except the physics here is a little bit different.",
+          "zh": "这就像一颗小卫星围绕着圆柱形行星旋转——只不过这里的物理原理略有不同。",
+          "linkingTip": "a little satellite going around（围绕旋转的小卫星），生动类比！",
+          "clozeTarget": "like a little satellite",
+          "speaker": "Astronaut Don Pettit",
+          "highlightTerms": [
+            "satellite"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ndl_1",
+          "clipId": "space_needle_exp",
+          "term": "watch this",
+          "ipa": "/wɒtʃ ðɪs/",
+          "pos": "v. phr.",
+          "meaningZh": "看好了！瞧这个！",
+          "collocationNote": "展示魔术、小实验或炫酷技巧前的万能互动口语。",
+          "exampleEn": "Watch this — if you add vinegar to baking soda, it fizzes right up!",
+          "exampleZh": "看好了——把醋倒进小苏打里，立刻就会冒泡泡！"
+        },
+        {
+          "id": "v_ndl_2",
+          "clipId": "space_needle_exp",
+          "term": "in diameter",
+          "ipa": "/ɪn daɪˈæmɪtər/",
+          "pos": "prep. phr.",
+          "meaningZh": "直径为……",
+          "collocationNote": "类似还有 in length（长）、in height（高）、in depth（深）。",
+          "exampleEn": "The giant pizza was nearly forty centimeters in diameter.",
+          "exampleZh": "那个超大披萨直径接近四十厘米。"
+        },
+        {
+          "id": "v_ndl_3",
+          "clipId": "space_needle_exp",
+          "term": "squirt out",
+          "ipa": "/skwɜːrt aʊt/",
+          "pos": "v. phr.",
+          "meaningZh": "喷出；挤出（液体）",
+          "collocationNote": "画面感极强的日常动词，挤柠檬汁、挤番茄酱或水枪喷水都用它。",
+          "exampleEn": "Be careful not to squirt lemon juice out onto your shirt.",
+          "exampleZh": "小心别把柠檬汁挤到衬衫上了。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Watch this! Look what happens when ... gets close to ...",
+        "scenarioZh": "用英语解说一个你小时候做过的小科学实验（如磁铁、气球静电或浮力）。",
+        "modelAnswer": "Watch this! Look what happens when a rubbed balloon gets close to tiny pieces of paper."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/space_needle_exp.mp4",
+      "remoteSizeBytes": 631749,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/space_needle_exp.jpg",
+      "licenseAttribution": "Science off the Sphere: Knitting Needle Experiment (NASA) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "stem_nutrition_kids",
+      "dayTag": "亲子百科 · 1.69 MB",
+      "titleZh": "宇航员教你太空营养与饮食",
+      "titleEn": "STEMonstration: Space Nutrition",
+      "sceneTitle": "国际空间站实拍 · 宇航员每日食谱",
+      "summaryZh": "NASA 宇航员 Scott Tingle 空间站健康饮食科普原声（Public Domain）：发音如广播般清澈，非常适合青少年与亲子共学，精学 stay healthy、nutritious diet 与 take a look at。",
+      "durationLabel": "00:33",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "stn_1",
+          "startMs": 300,
+          "endMs": 5300,
+          "en": "Hello, and welcome to the International Space Station. My name is Scott Tingle.",
+          "zh": "大家好，欢迎来到国际空间站。我叫斯科特·廷格尔。",
+          "linkingTip": "welcome to（欢迎来到），清晰爽朗的太空课堂开场。",
+          "clozeTarget": "International Space Station",
+          "speaker": "Scott Tingle",
+          "highlightTerms": []
+        },
+        {
+          "id": "stn_2",
+          "startMs": 5350,
+          "endMs": 11200,
+          "en": "Here on the Space Station, we live in a microgravity environment, which makes eating here a very unique experience.",
+          "zh": "在空间站上，我们生活在微重力环境中，这让在这里吃饭成为一种非常独特的体验。",
+          "linkingTip": "a very unique experience（非常独特的体验），which 引导非限制性定语从句。",
+          "clozeTarget": "a very unique experience",
+          "speaker": "Scott Tingle",
+          "highlightTerms": [
+            "unique experience"
+          ]
+        },
+        {
+          "id": "stn_3",
+          "startMs": 11250,
+          "endMs": 15700,
+          "en": "To stay healthy, we have to maintain a nutritious diet, just like we would back on Earth.",
+          "zh": "为了保持健康，我们必须保持营养均衡的饮食，就像在地球上一样。",
+          "linkingTip": "maintain a nutritious diet（保持营养均衡的饮食）；back on Earth（在地球上）。",
+          "clozeTarget": "maintain a nutritious diet",
+          "speaker": "Scott Tingle",
+          "highlightTerms": [
+            "nutritious diet",
+            "stay healthy"
+          ]
+        },
+        {
+          "id": "stn_4",
+          "startMs": 15750,
+          "endMs": 21600,
+          "en": "Let us go take a look at some of our food and drinks, and check out our meal preparation area.",
+          "zh": "让我们去看看我们的一些食物和饮品，再参观一下我们的备餐区吧。",
+          "linkingTip": "take a look at（看一看）连读 /teɪk‿ə lʊk‿æt/；check out（瞧一瞧）。",
+          "clozeTarget": "take a look at",
+          "speaker": "Scott Tingle",
+          "highlightTerms": [
+            "take a look at",
+            "check out"
+          ]
+        },
+        {
+          "id": "stn_5",
+          "startMs": 21650,
+          "endMs": 32900,
+          "en": "During long-duration spaceflight, we have to make sure that we receive enough energy, proteins, and vitamins. Our food lab back on Earth makes sure we get plenty of each.",
+          "zh": "在长期太空飞行期间，我们必须确保摄入足够的能量、蛋白质和维生素。地球上的食品实验室会确保我们每样都能充足摄取。",
+          "linkingTip": "make sure（确保）；plenty of（充足的/大量的），日常高频词组！",
+          "clozeTarget": "enough energy, proteins, and vitamins",
+          "speaker": "Scott Tingle",
+          "highlightTerms": [
+            "make sure",
+            "plenty of"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_stn_1",
+          "clipId": "stem_nutrition_kids",
+          "term": "nutritious diet",
+          "ipa": "/njuːˈtrɪʃəs ˈdaɪət/",
+          "pos": "n. phr.",
+          "meaningZh": "营养丰富的均衡饮食",
+          "collocationNote": "diet 不仅指“节食”，更常指“日常饮食习惯”（a balanced/nutritious diet）。",
+          "exampleEn": "Growing children need a nutritious diet rich in fresh fruit and protein.",
+          "exampleZh": "成长中的孩子需要富含新鲜水果和蛋白质的营养饮食。"
+        },
+        {
+          "id": "v_stn_2",
+          "clipId": "stem_nutrition_kids",
+          "term": "take a look at",
+          "ipa": "/teɪk ə lʊk æt/",
+          "pos": "v. phr.",
+          "meaningZh": "看一看；瞧一下",
+          "collocationNote": "连读高频示范词组：take‿a look‿at，口语极度自然流畅。",
+          "exampleEn": "Come take a look at the rainbow right outside the kitchen window!",
+          "exampleZh": "快来看看厨房窗外的彩虹！"
+        },
+        {
+          "id": "v_stn_3",
+          "clipId": "stem_nutrition_kids",
+          "term": "plenty of",
+          "ipa": "/ˈplenti ʌv/",
+          "pos": "quantifier",
+          "meaningZh": "充足的；大量的（可接可数与不可数名词）",
+          "collocationNote": "口语万能词，如 plenty of water / plenty of time / plenty of books。",
+          "exampleEn": "Drink plenty of water and get enough sleep before the game.",
+          "exampleZh": "比赛前多喝水并保证充足睡眠。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "To stay healthy, we have to ..., just like ...",
+        "scenarioZh": "写一条你自己或家庭坚持的健康生活小习惯。",
+        "modelAnswer": "To stay healthy, we make sure to eat plenty of vegetables and take a short walk after dinner."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/stem_nutrition_kids.mp4",
+      "remoteSizeBytes": 1776615,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/stem_nutrition_kids.jpg",
+      "licenseAttribution": "STEMonstration: Nutrition (NASA ISS) · Public Domain via Wikimedia Commons",
       "isCustom": false
     }
   ]
