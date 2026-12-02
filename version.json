@@ -1,29 +1,29 @@
 {
-  "version": "1.5.0",
-  "buildNumber": 6,
+  "version": "1.6.0",
+  "buildNumber": 7,
   "releasedAt": "2026-12-02",
-  "title": "35 支真原声全景片库（新增 NASA 科普纪录专栏）+ 回原片直跳与 -3 秒重听",
+  "title": "45 支真原声 × 七大题材全景片库（新增名家演讲 + 职场生活）+ 智能续学与字幕字号",
   "notes": [
-    "100% 真人原声片库震撼扩容至 35 支！全新上线「科普纪录」专栏：新增 NASA 火星古海洋、海平面上升、韦伯太空望远镜、阿尔忒弥斯月球基地与阿波罗 11 号登月无线电原声等 10 支精选切片。",
-    "新增「语料 → 回原片重听」直跳闭环：在艾宾浩斯闪卡、表达库与仿写笔记中点击电影图标，一键回到原片语境精听。",
-    "影院播放新增「-3 秒一键回退重听」、Android 音频焦点与切后台自动暂停保护，以及通勤离线包「一键批量缓存」能力。",
-    "全新 CEFR 难度分色徽标（A2 翠绿 / B1 蔚蓝 / B2 鎏金 / C1 绯红），随时可在「我的 → 存储与缓存管理」安全释放空间。"
+    "100% 真人原声片库扩容至 45 支 × 七大题材！全新上线「名家演讲」与「职场生活」两大专栏：新增桑德伯格 & 喜剧人伯克利演讲、奥巴马科学展、诺奖得主伯南克金融课、MIT 工程导论、NOBU 主厨厨房 24 小时与真实职场访谈。",
+    "新增「继续上次精听」智能续学卡片与「字幕字号一键切换（小/标准/大）」，手机、平板与长辈阅读同样清晰舒适。",
+    "七大题材筛选条全新升级专属视觉图标，搭配 CEFR 四色难度徽标与通勤离线包批量缓存，轻松驾驭 45 支全景原声库。",
+    "保持 0 广告、离线优先、语料直跳原片与「我的 → 存储与缓存管理」安全清理空间。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "5C3E940D50428B9C4B050E5E6E1A887CC371C3CFC1F98CC78A2F769A88D1F542",
-      "sizeBytes": 22396518
+      "sha256": "3BA04449C5937357B29C9A61413FB218463E2A22872C1CDD8759DEFB4380C95C",
+      "sizeBytes": 22397426
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "F94338BA9C4790E7E34F4D86CD2AA491150B56CC2DD8C96F944043859A6B796B",
-      "sizeBytes": 20040340
+      "sha256": "7608860B96DB08AE547D90CAE79B9CE6FC9573FAF387D283E8BF5F08997D9EFC",
+      "sizeBytes": 20074016
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "C5FAF653C09F544DB1695DA8802A6DCF5186FE513967A22DC814C0BD0E074347",
-      "sizeBytes": 23829673
+      "sha256": "07C8AE832B76F1D015F84C7F255ED3D74BFA5FBC53D0AAE06CEB9C8E0DF2DCE6",
+      "sizeBytes": 23830581
     }
   }
 }

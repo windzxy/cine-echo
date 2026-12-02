@@ -1,7 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-02",
-  "description": "CineEcho 100% 真实原声云端动态片库（32 支云端切片 + 3 支内置 = 35 支电影/NASA 科普原声，覆盖 A2–C1 与五大题材）",
+  "description": "CineEcho 100% 真实原声云端动态片库（42 支云端切片 + 3 支内置 = 45 支全景原声，覆盖 A2–C1 与七大题材）",
   "clips": [
     {
       "id": "charade_alpine_cafe",
@@ -3758,6 +3758,1019 @@
       "thumbnailAssetPath": "",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nasa_artemis_moonbase.jpg",
       "licenseAttribution": "NASA Artemis Official Trailer / Public Domain",
+      "isCustom": false
+    },
+    {
+      "id": "sandberg_berkeley_thanks",
+      "dayTag": "名家演讲 · 1.53 MB",
+      "titleZh": "桑德伯格 · 伯克利毕业演讲",
+      "titleEn": "Sheryl Sandberg · UC Berkeley",
+      "sceneTitle": "硅谷高管演讲 · 排比修辞与感恩反思",
+      "summaryZh": "前 Meta 首席运营官桑德伯格 UC Berkeley 毕业典礼主题演讲原声（CC-BY）：教科书级演讲排比句式，精学 cheer someone on、dry your tears 与 mark the end of one era。",
+      "durationLabel": "00:35",
+      "level": "b1",
+      "category": "publicSpeaking",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "sbk_1",
+          "startMs": 400,
+          "endMs": 7300,
+          "en": "Today is a day of celebration. A day to celebrate all the hard work that got you to this moment.",
+          "zh": "今天是值得庆贺的一天，庆祝一路将你们带到此刻的所有辛勤付出。",
+          "linkingTip": "got you to this moment（把你带到这一刻），极富仪式感的演讲金句！",
+          "clozeTarget": "got you to this moment",
+          "speaker": "Sheryl Sandberg",
+          "highlightTerms": [
+            "celebration"
+          ]
+        },
+        {
+          "id": "sbk_2",
+          "startMs": 7350,
+          "endMs": 12400,
+          "en": "Today is a day of thanks. A day to thank all the people who helped you get here.",
+          "zh": "今天也是感恩的一天，感谢所有帮助你们走到这里的人。",
+          "linkingTip": "Today is a day of ... 经典三段式排比节奏，跟读练演说气场绝佳！",
+          "clozeTarget": "helped you get here",
+          "speaker": "Sheryl Sandberg",
+          "highlightTerms": []
+        },
+        {
+          "id": "sbk_3",
+          "startMs": 12450,
+          "endMs": 18500,
+          "en": "The people who taught you and nurtured you, cheered you on, and dried your tears.",
+          "zh": "那些教导你们、滋养你们、为你们加油鼓劲、为你擦干眼泪的人。",
+          "linkingTip": "cheer someone on（为某人加油打气）；nurture（悉心培育）。",
+          "clozeTarget": "cheered you on",
+          "speaker": "Sheryl Sandberg",
+          "highlightTerms": [
+            "nurtured",
+            "cheered you on"
+          ]
+        },
+        {
+          "id": "sbk_4",
+          "startMs": 18600,
+          "endMs": 24500,
+          "en": "Or at least didn't write on you with a Sharpie when you fell asleep at a party.",
+          "zh": "或者至少在你派对睡着时，没拿马克笔往你脸上乱画的人。",
+          "linkingTip": "温情排比后接美式冷幽默反转，听众笑声中学会演讲节奏控制！",
+          "clozeTarget": "fell asleep",
+          "speaker": "Sheryl Sandberg",
+          "highlightTerms": []
+        },
+        {
+          "id": "sbk_5",
+          "startMs": 24800,
+          "endMs": 35000,
+          "en": "Today is a day of reflection, because today marks the end of one era of your life and the beginning of something new.",
+          "zh": "今天也是反思的一天，因为今天标志着你人生一个时代的落幕，以及崭新篇章的开启。",
+          "linkingTip": "marks the end of one era（标志着一个时代的终结），雅思/职场总结满分句型！",
+          "clozeTarget": "end of one era",
+          "speaker": "Sheryl Sandberg",
+          "highlightTerms": [
+            "reflection",
+            "marks the end of"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_sbk_1",
+          "clipId": "sandberg_berkeley_thanks",
+          "term": "cheer on",
+          "ipa": "/tʃɪr ɒn/",
+          "pos": "phr. v.",
+          "meaningZh": "为……加油打气；喝彩鼓劲",
+          "collocationNote": "代词放中间：cheer you on / cheer them on，温暖地道口语！",
+          "exampleEn": "My friends were cheering me on throughout the entire marathon.",
+          "exampleZh": "整场马拉松下来，我的朋友们一直在为我呐喊助威。"
+        },
+        {
+          "id": "v_sbk_2",
+          "clipId": "sandberg_berkeley_thanks",
+          "term": "reflection",
+          "ipa": "/rɪˈflekʃən/",
+          "pos": "n.",
+          "meaningZh": "反思；深思；倒影",
+          "collocationNote": "职场复盘常用：a moment of quiet reflection（静心复盘的时刻）。",
+          "exampleEn": "Taking ten minutes for evening reflection sharpens tomorrow's focus.",
+          "exampleZh": "每晚花十分钟复盘反思，能让明天的专注度更高。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Today marks the end of ... and the beginning of ...",
+        "scenarioZh": "在项目收官、毕业或新计划启动时，写一句大气优雅的英文总结。",
+        "modelAnswer": "Today marks the end of passive memorizing and the beginning of real cinema listening."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/sandberg_berkeley_thanks.mp4",
+      "remoteSizeBytes": 1601181,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sandberg_berkeley_thanks.jpg",
+      "licenseAttribution": "Sheryl Sandberg UC Berkeley Commencement Keynote · CC-BY via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "jobrani_berkeley_comedy",
+      "dayTag": "名家演讲 · 2.46 MB",
+      "titleZh": "马兹·乔布拉尼 · 喜剧脱口秀演讲",
+      "titleEn": "Maz Jobrani · Comedy Keynote",
+      "sceneTitle": "爆笑美式脱口秀 · 轻松幽默演说节奏",
+      "summaryZh": "知名喜剧演员 UC Berkeley 毕业典礼爆笑原声演讲（CC-BY）：全程笑点密集且干净地道，精学 arduous、on your way、gotta tell you 与 surreal。",
+      "durationLabel": "00:44",
+      "level": "b1",
+      "category": "publicSpeaking",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "jbr_1",
+          "startMs": 400,
+          "endMs": 12200,
+          "en": "After five arduous years... some of you six, a few of you seven. If you've been here seven years, you probably don't know what arduous means.",
+          "zh": "历经五年艰苦寒窗……有的人六年，还有少数人读了七年。如果你在这儿待了七年，大概还不知道 arduous（艰苦的）是什么意思吧。",
+          "linkingTip": "arduous /ˈɑːrdʒuəs/（艰苦费力的），脱口秀现挂高级词笑果十足！",
+          "clozeTarget": "arduous years",
+          "speaker": "Maz Jobrani",
+          "highlightTerms": [
+            "arduous"
+          ]
+        },
+        {
+          "id": "jbr_2",
+          "startMs": 13800,
+          "endMs": 22500,
+          "en": "So after seven hard years of work, you're graduating — congratulations, you're on your way!",
+          "zh": "所以经过七年苦读，你们终于毕业了——恭喜，你们踏上人生新征程啦！",
+          "linkingTip": "you're on your way（你正迈向成功/踏上征程），极富鼓励性的口语！",
+          "clozeTarget": "on your way",
+          "speaker": "Maz Jobrani",
+          "highlightTerms": [
+            "on your way"
+          ]
+        },
+        {
+          "id": "jbr_3",
+          "startMs": 27500,
+          "endMs": 37800,
+          "en": "Today is about you. So let me spend the next hour and a half telling you about me. No, it won't be an hour and a half — about twenty minutes, anyway.",
+          "zh": "今天的主角是你们。所以请容我用接下来一个半小时好好聊聊我自己。开玩笑啦，不用一个半小时——大概二十分钟左右吧。",
+          "linkingTip": "美式脱口秀经典“反向铺垫抖包袱”，注意 about 弱读为 'bout！",
+          "clozeTarget": "hour and a half",
+          "speaker": "Maz Jobrani",
+          "highlightTerms": [
+            "about you"
+          ]
+        },
+        {
+          "id": "jbr_4",
+          "startMs": 37900,
+          "endMs": 43800,
+          "en": "Guys, I gotta tell you, I can't believe I'm giving this commencement speech right now. It's very surreal to me.",
+          "zh": "伙计们，我得跟你们说，真不敢相信我此刻正站在这里做毕业演讲，感觉太梦幻不真实了。",
+          "linkingTip": "surreal /səˈriːəl/（超现实的/像做梦一样的），英美剧高频情感词！",
+          "clozeTarget": "very surreal",
+          "speaker": "Maz Jobrani",
+          "highlightTerms": [
+            "gotta tell you",
+            "surreal"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_jbr_1",
+          "clipId": "jobrani_berkeley_comedy",
+          "term": "arduous",
+          "ipa": "/ˈɑːrdʒuəs/",
+          "pos": "adj.",
+          "meaningZh": "艰苦的；费力的；艰难漫长的",
+          "collocationNote": "比 hard 更高级书面：an arduous journey（一段艰苦的旅程）。",
+          "exampleEn": "Reaching the summit was an arduous climb, yet the view rewarded every step.",
+          "exampleZh": "登顶之路异常艰辛，但山顶风光让每一步都值回票价。"
+        },
+        {
+          "id": "v_jbr_2",
+          "clipId": "jobrani_berkeley_comedy",
+          "term": "surreal",
+          "ipa": "/səˈriːəl/",
+          "pos": "adj.",
+          "meaningZh": "超现实的；梦幻般不真实的",
+          "collocationNote": "获奖、圆梦或置身奇景时的真实感叹：It feels completely surreal!",
+          "exampleEn": "Hearing our song played in a packed stadium felt completely surreal.",
+          "exampleZh": "在座无虚席的体育场里听到我们的歌，感觉像做梦一样不真实。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I gotta tell you, it's very surreal to ...",
+        "scenarioZh": "分享一次让你觉得“像做梦一样不可思议”的圆梦瞬间。",
+        "modelAnswer": "I gotta tell you, it feels very surreal to watch an English movie without subtitles and get every joke."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/jobrani_berkeley_comedy.mp4",
+      "remoteSizeBytes": 2575507,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/jobrani_berkeley_comedy.jpg",
+      "licenseAttribution": "Maz Jobrani UC Berkeley Commencement Keynote · CC-BY via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "obama_science_fair_lego",
+      "dayTag": "名家演讲 · 1.42 MB",
+      "titleZh": "奥巴马 · 白宫科学展与乐高发明",
+      "titleEn": "Barack Obama · Science Fair",
+      "sceneTitle": "现代总统演说 · 魅力停顿与风趣叙事",
+      "summaryZh": "奥巴马 2016 白宫科学展原声演说（公有领域）：跟读公认的现代美式演说标杆，感受从容停顿与亲切幽默，精学 annual、prototype 与 disabled。",
+      "durationLabel": "00:40",
+      "level": "b2",
+      "category": "publicSpeaking",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "obm_1",
+          "startMs": 300,
+          "endMs": 12400,
+          "en": "But some of the best moments that I've had as President have involved science and our annual Science Fair.",
+          "zh": "但我担任总统以来最棒的一些时刻，都与科学以及我们一年一度的白宫科学展有关。",
+          "linkingTip": "annual /ˈænjuəl/（一年一度的）；体会奥巴马标志性的慢速清晰重音！",
+          "clozeTarget": "annual Science Fair",
+          "speaker": "President Obama",
+          "highlightTerms": [
+            "involved",
+            "annual"
+          ]
+        },
+        {
+          "id": "obm_2",
+          "startMs": 12500,
+          "endMs": 21900,
+          "en": "I mean, I have shot a marshmallow out of a cannon directly under Lincoln's portrait.",
+          "zh": "我是说，我可是在林肯肖像画正下方用空气炮发射过棉花糖的人。",
+          "linkingTip": "I mean 引出具体生动例证；portrait /ˈpɔːrtrət/（肖像画）。",
+          "clozeTarget": "marshmallow out of a cannon",
+          "speaker": "President Obama",
+          "highlightTerms": [
+            "portrait"
+          ]
+        },
+        {
+          "id": "obm_3",
+          "startMs": 22000,
+          "endMs": 34500,
+          "en": "I've learned about prototypes from six-year-old Girl Scouts who built a page-turning machine out of Legos for people who might be disabled — there they are!",
+          "zh": "我还跟六岁的女童子军学过“产品原型”的概念，她们用乐高为残障人士造了一台自动翻书机——瞧，她们就在那儿！",
+          "linkingTip": "prototype（产品原型）；built ... out of（用……材料搭建），产品经理必背词！",
+          "clozeTarget": "learned about prototypes",
+          "speaker": "President Obama",
+          "highlightTerms": [
+            "prototypes",
+            "out of"
+          ]
+        },
+        {
+          "id": "obm_4",
+          "startMs": 36200,
+          "endMs": 39600,
+          "en": "Good to see you guys.",
+          "zh": "很高兴再次见到你们这群小家伙。",
+          "linkingTip": "Good to see you guys 极自然温暖的寒暄收尾。",
+          "clozeTarget": "Good to see you",
+          "speaker": "President Obama",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_obm_1",
+          "clipId": "obama_science_fair_lego",
+          "term": "prototype",
+          "ipa": "/ˈproʊtətaɪp/",
+          "pos": "n.",
+          "meaningZh": "原型；雏形；样机",
+          "collocationNote": "科技、设计与创业绝对高频词：build a working prototype（搭出可运行原型）。",
+          "exampleEn": "The students built a working prototype over a single weekend.",
+          "exampleZh": "学生们仅用一个周末就做出了可运行的样机。"
+        },
+        {
+          "id": "v_obm_2",
+          "clipId": "obama_science_fair_lego",
+          "term": "annual",
+          "ipa": "/ˈænjuəl/",
+          "pos": "adj.",
+          "meaningZh": "一年一度的；年度的",
+          "collocationNote": "搭配：annual report（年报）、annual review（年度评审）。",
+          "exampleEn": "Our team hosts an annual hackathon every autumn.",
+          "exampleZh": "我们团队每年秋天都会举办一次年度黑客松。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Some of the best moments I've had have involved ...",
+        "scenarioZh": "分享一段你学习或工作中最有成就感的回忆。",
+        "modelAnswer": "Some of the best moments I've had this year have involved building a prototype that solves a real problem."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/obama_science_fair_lego.mp4",
+      "remoteSizeBytes": 1490198,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/obama_science_fair_lego.jpg",
+      "licenseAttribution": "White House Science Fair (2016) · US Government Public Domain",
+      "isCustom": false
+    },
+    {
+      "id": "bernanke_fed_intro",
+      "dayTag": "名家演讲 · C1 · 1.02 MB",
+      "titleZh": "伯南克 · 诺奖得主大学金融课",
+      "titleEn": "Ben Bernanke · Fed Lecture",
+      "sceneTitle": "高阶 C1 商科课堂 · 前美联储主席开场白",
+      "summaryZh": "诺贝尔经济学奖得主、前美联储主席伯南克大学公开课原声（公有领域）：从容儒雅的顶级商科/学术演说，精学 line of work、engaging with、get off the scene 与 points of view。",
+      "durationLabel": "00:39",
+      "level": "c1",
+      "category": "publicSpeaking",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "bnk_1",
+          "startMs": 300,
+          "endMs": 9600,
+          "en": "Thank you very much, President Knapp. Gee, this is great. This is what I used to do before I got in this line of work for 23 years.",
+          "zh": "非常感谢纳普校长。天哪，这种感觉太棒了。在我干现在这行之前，我整整教了 23 年书。",
+          "linkingTip": "line of work（行业/这一行），比 job / industry 更地道老练的职场表达！",
+          "clozeTarget": "line of work",
+          "speaker": "Dr. Ben Bernanke",
+          "highlightTerms": [
+            "line of work"
+          ]
+        },
+        {
+          "id": "bnk_2",
+          "startMs": 9700,
+          "endMs": 18000,
+          "en": "And I've always enjoyed engaging with college students. So thank you for being here, and I hope we do have a good conversation.",
+          "zh": "我一直很享受与大学生们交流互动。感谢各位到来，希望我们能有一场精彩的对话。",
+          "linkingTip": "engaging with（深度互动交流）；do have 加助动词 do 表诚恳强调！",
+          "clozeTarget": "engaging with",
+          "speaker": "Dr. Ben Bernanke",
+          "highlightTerms": [
+            "engaging with"
+          ]
+        },
+        {
+          "id": "bnk_3",
+          "startMs": 18600,
+          "endMs": 25600,
+          "en": "Let me particularly thank President Knapp and Professor Fort and George Washington University.",
+          "zh": "请允许我特别感谢纳普校长、福特教授以及乔治华盛顿大学。",
+          "linkingTip": "Let me particularly thank... 正式公开演讲致谢标准高雅句式！",
+          "clozeTarget": "particularly thank",
+          "speaker": "Dr. Ben Bernanke",
+          "highlightTerms": [
+            "particularly"
+          ]
+        },
+        {
+          "id": "bnk_4",
+          "startMs": 25800,
+          "endMs": 38400,
+          "en": "As everybody here knows, these lectures are part of a real course, and after I get off the scene there will be other professors talking about other aspects of the Fed, and you'll hear different points of view, which is great.",
+          "zh": "在座各位都知道，这些讲座是正式课程的一部分；我讲完退场后还会有其他教授探讨美联储的其他面向，大家能听到不同观点，这非常棒。",
+          "linkingTip": "aspects of（……的各个方面）；different points of view（不同的视角观点）。",
+          "clozeTarget": "different points of view",
+          "speaker": "Dr. Ben Bernanke",
+          "highlightTerms": [
+            "aspects",
+            "points of view"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_bnk_1",
+          "clipId": "bernanke_fed_intro",
+          "term": "line of work",
+          "ipa": "/laɪn ɒv wɜːrk/",
+          "pos": "n. phr.",
+          "meaningZh": "行业；行当；从事的工作领域",
+          "collocationNote": "欧美社交询问职业最自然问法：What line of work are you in?",
+          "exampleEn": "In my line of work, clear written communication matters every single day.",
+          "exampleZh": "在我们这一行，清晰的书面沟通每天都至关重要。"
+        },
+        {
+          "id": "v_bnk_2",
+          "clipId": "bernanke_fed_intro",
+          "term": "point of view",
+          "ipa": "/pɔɪnt ɒv vjuː/",
+          "pos": "n. phr.",
+          "meaningZh": "观点；看法；视角",
+          "collocationNote": "会议讨论高频词：from a user's point of view（从用户视角来看）。",
+          "exampleEn": "Listening to different points of view helps us spot blind spots early.",
+          "exampleZh": "倾听不同观点能帮助我们及早发现盲区。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "In my line of work, hearing different points of view ...",
+        "scenarioZh": "从你的职业或学习视角出发，写一句关于“多角度交流价值”的英文。",
+        "modelAnswer": "In my line of work, hearing different points of view from designers and engineers always leads to a better product."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/bernanke_fed_intro.mp4",
+      "remoteSizeBytes": 1064733,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/bernanke_fed_intro.jpg",
+      "licenseAttribution": "Federal Reserve Chairman Bernanke Lecture Series · US Government Public Domain",
+      "isCustom": false
+    },
+    {
+      "id": "mit_engineering_science",
+      "dayTag": "名家演讲 · 279 KB",
+      "titleZh": "MIT 公开课 · 科学 vs 工程的本质",
+      "titleEn": "MIT 6.002x · What Is Engineering",
+      "sceneTitle": "麻省理工名师课堂 · 极简深刻科技英语",
+      "summaryZh": "麻省理工学院 MIT 6.002x 经典公开课原声（仅 279 KB，CC-BY）：用 30 秒讲透科学与工程的本质区别，精学 in the grand scheme of things、purposeful 与 In other words。",
+      "durationLabel": "00:32",
+      "level": "b2",
+      "category": "publicSpeaking",
+      "palette": "emeraldBench",
+      "lines": [
+        {
+          "id": "mit_1",
+          "startMs": 200,
+          "endMs": 9600,
+          "en": "So before we start, I'd like to spend some time discussing where exactly such a circuits and electronics course fits within the grand scheme of things.",
+          "zh": "在正式开课之前，我想先花点时间聊聊电路与电子学课程在整个知识版图中的确切位置。",
+          "linkingTip": "the grand scheme of things（宏观大局/整个体系版图），顶级学术演讲词组！",
+          "clozeTarget": "grand scheme of things",
+          "speaker": "MIT Professor",
+          "highlightTerms": [
+            "grand scheme of things"
+          ]
+        },
+        {
+          "id": "mit_2",
+          "startMs": 9700,
+          "endMs": 18700,
+          "en": "We will start by trying to understand: what is engineering? Well, engineering is the purposeful use of science, where science itself is the study of what is.",
+          "zh": "我们先试着理解：什么是工程？工程就是有目的地运用科学；而科学本身则是对“客观存在”的研究。",
+          "linkingTip": "purposeful use of science（有目的地运用科学），凝练精准的 MIT 定义！",
+          "clozeTarget": "purposeful use of science",
+          "speaker": "MIT Professor",
+          "highlightTerms": [
+            "purposeful"
+          ]
+        },
+        {
+          "id": "mit_3",
+          "startMs": 18800,
+          "endMs": 25100,
+          "en": "In other words, it's the study of nature. With engineering, we are now focused on what we make of nature.",
+          "zh": "换句话说，科学研究自然规律；而在工程学里，我们专注的是如何利用自然去创造。",
+          "linkingTip": "In other words（换句话说）；make of（利用……造就/理解）。",
+          "clozeTarget": "In other words",
+          "speaker": "MIT Professor",
+          "highlightTerms": [
+            "in other words"
+          ]
+        },
+        {
+          "id": "mit_4",
+          "startMs": 25200,
+          "endMs": 31400,
+          "en": "It's what we build. It's how we can use science to help humanity.",
+          "zh": "它是我们亲手建造的一切，是我们如何用科学造福全人类。",
+          "linkingTip": "两句简短有力的排比收尾，充满工程师使命感！",
+          "clozeTarget": "help humanity",
+          "speaker": "MIT Professor",
+          "highlightTerms": [
+            "humanity"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_mit_1",
+          "clipId": "mit_engineering_science",
+          "term": "in the grand scheme of things",
+          "ipa": "/ɪn ðə ɡrænd skiːm ɒv θɪŋz/",
+          "pos": "idiom",
+          "meaningZh": "从宏大格局来看；从长远大局来看",
+          "collocationNote": "外企汇报与雅思口语高分杀手锏：In the grand scheme of things, this delay is minor.",
+          "exampleEn": "In the grand scheme of things, ten minutes of daily practice adds up to mastery.",
+          "exampleZh": "从长远来看，每天十分钟的练习终会汇聚成精通。"
+        },
+        {
+          "id": "v_mit_2",
+          "clipId": "mit_engineering_science",
+          "term": "in other words",
+          "ipa": "/ɪn ˈʌðər wɜːrdz/",
+          "pos": "phr.",
+          "meaningZh": "换句话说；也就是说",
+          "collocationNote": "把复杂概念讲通俗的万能过渡短语。",
+          "exampleEn": "In other words, listening comes first and speaking follows naturally.",
+          "exampleZh": "换句话说，先有海量精听输入，流利口语便会水到渠成。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "In other words, ... is focused on how we can ...",
+        "scenarioZh": "用一句话通俗定义你所在的专业或最喜欢的一项技能。",
+        "modelAnswer": "In other words, great UI engineering is focused on how we can make complex tools feel effortless."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/mit_engineering_science.mp4",
+      "remoteSizeBytes": 286122,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/mit_engineering_science.jpg",
+      "licenseAttribution": "MITx 6.002x Circuits & Electronics · CC-BY via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nobu_chef_morning",
+      "dayTag": "职场生活 · 1.30 MB",
+      "titleZh": "NOBU 主厨 · 星级厨房清晨日程",
+      "titleEn": "NOBU Singapore · Chef Routine",
+      "sceneTitle": "真实国际职场 Vlog · 跨国餐饮排班与自我介绍",
+      "summaryZh": "新加坡四季酒店 NOBU 行政主厨真实职场 Vlog 原声（CC-BY）：体验真实跨国职场英语（旅英 20 年日籍主厨），轻松掌握 based in、executive chef、tidy up the schedule 与 one by one。",
+      "durationLabel": "00:34",
+      "level": "a2",
+      "category": "realLifeVlog",
+      "palette": "centralPerk",
+      "lines": [
+        {
+          "id": "ncm_1",
+          "startMs": 300,
+          "endMs": 7100,
+          "en": "I'm Hideki Maeda. I'm Japanese. I was based in the UK for a long time — like over 20 years.",
+          "zh": "我叫前田秀树，日本人。我之前常驻英国很长时间——大概二十多年。",
+          "linkingTip": "be based in（常驻/总部位于某地）跨国职场自我介绍必背短语！",
+          "clozeTarget": "based in the UK",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "based in"
+          ]
+        },
+        {
+          "id": "ncm_2",
+          "startMs": 7200,
+          "endMs": 11200,
+          "en": "Now I'm the executive chef of Nobu Singapore in Four Seasons Hotel.",
+          "zh": "现在我在新加坡四季酒店担任 NOBU 餐厅的行政总厨。",
+          "linkingTip": "executive chef（行政主厨），酒店餐饮行业核心职称。",
+          "clozeTarget": "executive chef",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "executive"
+          ]
+        },
+        {
+          "id": "ncm_3",
+          "startMs": 15200,
+          "endMs": 20200,
+          "en": "So I normally start like 10:30 AM, 11:00 AM in the morning.",
+          "zh": "所以我通常上午十点半、十一点左右开始一天的工作。",
+          "linkingTip": "normally start（通常几点开工），描述日常作息极实用！",
+          "clozeTarget": "normally start",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "normally"
+          ]
+        },
+        {
+          "id": "ncm_4",
+          "startMs": 20300,
+          "endMs": 28500,
+          "en": "And we need to check a lot of stages — delivery, chefs, events, everything, meetings, etcetera.",
+          "zh": "我们需要逐项核对很多环节——食材配送、厨师班次、宴会活动、会议等等。",
+          "linkingTip": "真实国际团队口语！在真实外企里学会听懂全球多元口音同样重要。",
+          "clozeTarget": "check a lot of",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ncm_5",
+          "startMs": 28600,
+          "endMs": 34000,
+          "en": "So I just need to tidy up the schedule for us, and then I add them up one by one.",
+          "zh": "所以我得先帮大家理顺日程，再一件一件依次落实。",
+          "linkingTip": "tidy up（整理理顺）；one by one（逐一/一个接一个）。",
+          "clozeTarget": "one by one",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "tidy up",
+            "one by one"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ncm_1",
+          "clipId": "nobu_chef_morning",
+          "term": "based in",
+          "ipa": "/beɪst ɪn/",
+          "pos": "phr.",
+          "meaningZh": "常驻于；总部设在",
+          "collocationNote": "外企自我介绍黄金句：I am currently based in Singapore / Shenzhen.",
+          "exampleEn": "Our design team is based in London, while engineering works across Asia.",
+          "exampleZh": "我们的设计团队常驻伦敦，研发团队则分布在亚洲各地。"
+        },
+        {
+          "id": "v_ncm_2",
+          "clipId": "nobu_chef_morning",
+          "term": "tidy up",
+          "ipa": "/ˈtaɪdi ʌp/",
+          "pos": "phr. v.",
+          "meaningZh": "整理干净；理顺（房间/日程/代码）",
+          "collocationNote": "英式与国际英语高频动词短语：tidy up the schedule / tidy up the kitchen。",
+          "exampleEn": "Let me tidy up my notes before sending out the meeting summary.",
+          "exampleZh": "发会议纪要前我先把笔记整理清晰。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I am based in ... I normally start around ... and tidy up ... one by one.",
+        "scenarioZh": "用简明自然的职场英文介绍一下你所在的城市与每天开工流程。",
+        "modelAnswer": "I am based in Shanghai; I normally start around 9:30 AM and tidy up my daily tasks one by one."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nobu_chef_morning.mp4",
+      "remoteSizeBytes": 1363720,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nobu_chef_morning.jpg",
+      "licenseAttribution": "24 Hours in a Celebrity Chef Restaurant: NOBU · CC-BY via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "nobu_chef_passion",
+      "dayTag": "职场生活 · 1.55 MB",
+      "titleZh": "NOBU 主厨 · 从洗碗工到热爱烹饪",
+      "titleEn": "NOBU · Finding Passion",
+      "sceneTitle": "真实职业成长 Vlog · 异国打拼与厨艺热爱",
+      "summaryZh": "NOBU 星级主厨讲述自己 18 岁入行洗碗、远赴英国发现烹饪热爱的真实职场故事（CC-BY），精学 a bit confused、passion for、cooking techniques 与 ingredients。",
+      "durationLabel": "00:38",
+      "level": "a2",
+      "category": "realLifeVlog",
+      "palette": "autumnIvy",
+      "lines": [
+        {
+          "id": "ncp_1",
+          "startMs": 200,
+          "endMs": 12600,
+          "en": "I started cooking at age of 18. So for the first few years, I was a bit confused — like a lot of commis jobs, dishwashing, etcetera.",
+          "zh": "我 18 岁开始入行学厨。头几年其实有点迷茫——做了很多学徒杂活、洗盘子之类的。",
+          "linkingTip": "for the first few years（头几年）；a bit confused（有点迷茫），面试讲成长极好用！",
+          "clozeTarget": "first few years",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "confused"
+          ]
+        },
+        {
+          "id": "ncp_2",
+          "startMs": 12800,
+          "endMs": 19600,
+          "en": "But after that, once when I start cooking, I discovered more fun to be a chef.",
+          "zh": "但在那之后，当我真正开始掌勺烹饪时，我发现了当厨师的更多乐趣。",
+          "linkingTip": "discovered（发掘/体会到），表达兴趣萌芽的自然词汇。",
+          "clozeTarget": "discovered more fun",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "discovered"
+          ]
+        },
+        {
+          "id": "ncp_3",
+          "startMs": 20000,
+          "endMs": 28800,
+          "en": "And after I moved to England, UK, and then I joined the kitchen team, I got more passion for being a chef.",
+          "zh": "后来我搬去英国并加入那里的厨房团队，对当厨师燃起了更炽热的热爱。",
+          "linkingTip": "passion for（对……的热爱），英文简历与面试高频核心词！",
+          "clozeTarget": "passion for",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "passion for"
+          ]
+        },
+        {
+          "id": "ncp_4",
+          "startMs": 28900,
+          "endMs": 37600,
+          "en": "I had never seen these cooking techniques, ingredients, and saw a lot of different background chefs. So that makes it more unique.",
+          "zh": "我以前从未见过那些烹饪技法和食材，也结识了来自不同文化背景的厨师，这让一切变得独一无二。",
+          "linkingTip": "cooking techniques（烹饪技法）；ingredients（食材/原料）；unique（独特的）。",
+          "clozeTarget": "cooking techniques",
+          "speaker": "Chef Hideki",
+          "highlightTerms": [
+            "techniques",
+            "ingredients",
+            "unique"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ncp_1",
+          "clipId": "nobu_chef_passion",
+          "term": "ingredients",
+          "ipa": "/ɪnˈɡriːdiənts/",
+          "pos": "n. (pl.)",
+          "meaningZh": "食材；原料；关键要素",
+          "collocationNote": "美食点餐与比喻双栖词：fresh ingredients（新鲜食材）、key ingredients for success。",
+          "exampleEn": "Great cooking always begins with fresh, seasonal ingredients.",
+          "exampleZh": "美味佳肴总是始于新鲜的应季食材。"
+        },
+        {
+          "id": "v_ncp_2",
+          "clipId": "nobu_chef_passion",
+          "term": "unique",
+          "ipa": "/juːˈniːk/",
+          "pos": "adj.",
+          "meaningZh": "独一无二的；独特的",
+          "collocationNote": "注意前面用 a unique（不是 an），因为发音以辅音 /j/ 开头！",
+          "exampleEn": "Every person brings a unique perspective to the team.",
+          "exampleZh": "每个人都为团队带来独一无二的视角。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "For the first few ..., I was a bit confused, but once I ..., I got more passion for ...",
+        "scenarioZh": "讲述一项你起初觉得有点难、上手后却越来越热爱的技能或爱好。",
+        "modelAnswer": "For the first few weeks I was a bit confused by native speed, but once I practiced shadowing, I got real passion for English."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/nobu_chef_passion.mp4",
+      "remoteSizeBytes": 1626499,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/nobu_chef_passion.jpg",
+      "licenseAttribution": "24 Hours in a Celebrity Chef Restaurant: NOBU · CC-BY via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "working_families_workplace",
+      "dayTag": "职场生活 · 796 KB",
+      "titleZh": "职场峰会 · 在工作中成长与卓越",
+      "titleEn": "Working Families · Workplace",
+      "sceneTitle": "真实美式职场访谈 · 职场环境与晋升对话",
+      "summaryZh": "白宫职场家庭峰会现场访谈原声（仅 796 KB，公有领域）：纯正现代美式脱口秀/职场访谈语流，精学 lively discussion、workforce、made up of 与 excel。",
+      "durationLabel": "00:32",
+      "level": "b2",
+      "category": "realLifeVlog",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "wfw_1",
+          "startMs": 100,
+          "endMs": 10600,
+          "en": "But it has been, all day long here, and that lively group discussion which has preceded us, talking about the role of women in the workplace...",
+          "zh": "今天一整天这里气氛都很热烈，就在我们之前的圆桌讨论也在探讨女性在职场中的角色……",
+          "linkingTip": "lively group discussion（热烈的分组讨论）；preceded（在……之前）。",
+          "clozeTarget": "in the workplace",
+          "speaker": "Robin Roberts",
+          "highlightTerms": [
+            "lively",
+            "workplace"
+          ]
+        },
+        {
+          "id": "wfw_2",
+          "startMs": 10700,
+          "endMs": 21700,
+          "en": "...and the fact that nearly half of the workforce is made up of women. Yet when you see the Fortune 500 companies, only 24 women are CEOs. That is less than 5 percent.",
+          "zh": "……事实上近半数劳动力由女性组成；然而放眼财富 500 强企业，女性 CEO 仅有 24 位，占比不到 5%。",
+          "linkingTip": "be made up of（由……组成）；workforce（全体劳动力/员工），雅思图表必背！",
+          "clozeTarget": "made up of",
+          "speaker": "Robin Roberts",
+          "highlightTerms": [
+            "workforce",
+            "made up of"
+          ]
+        },
+        {
+          "id": "wfw_3",
+          "startMs": 21800,
+          "endMs": 31600,
+          "en": "And like everyone, if you're involved in any type of work, you want to be in an environment where you can excel and you can grow. — Absolutely. — So what do we need to do to change that environment?",
+          "zh": "和所有人一样，无论从事哪份工作，你都希望能身处一个能让你大放异彩、不断成长的环境。——完全同意。——那我们该做些什么来改变这种环境呢？",
+          "linkingTip": "excel /ɪkˈsel/（脱颖而出/表现卓越），职场面试高光动词！",
+          "clozeTarget": "excel and you can grow",
+          "speaker": "Robin Roberts & Michelle Obama",
+          "highlightTerms": [
+            "excel",
+            "environment"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_wfw_1",
+          "clipId": "working_families_workplace",
+          "term": "excel",
+          "ipa": "/ɪkˈsel/",
+          "pos": "v.",
+          "meaningZh": "擅长；出类拔萃；表现卓越",
+          "collocationNote": "搭配：excel at / excel in（在某领域出类拔萃）。",
+          "exampleEn": "People do their best work in a team where they can excel and grow.",
+          "exampleZh": "在能让自己脱颖而出并持续成长的团队里，人们会发挥出最佳水平。"
+        },
+        {
+          "id": "v_wfw_2",
+          "clipId": "working_families_workplace",
+          "term": "made up of",
+          "ipa": "/meɪd ʌp ɒv/",
+          "pos": "phr.",
+          "meaningZh": "由……组成（同义 consist of）",
+          "collocationNote": "口语与报告万能组成句型：The committee is made up of five experts.",
+          "exampleEn": "The CineEcho library is made up of 100 percent real original audio.",
+          "exampleZh": "CineEcho 片库完全由 100% 真实原声组成。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "You want to be in an environment where you can excel and grow.",
+        "scenarioZh": "英文面试回答“你在寻找怎样的团队氛围”时的高分答案。",
+        "modelAnswer": "I am looking for a collaborative environment where engineers can excel, share feedback openly, and grow together."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/working_families_workplace.mp4",
+      "remoteSizeBytes": 814890,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/working_families_workplace.jpg",
+      "licenseAttribution": "White House Summit on Working Families · US Government Public Domain",
+      "isCustom": false
+    },
+    {
+      "id": "kids_state_dinner_chefs",
+      "dayTag": "职场生活 · 1.01 MB",
+      "titleZh": "小小厨神晚宴 · 致敬家人与热爱",
+      "titleEn": "Kids' State Dinner · Young Chefs",
+      "sceneTitle": "美食与家庭生活 · 温暖地道的致谢口语",
+      "summaryZh": "白宫小小厨神健康饮食晚宴原声（公有领域）：亲切温暖的日常家庭与美食口语，精学 give a big shout-out、encouragement 与 pour into。",
+      "durationLabel": "00:26",
+      "level": "b1",
+      "category": "realLifeVlog",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "ksd_1",
+          "startMs": 300,
+          "endMs": 10200,
+          "en": "And, of course, kids, we have to give a big shout-out to the parents and the family members and the friends who helped get you here today.",
+          "zh": "当然啦孩子们，我们一定要向今天一路支持你们来到这里的爸爸妈妈、家人和朋友们致以热烈欢呼与感谢！",
+          "linkingTip": "give a big shout-out to（特别点名表扬/致谢某人），美式口语超级地道！",
+          "clozeTarget": "big shout-out to",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "shout-out"
+          ]
+        },
+        {
+          "id": "ksd_2",
+          "startMs": 10300,
+          "endMs": 24500,
+          "en": "These young chefs are here today because of the love and the encouragement that you all poured into these young people, not just inside, but outside of the kitchen every single day.",
+          "zh": "这些小厨神今天能站在这里，正是因为你们日复一日倾注在他们身上的爱与鼓励——不仅在厨房里，也在厨房之外的每一天。",
+          "linkingTip": "pour into（倾注心血/爱意于……）；not just inside, but outside 流畅对比！",
+          "clozeTarget": "poured into",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "encouragement",
+            "poured into"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ksd_1",
+          "clipId": "kids_state_dinner_chefs",
+          "term": "shout-out",
+          "ipa": "/ˈʃaʊt aʊt/",
+          "pos": "n.",
+          "meaningZh": "公开点名致谢；特别表扬",
+          "collocationNote": "外企周会、播客、短视频超高频词：Big shout-out to Alex for fixing the bug!",
+          "exampleEn": "A huge shout-out to everyone who helped test the new release.",
+          "exampleZh": "特别感谢每一位帮忙测试新版本的小伙伴！"
+        },
+        {
+          "id": "v_ksd_2",
+          "clipId": "kids_state_dinner_chefs",
+          "term": "encouragement",
+          "ipa": "/ɪnˈkɜːrɪdʒmənt/",
+          "pos": "n.",
+          "meaningZh": "鼓励；鼓舞；支持",
+          "collocationNote": "搭配：words of encouragement（鼓励的话语）。",
+          "exampleEn": "A little encouragement at the right moment can make a huge difference.",
+          "exampleZh": "恰逢其时的一点鼓励就能带来巨大的改变。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I have to give a big shout-out to ... for all the encouragement they poured into ...",
+        "scenarioZh": "在聚会或朋友圈用温暖地道的美式英文感谢一位一直支持你的人。",
+        "modelAnswer": "I have to give a big shout-out to my family for all the encouragement they poured into my studies."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/kids_state_dinner_chefs.mp4",
+      "remoteSizeBytes": 1032679,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/kids_state_dinner_chefs.jpg",
+      "licenseAttribution": "The 2016 Kids' State Dinner · US Government Public Domain",
+      "isCustom": false
+    },
+    {
+      "id": "niosh_nurses_recovery",
+      "dayTag": "职场生活 · 754 KB",
+      "titleZh": "医护真实声音 · 职场安全与康复",
+      "titleEn": "NIOSH · Nurses Voices",
+      "sceneTitle": "真实美国医护采访 · 日常高频生活动作词",
+      "summaryZh": "美国 NIOSH 职场安全课程真实医护访谈原声（仅 754 KB，公有领域）：极度贴近真实美国日常访谈语速，精学 obviously impacts、for the longest time、grip a steering wheel 与 have difficulty with。",
+      "durationLabel": "00:32",
+      "level": "b2",
+      "category": "realLifeVlog",
+      "palette": "spotlightStage",
+      "lines": [
+        {
+          "id": "nnr_1",
+          "startMs": 100,
+          "endMs": 6800,
+          "en": "The injury obviously impacts everything. I mean, how often do you use your left hand?",
+          "zh": "这次受伤显然影响到生活的方方面面。我是说，你平时得多频繁用到左手啊？",
+          "linkingTip": "impacts everything（影响一切）；how often do you... 真实生活反问！",
+          "clozeTarget": "impacts everything",
+          "speaker": "Registered Nurse",
+          "highlightTerms": [
+            "impacts"
+          ]
+        },
+        {
+          "id": "nnr_2",
+          "startMs": 6900,
+          "endMs": 14900,
+          "en": "It's really hard to think that for the longest time I couldn't grip a steering wheel. I still have difficulty with doorknobs and keys.",
+          "zh": "真让人难以想象，有很长一段时间我甚至握不住方向盘。现在拧门把手和插钥匙依然很吃力。",
+          "linkingTip": "for the longest time（有很长一段时间）；steering wheel（方向盘）；have difficulty with（做……有困难）。",
+          "clozeTarget": "steering wheel",
+          "speaker": "Registered Nurse",
+          "highlightTerms": [
+            "for the longest time",
+            "steering wheel",
+            "have difficulty with"
+          ]
+        },
+        {
+          "id": "nnr_3",
+          "startMs": 15000,
+          "endMs": 31800,
+          "en": "I've seen one of my coworkers picked up and thrown against the wall... It took seven people to get the situation under control.",
+          "zh": "我亲眼见过同事遭遇冲突受伤……当时足足七个人才把现场控制住。",
+          "linkingTip": "coworkers（同事，美式比 colleagues 更日常）；It took seven people to... 极地道叙事句！",
+          "clozeTarget": "one of my coworkers",
+          "speaker": "Registered Nurse",
+          "highlightTerms": [
+            "coworkers"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nnr_1",
+          "clipId": "niosh_nurses_recovery",
+          "term": "for the longest time",
+          "ipa": "/fɔːr ðə ˈlɔːŋɡɪst taɪm/",
+          "pos": "phr.",
+          "meaningZh": "有好长一段时间（美式口语强调持续很久）",
+          "collocationNote": "美剧与真实访谈超高频：For the longest time, I thought this word was silent.",
+          "exampleEn": "For the longest time, I was too shy to speak English aloud.",
+          "exampleZh": "有很长一段时间，我都不好意思大声说英语。"
+        },
+        {
+          "id": "v_nnr_2",
+          "clipId": "niosh_nurses_recovery",
+          "term": "have difficulty with",
+          "ipa": "/hæv ˈdɪfɪkəlti wɪð/",
+          "pos": "phr.",
+          "meaningZh": "在……方面有困难；做……很吃力",
+          "collocationNote": "搭配名词或动名词：have difficulty understanding fast speech。",
+          "exampleEn": "Many learners have difficulty with linked vowels at first.",
+          "exampleZh": "许多学习者起初对元音连读会感到吃力。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "For the longest time, I had difficulty with ..., until ...",
+        "scenarioZh": "分享一个曾经困扰你很久、但后来终于攻克的生活或学习小难题。",
+        "modelAnswer": "For the longest time, I had difficulty with rapid British accents until I started shadowing Sherlock clips."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/niosh_nurses_recovery.mp4",
+      "remoteSizeBytes": 771593,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/niosh_nurses_recovery.jpg",
+      "licenseAttribution": "NIOSH Workplace Safety Training (CDC) · US Government Public Domain",
       "isCustom": false
     }
   ]
