@@ -1,29 +1,29 @@
 {
-  "version": "1.7.0",
-  "buildNumber": 8,
+  "version": "1.8.0",
+  "buildNumber": 9,
   "releasedAt": "2026-12-02",
-  "title": "60 支真原声 × 十大题材全景片库 + 连读弱读标注 + 阶梯变速 + 双击手势 + 8 周热力图",
+  "title": "全形态自适应重塑（手机/平板横竖屏）+ 影片放大真全屏 + 零截断字幕与跟读体验升级",
   "notes": [
-    "100% 真人原声片库全面扩容至 60 支 × 十大题材！全新上线「科技创想」「环球人文」「亲子百科」三大专栏（+15 支原声）：新增 AI 与量子计算、英伦航空与大英博物馆纯正英音、黄石与斯洛文尼亚旅拍、芝麻街大峡谷、经典绘本《棕熊》、太空水滴实验。",
-    "精听工坊四大升级：英文字幕「连读弱读标注（C‿V）」、三遍「阶梯变速挑战（0.85x → 1.0x → 1.15x）」、银幕「双击左右 ±3 秒」手势与「通勤纯音频盲听」模式。",
-    "新增「每日 10 分钟微习惯」进度环、「我的收藏」专属片单，以及「我的」页 8 周学习热力图与十大题材精通度分布。",
-    "云端片源升级 jsDelivr CDN + GitHub 多源镜像回退与 HTTP Range 断点续传，离线缓存更快更稳。"
+    "全新「影片放大全屏观看」沉浸影院模式：一键零中断进入全屏，支持横竖屏自由旋转、双击左右 ±3 秒、单击显隐 HUD 与常驻完整字幕。",
+    "全面重构手机竖屏 / 手机横屏 / 平板竖屏 / 平板横屏四形态适配：手机横屏启用紧凑侧栏与左右双栏精听工坊；平板横屏升级个人中心双列 Bento 看板。",
+    "独立「零截断电影字幕台」置于画面下方，中英文长句 100% 完整展示不遮挡画面、不再省略号截断；片库卡片与标题全面支持完整多行排版。",
+    "「影子跟读」与「听写批改」新增句内快捷「上一句 / 下一句」步进条与大尺寸单手录音主按钮，跟读体验更顺滑。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "ED172974002519C65B56672F743D30D4340FF9CA947414715E60415B6CD627E0",
-      "sizeBytes": 22463610
+      "sha256": "319ED20A5288EB70ACA5341FD2CE7FFFBFF9C74FB01574DC8C44397B1358753E",
+      "sizeBytes": 22595490
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "E590BA97EDEDB54414EBDD4C72F1FF3028EDE8BBE8CABD516A91B9D2D3F6B398",
-      "sizeBytes": 20205740
+      "sha256": "CE02365370D3EACF5A1D850CEEFEB3C009E675FA4F69F3639567BFD9FF7BAACB",
+      "sizeBytes": 20255700
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "C15074024967DB84A8D0A0C61AC33B9F4AFCD31C1B02849B5E20AA00D9F395B0",
-      "sizeBytes": 23896765
+      "sha256": "C20EB2398EA8E8EBB5F22C4B94F6541CC7D51633256B3AC60412CDA85A67CE11",
+      "sizeBytes": 24028645
     }
   }
 }

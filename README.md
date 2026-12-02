@@ -28,30 +28,30 @@
 
 ## 精听练习
 
-- **沉浸精听工具箱**　开启英文字幕「连读弱读标注（C‿V）」与三遍「阶梯变速挑战（0.85x → 1.0x → 1.15x）」，双击银幕左右可快退或快进 3 秒，也可一键切换「通勤纯音频盲听」与字幕字号。
-- **每日微习惯与成长复盘**　首页提供「每日 10 分钟微习惯」进度环与「继续上次精听」入口；「我的」页可查看 8 周精学热力图与各题材精通度分布。
-- **我的收藏与离线缓存**　将常听片段加入收藏，出门前批量缓存通勤离线包（自动切换多源镜像与断点续传）；听完后可在「我的 → 存储与缓存管理」随时清理空间。
+- **放大全屏与零截断字幕**　点击「放大全屏」零中断进入沉浸影院，支持横竖屏自由切换、双击左右 ±3 秒与单击显隐播控；常规模式配备独立零截断电影字幕台，完整展示中英文长句、连读弱读标注（C‿V）与可点击词组。
+- **手机与平板横竖屏精调**　手机横屏与平板横屏自动切换左右独立滚动双栏精听工坊；跟读与听写卡片内置快捷「上一句 / 下一句」步进条与大尺寸录音主按钮；平板横屏升级个人成长双列看板。
+- **习惯养成与离线缓存**　首页配备「每日 10 分钟微习惯」进度环、「继续上次精听」与「我的收藏」；支持三遍阶梯变速（0.85x → 1.0x → 1.15x）、通勤纯音频盲听，以及「我的 → 存储与缓存管理」随时清理空间。
 
 ## Android 安装包
 
 大多数 Android 手机和平板请选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v1.7.0 |
+| 版本 | 适用设备 | 大小 | 下载 v1.8.0 |
 | --- | --- | ---: | --- |
-| **标准版（推荐）** | 64 位 ARM 手机、平板 | 21.42 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
-| 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.27 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
-| 模拟器版 | x86_64 安卓模拟器、平板 | 22.79 MB | [下载 x86_64](CineEcho-x86_64-release.apk?raw=true) |
+| **标准版（推荐）** | 64 位 ARM 手机、平板 | 21.55 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
+| 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.32 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
+| 模拟器版 | x86_64 安卓模拟器、平板 | 22.92 MB | [下载 x86_64](CineEcho-x86_64-release.apk?raw=true) |
 
-已安装 v1.0.0 至 v1.6.0 的用户可在 App 内更新，应用会在安装前自动校验 SHA-256。
+已安装 v1.0.0 至 v1.7.0 的用户可在 App 内更新，应用会在安装前自动校验 SHA-256。
 
 <details>
-<summary>查看 v1.7.0 安装包的 SHA-256 校验值</summary>
+<summary>查看 v1.8.0 安装包的 SHA-256 校验值</summary>
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | ---: | :--- |
-| `CineEcho-arm64-v8a-release.apk` | `22463610` bytes | `ED172974002519C65B56672F743D30D4340FF9CA947414715E60415B6CD627E0` |
-| `CineEcho-armeabi-v7a-release.apk` | `20205740` bytes | `E590BA97EDEDB54414EBDD4C72F1FF3028EDE8BBE8CABD516A91B9D2D3F6B398` |
-| `CineEcho-x86_64-release.apk` | `23896765` bytes | `C15074024967DB84A8D0A0C61AC33B9F4AFCD31C1B02849B5E20AA00D9F395B0` |
+| `CineEcho-arm64-v8a-release.apk` | `22595490` bytes | `319ED20A5288EB70ACA5341FD2CE7FFFBFF9C74FB01574DC8C44397B1358753E` |
+| `CineEcho-armeabi-v7a-release.apk` | `20255700` bytes | `CE02365370D3EACF5A1D850CEEFEB3C009E675FA4F69F3639567BFD9FF7BAACB` |
+| `CineEcho-x86_64-release.apk` | `24028645` bytes | `C20EB2398EA8E8EBB5F22C4B94F6541CC7D51633256B3AC60412CDA85A67CE11` |
 
 </details>
 
