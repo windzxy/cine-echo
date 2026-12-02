@@ -1,29 +1,29 @@
 {
-  "version": "1.2.0",
-  "buildNumber": 3,
+  "version": "1.3.0",
+  "buildNumber": 4,
   "releasedAt": "2026-12-02",
-  "title": "CineEcho v1.2.0：100% 真原声 8 片电影库、电影剧照海报与缓存清理中心",
+  "title": "15 支真原声电影库 + 动态云端片库一键拉新",
   "notes": [
-    "全片库彻底清零非原声课程，扩容至 8 支 100% 真实电影原声（新增奥黛丽·赫本《谜中谜》、《女友礼拜五》、《大象之梦》与《钢铁之泪》新幕）。",
-    "采用「3 支离线内置 + 5 支云端按需缓存」轻量化架构，不膨胀 APK 体积。",
-    "新增「我的 → 存储与缓存管理」中心，支持分项或一键清理影片缓存、跟读录音与安装包缓存，永久保留学习进度与词卡。",
-    "全面升级真实电影剧照海报卡片、可拖拽电影时间轴与毫秒级三遍字幕同步。"
+    "100% 真人原声电影片库扩容至 15 支！新增《罗马假日》《卡萨布兰卡》《福尔摩斯》《巴厘岛之路》《谜中谜·格兰特》《精灵惊魂》《格列佛游记》。",
+    "全新动态云端片库（catalog.json）：下拉或点击右上角云同步免重装发现新片，卡片右侧直接一键按需下载。",
+    "新增片源状态筛选（全部片源 / 离线可播 / 云端可下载）与经典动画分类，云端电影剧照实时呈现。",
+    "支持「我的 → 存储与缓存管理」分项或一键清理影片/录音/更新包缓存，学习进度与语料库永久保留。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "B0226130D5EC7637D2E6121D708008D6ABDD25B87B62A9A6F9532A681ADD7950",
-      "sizeBytes": 22146929
+      "sha256": "0DDDB0F357E401CC4FE70DB90B606484BC2B48254AD4B6523EB48501CEAE6A05",
+      "sizeBytes": 22264998
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "26BE30FF9342CC151B3FD653E26153D2D8FDB36DB375496FF94013B4B914B062",
-      "sizeBytes": 19741603
+      "sha256": "963D818619799DA68A5BC1E9BCF725DAB54838FD340D862373F959BFCFFF9DB8",
+      "sizeBytes": 19925208
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "5518712EF378C0A18980DFA6ACFA8E63432E8D6F136FCA1E2C4A480D7365FE0C",
-      "sizeBytes": 23580084
+      "sha256": "68CFF656D1278FD6D9AB1955FD9471868AAAD7D1F98DF3202DD76CC2C774E634",
+      "sizeBytes": 23698153
     }
   }
 }
