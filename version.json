@@ -1,0 +1,26 @@
+{
+  "version": "0.0.0",
+  "buildNumber": 0,
+  "releasedAt": "2026-12-02",
+  "title": "影语回声（CineEcho）公开分发仓库初始化",
+  "notes": [
+    "公开下载与在线更新清单仓库已初始化，等待首个正式签名版本发布。"
+  ],
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
+      "sha256": "",
+      "sizeBytes": 0
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
+      "sha256": "",
+      "sizeBytes": 0
+    },
+    "x86_64": {
+      "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
+      "sha256": "",
+      "sizeBytes": 0
+    }
+  }
+}
