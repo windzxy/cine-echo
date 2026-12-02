@@ -1,7 +1,7 @@
 {
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-12-02",
-  "description": "CineEcho 100% 真实原声云端动态片库（支持应用内一键同步与按需下载，随时可清理本地缓存）",
+  "description": "CineEcho 100% 真实原声云端动态片库（22 支云端切片 + 3 支内置 = 25 支电影原声，覆盖 A2–C1 全梯度）",
   "clips": [
     {
       "id": "charade_alpine_cafe",
@@ -139,7 +139,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/charade_alpine_cafe.mp4",
-      "remoteSizeBytes": 1532620,
+      "remoteSizeBytes": 1532648,
       "thumbnailAssetPath": "assets/thumbs/charade_alpine_cafe.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/charade_alpine_cafe.jpg",
       "licenseAttribution": "Charade (1963) · Public Domain via Wikimedia Commons",
@@ -267,7 +267,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/his_girl_friday_banter.mp4",
-      "remoteSizeBytes": 839372,
+      "remoteSizeBytes": 839408,
       "thumbnailAssetPath": "assets/thumbs/his_girl_friday_banter.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/his_girl_friday_banter.jpg",
       "licenseAttribution": "His Girl Friday (1940) · Public Domain via Wikimedia Commons",
@@ -382,7 +382,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/elephants_dream_listen.mp4",
-      "remoteSizeBytes": 1097728,
+      "remoteSizeBytes": 1097754,
       "thumbnailAssetPath": "assets/thumbs/elephants_dream_listen.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/elephants_dream_listen.jpg",
       "licenseAttribution": "Elephants Dream (2006) · Blender Foundation / Orange Open Movie (CC-BY 2.5)",
@@ -485,7 +485,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/tears_of_steel_launch.mp4",
-      "remoteSizeBytes": 1956966,
+      "remoteSizeBytes": 1956950,
       "thumbnailAssetPath": "assets/thumbs/tos_team_launch.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/tos_team_launch.jpg",
       "licenseAttribution": "Tears of Steel (2012) · Blender Foundation (CC-BY 3.0)",
@@ -576,7 +576,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/tears_of_steel_coach.mp4",
-      "remoteSizeBytes": 763084,
+      "remoteSizeBytes": 763112,
       "thumbnailAssetPath": "assets/thumbs/tos_coach_advice.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/tos_coach_advice.jpg",
       "licenseAttribution": "Tears of Steel (2012) · Blender Foundation (CC-BY 3.0)",
@@ -1482,6 +1482,1179 @@
       "thumbnailAssetPath": "assets/thumbs/casablanca_no_deal.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/casablanca_no_deal.jpg",
       "licenseAttribution": "Casablanca (1942) Official Trailer · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "betty_boop_fairy",
+      "dayTag": "云端新片 · 1.76 MB",
+      "titleZh": "贝蒂娃娃 · 仙女教母的魔法",
+      "titleEn": "Poor Cinderella (1934)",
+      "sceneTitle": "经典彩色童话动画 · 温柔韵律启蒙",
+      "summaryZh": "1934 经典彩色童话动画公有领域原声：吐字清脆温柔且富有节奏感，轻松掌握 no need to、kind and gentle 与 fetch。",
+      "durationLabel": "00:28",
+      "level": "a2",
+      "category": "classicCartoon",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "bb_1",
+          "startMs": 300,
+          "endMs": 5100,
+          "en": "Pretty Cinderella, you're unhappy, I can see.",
+          "zh": "可爱的灰姑娘，我看得出你很不开心。",
+          "linkingTip": "I can see 放在句尾表示“我看得出来”，语调柔和亲切。",
+          "clozeTarget": "I can see",
+          "speaker": "Fairy Godmother",
+          "highlightTerms": []
+        },
+        {
+          "id": "bb_2",
+          "startMs": 5200,
+          "endMs": 10100,
+          "en": "I'm your fairy godmother, listen to me.",
+          "zh": "我是你的仙女教母，听我说。",
+          "linkingTip": "listen to → lis-sen-to，注意 listen 中 t 不发音！",
+          "clozeTarget": "listen to me",
+          "speaker": "Fairy Godmother",
+          "highlightTerms": [
+            "fairy godmother"
+          ]
+        },
+        {
+          "id": "bb_3",
+          "startMs": 10200,
+          "endMs": 15100,
+          "en": "Dry your little eyes, there is no need to cry at all.",
+          "zh": "擦干你的小眼睛，根本没必要哭泣。",
+          "linkingTip": "no need to（没必要）+ at all（根本/一点也不）超实用安抚句！",
+          "clozeTarget": "no need to cry",
+          "speaker": "Fairy Godmother",
+          "highlightTerms": [
+            "no need to"
+          ]
+        },
+        {
+          "id": "bb_4",
+          "startMs": 15200,
+          "endMs": 20000,
+          "en": "You're so kind and gentle, you'll go to the ball.",
+          "zh": "你如此善良温柔，你一定会去参加舞会的。",
+          "linkingTip": "kind and → kin-dan；ball 在童话和正式场合指“盛大舞会”。",
+          "clozeTarget": "kind and gentle",
+          "speaker": "Fairy Godmother",
+          "highlightTerms": [
+            "gentle"
+          ]
+        },
+        {
+          "id": "bb_5",
+          "startMs": 20100,
+          "endMs": 27600,
+          "en": "Go fetch me a pumpkin. A large one, my dear. Six mice and two lizards, and bring them right here.",
+          "zh": "去给我拿个大南瓜来，亲爱的。还有六只老鼠和两只蜥蜴，马上带到这里来。",
+          "linkingTip": "fetch（去取来）是英美口语高频动词，bring them right here 节奏明快。",
+          "clozeTarget": "fetch me a pumpkin",
+          "speaker": "Fairy Godmother",
+          "highlightTerms": [
+            "fetch"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_bb_1",
+          "clipId": "betty_boop_fairy",
+          "term": "no need to",
+          "ipa": "/noʊ niːd tuː/",
+          "pos": "phr.",
+          "meaningZh": "没必要……；不必……",
+          "collocationNote": "日常礼貌安抚高频句型：There is no need to apologize / worry.",
+          "exampleEn": "There is no need to rush — we still have twenty minutes.",
+          "exampleZh": "没必要着急——我们还有二十分钟呢。"
+        },
+        {
+          "id": "v_bb_2",
+          "clipId": "betty_boop_fairy",
+          "term": "fetch",
+          "ipa": "/fetʃ/",
+          "pos": "v.",
+          "meaningZh": "（去）拿来；取来；抓取",
+          "collocationNote": "既用于日常“去拿某物”，也是编程 HTTP fetch 的本义。",
+          "exampleEn": "Could you fetch a fresh towel from the closet?",
+          "exampleZh": "你能去衣柜拿条干净毛巾过来吗？"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "There is no need to ... at all.",
+        "scenarioZh": "温柔安慰一位因为听不懂快语速而焦虑的同学。",
+        "modelAnswer": "There is no need to panic at all — just slow it down to 0.75x and replay once."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/betty_boop_fairy.mp4",
+      "remoteSizeBytes": 1842580,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/betty_boop_fairy.jpg",
+      "licenseAttribution": "Betty Boop: Poor Cinderella (1934) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "sprite_fright_project",
+      "dayTag": "云端新片 · 1.29 MB",
+      "titleZh": "精灵惊魂 · 趣味双关课研",
+      "titleEn": "Sprite Fright · Forest",
+      "sceneTitle": "现代英式校园 · 双关幽默与自然词汇",
+      "summaryZh": "Blender 2021 现代英式 3D 动画原声（CC-BY 4.0）：体会超经典英语谐音双关 fungi / fun guys，掌握 dilly-dally、in distress 与 Out of the way。",
+      "durationLabel": "00:34",
+      "level": "b1",
+      "category": "studioAnimation",
+      "palette": "emeraldBench",
+      "lines": [
+        {
+          "id": "sfp_1",
+          "startMs": 300,
+          "endMs": 4650,
+          "en": "C'mon, team! We mustn't dilly-dally when there's so much nature to see!",
+          "zh": "快跟上，伙计们！有这么多自然风光等着看，咱们可不能磨磨蹭蹭！",
+          "linkingTip": "dilly-dally（磨蹭/拖拉）超地道叠词口语；mustn't 中第一个 t 不发音。",
+          "clozeTarget": "dilly-dally",
+          "speaker": "Ellie",
+          "highlightTerms": [
+            "dilly-dally"
+          ]
+        },
+        {
+          "id": "sfp_2",
+          "startMs": 4700,
+          "endMs": 12200,
+          "en": "I was thinking we should call our class project \"Fungis in a Forest!\" Get it? Because we're a group of fun guys.",
+          "zh": "我在想咱们的课堂课题可以叫《森林真菌》！懂这个梗吗？因为我们是一群有趣的家伙（fun guys）。",
+          "linkingTip": "Get it?（懂这个梗吗？）英美抖包袱后的灵魂追问；fungi 与 fun guys 谐音！",
+          "clozeTarget": "Get it",
+          "speaker": "Ellie",
+          "highlightTerms": [
+            "get it"
+          ]
+        },
+        {
+          "id": "sfp_3",
+          "startMs": 13650,
+          "endMs": 18500,
+          "en": "Shush! That's a yellow wagtail. And she's in distress!",
+          "zh": "嘘！那是一只黄鹡鸰，而且它正陷入困境！",
+          "linkingTip": "in distress（处于困境/遇险），新闻与救援场景超高频介词短语。",
+          "clozeTarget": "in distress",
+          "speaker": "Ellie",
+          "highlightTerms": [
+            "in distress"
+          ]
+        },
+        {
+          "id": "sfp_4",
+          "startMs": 23750,
+          "endMs": 26300,
+          "en": "Oh! Look at her go! Wow!",
+          "zh": "哇！快看她飞得多欢！真棒！",
+          "linkingTip": "Look at her go!（看她表现多棒/跑得多快）美英口语地道夸赞！",
+          "clozeTarget": "Look at her go",
+          "speaker": "Ellie",
+          "highlightTerms": [
+            "look at her go"
+          ]
+        },
+        {
+          "id": "sfp_5",
+          "startMs": 27450,
+          "endMs": 33400,
+          "en": "Out of the way! We're camping here. — Finally! Time to get that barbecue burning.",
+          "zh": "让开让开！我们在这儿扎营。——终于到了！该把烧烤架点起来啦。",
+          "linkingTip": "Out of the way → Ou-ta-the-way；Time to get ... burning 极生动！",
+          "clozeTarget": "Out of the way",
+          "speaker": "Phil & Jay",
+          "highlightTerms": [
+            "out of the way"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_sfp_1",
+          "clipId": "sprite_fright_project",
+          "term": "dilly-dally",
+          "ipa": "/ˈdɪli ˌdæli/",
+          "pos": "v.",
+          "meaningZh": "磨磨蹭蹭；犹豫拖拉",
+          "collocationNote": "生动有趣的英美日常叠词：Stop dilly-dallying and make a decision!",
+          "exampleEn": "Don't dilly-dally — the last train leaves in ten minutes.",
+          "exampleZh": "别磨蹭啦——末班车十分钟后就要开了。"
+        },
+        {
+          "id": "v_sfp_2",
+          "clipId": "sprite_fright_project",
+          "term": "in distress",
+          "ipa": "/ɪn dɪˈstres/",
+          "pos": "phr.",
+          "meaningZh": "处于困境中；遇险；痛苦焦虑",
+          "collocationNote": "搭配：a distress signal（求救信号）、animals in distress（受困动物）。",
+          "exampleEn": "The coast guard responded immediately to a ship in distress.",
+          "exampleZh": "海岸警卫队立即响应了一艘遇险船只的求救。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I was thinking we should ... / Time to get ...",
+        "scenarioZh": "在团队或朋友出游时，用委婉自然的口语提出一个新点子。",
+        "modelAnswer": "I was thinking we should start our hike early so we have time to watch the sunrise."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/sprite_fright_project.mp4",
+      "remoteSizeBytes": 1356501,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sprite_fright_project.jpg",
+      "licenseAttribution": "Sprite Fright (2021) · Blender Studio Open Movie (CC-BY 4.0)",
+      "isCustom": false
+    },
+    {
+      "id": "little_shop_flowers",
+      "dayTag": "云端新片 · 1.12 MB",
+      "titleZh": "恐怖小店 · 花店日常指令",
+      "titleEn": "Little Shop of Horrors (1960)",
+      "sceneTitle": "花店接待与实用服务英语",
+      "summaryZh": "1960 经典黑色喜剧公有领域原声：极接地气的商店接待与交代任务口语，掌握 nice and even、What can I do for you、take care of 与 a couple of dozen。",
+      "durationLabel": "00:32",
+      "level": "a2",
+      "category": "hollywoodClassic",
+      "palette": "centralPerk",
+      "lines": [
+        {
+          "id": "ls_1",
+          "startMs": 300,
+          "endMs": 6600,
+          "en": "Now look, Seymour. You take two gladiolas. You'll cut them nice and even.",
+          "zh": "听着，西摩。拿两枝剑兰，把花茎剪得整整齐齐的。",
+          "linkingTip": "nice and + 形容词（如 nice and even / nice and warm）地道口语强调！",
+          "clozeTarget": "nice and even",
+          "speaker": "Mr. Mushnick",
+          "highlightTerms": [
+            "nice and"
+          ]
+        },
+        {
+          "id": "ls_2",
+          "startMs": 6650,
+          "endMs": 12100,
+          "en": "You'll take one fern. You'll wrap them in a package and take them to Dr. Farb. Right?",
+          "zh": "再配一枝蕨叶，包成一束给法布医生送过去，听明白了吗？",
+          "linkingTip": "wrap them in a package（包成包裹）；句尾 Right? 确认对方听懂。",
+          "clozeTarget": "wrap them in a package",
+          "speaker": "Mr. Mushnick",
+          "highlightTerms": [
+            "wrap"
+          ]
+        },
+        {
+          "id": "ls_3",
+          "startMs": 13000,
+          "endMs": 17000,
+          "en": "Now go already! — Now what can I do for you, sir?",
+          "zh": "还不快去！——先生，请问有什么可以帮您的？",
+          "linkingTip": "What can I do for you? 服务行业与职场接待黄金开场白！",
+          "clozeTarget": "what can I do for you",
+          "speaker": "Mr. Mushnick",
+          "highlightTerms": [
+            "what can I do for you"
+          ]
+        },
+        {
+          "id": "ls_4",
+          "startMs": 17050,
+          "endMs": 21000,
+          "en": "Uh, my name is Burson Fouch. — Excellent! I am Gravis Mushnick.",
+          "zh": "呃，我叫伯森·福奇。——太好了！我是格拉维斯·穆什尼克。",
+          "linkingTip": "美式自然寒暄，体会清晰饱满的自我介绍节奏。",
+          "clozeTarget": "my name is",
+          "speaker": "Customer & Mushnick",
+          "highlightTerms": []
+        },
+        {
+          "id": "ls_5",
+          "startMs": 21100,
+          "endMs": 25600,
+          "en": "Who is gonna get my roses? — I'll take care of you, Mrs. Shiva. Come right over here.",
+          "zh": "谁来给我拿玫瑰花呀？——我马上来招呼您，希瓦太太，请这边来。",
+          "linkingTip": "I'll take care of you（我来为您服务/包在我身上），实用度满分！",
+          "clozeTarget": "take care of you",
+          "speaker": "Mrs. Shiva & Mushnick",
+          "highlightTerms": [
+            "come right over"
+          ]
+        },
+        {
+          "id": "ls_6",
+          "startMs": 26300,
+          "endMs": 31700,
+          "en": "You would like, maybe, some orchids for a nice girl? — No, I think I'd like a couple of dozen carnations.",
+          "zh": "您要不要买几枝兰花送给好姑娘？——不用了，我想买两打康乃馨。",
+          "linkingTip": "a couple of dozen（两打，约 24 枝），日常购物数量表达必背！",
+          "clozeTarget": "a couple of dozen",
+          "speaker": "Mushnick & Customer",
+          "highlightTerms": [
+            "a couple of"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_ls_1",
+          "clipId": "little_shop_flowers",
+          "term": "nice and",
+          "ipa": "/naɪs ænd/",
+          "pos": "phr.",
+          "meaningZh": "很……；妥妥地……（口语加强形容词）",
+          "collocationNote": "超高频生活短语：nice and warm（暖烘烘）、nice and early（早早地）。",
+          "exampleEn": "Get to the airport nice and early so we can grab breakfast.",
+          "exampleZh": "早早到机场，咱们还能吃顿早餐。"
+        },
+        {
+          "id": "v_ls_2",
+          "clipId": "little_shop_flowers",
+          "term": "a couple of",
+          "ipa": "/ə ˈkʌpəl ɒv/",
+          "pos": "phr.",
+          "meaningZh": "几个；两三个（比 two or three 更自然）",
+          "collocationNote": "口语常连读为 a coupla：Give me a couple of minutes.",
+          "exampleEn": "I only need a couple of minutes to wrap this up.",
+          "exampleZh": "我只需要两三分钟就能把这事收尾。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "What can I do for you? / I think I would like a couple of...",
+        "scenarioZh": "模拟在国外咖啡馆或花店点单购物的一句自然对话。",
+        "modelAnswer": "Hi! I think I'd like a couple of croissants and a nice and hot latte, please."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/little_shop_flowers.mp4",
+      "remoteSizeBytes": 1170288,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/little_shop_flowers.jpg",
+      "licenseAttribution": "The Little Shop of Horrors (1960) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "sherlock_watson_night",
+      "dayTag": "云端新片 · 1.00 MB",
+      "titleZh": "福尔摩斯 · 华生值夜",
+      "titleEn": "Sherlock Holmes · Watson",
+      "sceneTitle": "纯正英伦日常 · 暖心陪伴与幽默细节",
+      "summaryZh": "经典福尔摩斯系列公有领域原声：华生医生地道暖心的英式日常口语，精学 keep an eye on things、by the way、at the same time 与 Hang on a sec。",
+      "durationLabel": "00:27",
+      "level": "b1",
+      "category": "hollywoodClassic",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "sw_1",
+          "startMs": 400,
+          "endMs": 3400,
+          "en": "Well, I'll sit over here and keep an eye on things.",
+          "zh": "好吧，我就坐在这边照看着点儿。",
+          "linkingTip": "keep an eye on → kee-pa-neye-on（照看/留意），英语最实用习语之一！",
+          "clozeTarget": "keep an eye on things",
+          "speaker": "Dr. Watson",
+          "highlightTerms": [
+            "keep an eye on"
+          ]
+        },
+        {
+          "id": "sw_2",
+          "startMs": 3450,
+          "endMs": 7600,
+          "en": "Oh, by the way, if you're nervous, call out.",
+          "zh": "哦对了，如果你觉得紧张，随时喊一声。",
+          "linkingTip": "by the way（顺便一提）；call out（大声喊出来）。",
+          "clozeTarget": "by the way",
+          "speaker": "Dr. Watson",
+          "highlightTerms": [
+            "by the way",
+            "call out"
+          ]
+        },
+        {
+          "id": "sw_3",
+          "startMs": 7650,
+          "endMs": 12900,
+          "en": "Good night, doctor. — Good night, doctor. How funny. Both thinking the same thing at the same time.",
+          "zh": "晚安，医生。——晚安，博士。真有趣，咱俩竟然同时想到一块儿去了。",
+          "linkingTip": "the same thing at the same time 对称工整，英音清脆明快。",
+          "clozeTarget": "at the same time",
+          "speaker": "Watson & Tobel",
+          "highlightTerms": [
+            "at the same time"
+          ]
+        },
+        {
+          "id": "sw_4",
+          "startMs": 12950,
+          "endMs": 15800,
+          "en": "Good night, doctor. — Good night, doctor.",
+          "zh": "晚安，医生。——晚安，博士。",
+          "linkingTip": "体会同样一句晚安里轻松幽默的二次呼应语调。",
+          "clozeTarget": "Good night",
+          "speaker": "Watson & Tobel",
+          "highlightTerms": []
+        },
+        {
+          "id": "sw_5",
+          "startMs": 19000,
+          "endMs": 25900,
+          "en": "Hang on a sec. Huh. Untidy fellow, Holmes.",
+          "zh": "等一下。呵，福尔摩斯这家伙可真不爱收拾。",
+          "linkingTip": "Hang on a sec（稍等一秒）极地道英美口语；untidy（邋遢/不整洁）。",
+          "clozeTarget": "Hang on a sec",
+          "speaker": "Dr. Watson",
+          "highlightTerms": [
+            "hang on a sec",
+            "untidy"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_sw_1",
+          "clipId": "sherlock_watson_night",
+          "term": "keep an eye on",
+          "ipa": "/kiːp æn aɪ ɒn/",
+          "pos": "idiom",
+          "meaningZh": "照看；留意；盯着点儿",
+          "collocationNote": "机场、咖啡厅、工作交接必备句：Could you keep an eye on my bag?",
+          "exampleEn": "Could you keep an eye on my laptop while I grab a coffee?",
+          "exampleZh": "我去买杯咖啡，能帮我照看下笔记本电脑吗？"
+        },
+        {
+          "id": "v_sw_2",
+          "clipId": "sherlock_watson_night",
+          "term": "hang on a sec",
+          "ipa": "/hæŋ ɒn ə sek/",
+          "pos": "phr.",
+          "meaningZh": "稍等一秒；等一下",
+          "collocationNote": "sec 是 second 的口语简称，比 Please wait a moment 亲切十倍。",
+          "exampleEn": "Hang on a sec — I think I spotted a typo on slide three.",
+          "exampleZh": "稍等一秒——我好像在第三页幻灯片里发现个错别字。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Oh, by the way, could you keep an eye on ...?",
+        "scenarioZh": "离开座位一分钟前，请身旁的同事或朋友帮忙照看东西。",
+        "modelAnswer": "Oh, by the way, could you keep an eye on the oven for five minutes while I answer a call?"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/sherlock_watson_night.mp4",
+      "remoteSizeBytes": 1043853,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sherlock_watson_night.jpg",
+      "licenseAttribution": "Sherlock Holmes and the Secret Weapon (1943) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "road_to_bali_dishes",
+      "dayTag": "云端新片 · 1.08 MB",
+      "titleZh": "巴厘岛之路 · 做饭与洗碗",
+      "titleEn": "Road to Bali · Kitchen",
+      "sceneTitle": "生活分工斗嘴 · 轻松 A2 喜剧对白",
+      "summaryZh": "平·克劳斯贝与鲍勃·霍普经典彩色喜剧（公有领域原声）：极贴近日常合租/家庭分工的爆笑对话，精学 wash the dishes、What a pity 与 have your way。",
+      "durationLabel": "00:27",
+      "level": "a2",
+      "category": "hollywoodClassic",
+      "palette": "autumnIvy",
+      "lines": [
+        {
+          "id": "rbd_1",
+          "startMs": 300,
+          "endMs": 6800,
+          "en": "Ah, here we are. Mighty attractive openings for fellows who like work.",
+          "zh": "啊，我们到了。对于爱干活的家伙来说，这儿的招聘职位可真诱人。",
+          "linkingTip": "here we are（咱们到了）；openings 在招聘中指“空缺岗位”。",
+          "clozeTarget": "here we are",
+          "speaker": "George",
+          "highlightTerms": [
+            "openings"
+          ]
+        },
+        {
+          "id": "rbd_2",
+          "startMs": 7400,
+          "endMs": 9500,
+          "en": "This is for me. — You can't cook.",
+          "zh": "这活儿归我了。——你又不会做饭。",
+          "linkingTip": "This is for me（这个正合我意/归我了），口语极简干脆。",
+          "clozeTarget": "You can't cook",
+          "speaker": "Harold & George",
+          "highlightTerms": []
+        },
+        {
+          "id": "rbd_3",
+          "startMs": 9800,
+          "endMs": 12100,
+          "en": "I can learn while you wash the dishes. — No, no, no...",
+          "zh": "你可以在洗碗的时候看着我慢慢学做饭呀。——不行不行不行……",
+          "linkingTip": "wash the dishes（洗碗），while 引导同时进行的动作。",
+          "clozeTarget": "wash the dishes",
+          "speaker": "Harold & George",
+          "highlightTerms": [
+            "wash the dishes"
+          ]
+        },
+        {
+          "id": "rbd_4",
+          "startMs": 12400,
+          "endMs": 15500,
+          "en": "I'll cook and you wash the dishes and you can stack them behind your ears to dry.",
+          "zh": "我来做饭、你来洗碗，洗完还能把盘子摞在你耳朵后面晾干呢。",
+          "linkingTip": "stack（把……摞起来），美式冷面调侃幽默感拉满！",
+          "clozeTarget": "stack them",
+          "speaker": "George",
+          "highlightTerms": [
+            "stack"
+          ]
+        },
+        {
+          "id": "rbd_5",
+          "startMs": 16000,
+          "endMs": 25600,
+          "en": "Excuse me, mates. — You just come right in. — What a pity. Just when I was going to let you have your way.",
+          "zh": "借过一下，哥们儿。——快直接进来。——真可惜，我刚打算顺着你的意思呢。",
+          "linkingTip": "What a pity（真可惜）；have your way（如你所愿/按你的意思来）。",
+          "clozeTarget": "have your way",
+          "speaker": "George",
+          "highlightTerms": [
+            "what a pity",
+            "have your way"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_rbd_1",
+          "clipId": "road_to_bali_dishes",
+          "term": "what a pity",
+          "ipa": "/wʌt ə ˈpɪti/",
+          "pos": "phr.",
+          "meaningZh": "真可惜；太遗憾了",
+          "collocationNote": "英美通用感叹句，同义 What a shame!（真遗憾！）",
+          "exampleEn": "What a pity we missed the outdoor movie because of the rain.",
+          "exampleZh": "真可惜因为下雨错过了露天电影。"
+        },
+        {
+          "id": "v_rbd_2",
+          "clipId": "road_to_bali_dishes",
+          "term": "have your way",
+          "ipa": "/hæv jʊr weɪ/",
+          "pos": "idiom",
+          "meaningZh": "按你的意思来；如你所愿",
+          "collocationNote": "口语妥协金句：All right, have it your way!（好吧，听你的！）",
+          "exampleEn": "Fine, have your way — we will pick the sci-fi movie tonight.",
+          "exampleZh": "行吧，听你的——今晚咱们选科幻片。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "What a pity! Just when I was going to...",
+        "scenarioZh": "幽默地用“真可惜，我本来正打算……”回复朋友错过的机会。",
+        "modelAnswer": "What a pity you already ordered — just when I was going to treat you to coffee!"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/road_to_bali_dishes.mp4",
+      "remoteSizeBytes": 1137168,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/road_to_bali_dishes.jpg",
+      "licenseAttribution": "Road to Bali (1952) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "suddenly_my_own_place",
+      "dayTag": "云端新片 · 1.19 MB",
+      "titleZh": "突然之间 · 走出自己的位置",
+      "titleEn": "Suddenly (1954)",
+      "sceneTitle": "克制而真诚的美式情感对话",
+      "summaryZh": "1954 经典好莱坞公有领域剧情片原声：情绪克制真挚、用词极具深度，精学 take someone's place、make a place of my own、grateful 与 can't help how I feel。",
+      "durationLabel": "00:32",
+      "level": "b1",
+      "category": "hollywoodClassic",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "sd_1",
+          "startMs": 300,
+          "endMs": 6000,
+          "en": "Ellen, you can't go on being a widow forever. It's been over three years since Pete died.",
+          "zh": "艾伦，你不能永远活在失去丈夫的阴影里。皮特去世已经三年多了。",
+          "linkingTip": "go on doing（一直持续做某事）；since 引导时间状语从句。",
+          "clozeTarget": "go on being",
+          "speaker": "Tod",
+          "highlightTerms": [
+            "go on"
+          ]
+        },
+        {
+          "id": "sd_2",
+          "startMs": 6100,
+          "endMs": 9600,
+          "en": "Don't you understand? No one can take Pete's place.",
+          "zh": "你不明白吗？没有人能够取代皮特的位置。",
+          "linkingTip": "take someone's place（取代某人的位置），情感与职场高频表达。",
+          "clozeTarget": "take Pete's place",
+          "speaker": "Ellen",
+          "highlightTerms": [
+            "take someone's place"
+          ]
+        },
+        {
+          "id": "sd_3",
+          "startMs": 9700,
+          "endMs": 12700,
+          "en": "I'm not trying to take Pete's place. I'm trying to make a place of my own.",
+          "zh": "我没想取代皮特的位置，我只是想在你心里争取一个属于我自己的位置。",
+          "linkingTip": "make a place of my own（开辟属于自己的一席之地），教科书级回击金句！",
+          "clozeTarget": "place of my own",
+          "speaker": "Tod",
+          "highlightTerms": [
+            "of my own"
+          ]
+        },
+        {
+          "id": "sd_4",
+          "startMs": 12800,
+          "endMs": 20000,
+          "en": "You've been wonderful, Tod. And I'm grateful. Really, I am. But I can't help how I feel.",
+          "zh": "你一直都很体贴，托德，我也很感激你，真的。可我控制不了自己的感受。",
+          "linkingTip": "I can't help how I feel（我控制不了自己的感受），极地道高情商坦白！",
+          "clozeTarget": "can't help how I feel",
+          "speaker": "Ellen",
+          "highlightTerms": [
+            "grateful",
+            "can't help"
+          ]
+        },
+        {
+          "id": "sd_5",
+          "startMs": 21900,
+          "endMs": 29500,
+          "en": "Ellen, you've got to stop doing this to yourself. Because you're doing it to Pidge, too, as well as to me.",
+          "zh": "艾伦，你不能再这样折磨自己了，因为你这样不仅伤了我，也伤了孩子。",
+          "linkingTip": "you've got to → you gotta；as well as（不仅……而且也……）。",
+          "clozeTarget": "as well as",
+          "speaker": "Tod",
+          "highlightTerms": [
+            "as well as"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_sd_1",
+          "clipId": "suddenly_my_own_place",
+          "term": "can't help",
+          "ipa": "/kænt help/",
+          "pos": "phr.",
+          "meaningZh": "情不自禁；控制不住",
+          "collocationNote": "搭配：can't help doing / can't help how I feel（控制不住）。",
+          "exampleEn": "I can't help smiling whenever I hear that soundtrack.",
+          "exampleZh": "每次听到那首电影配乐，我都忍不住微笑。"
+        },
+        {
+          "id": "v_sd_2",
+          "clipId": "suddenly_my_own_place",
+          "term": "grateful",
+          "ipa": "/ˈɡreɪtfəl/",
+          "pos": "adj.",
+          "meaningZh": "感激的；心怀谢意的",
+          "collocationNote": "搭配：be deeply grateful to someone for something。",
+          "exampleEn": "I'm truly grateful for all the honest feedback you gave me.",
+          "exampleZh": "我真心感激你给我的所有坦诚建议。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I'm not trying to ... I'm trying to make ... of my own.",
+        "scenarioZh": "表达你不是在模仿别人，而是想走出属于自己的独特风格。",
+        "modelAnswer": "I'm not trying to copy anyone's style — I'm trying to build a voice of my own."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/suddenly_my_own_place.mp4",
+      "remoteSizeBytes": 1246383,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/suddenly_my_own_place.jpg",
+      "licenseAttribution": "Suddenly (1954) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "his_girl_friday_offer",
+      "dayTag": "云端新片 · 1.13 MB",
+      "titleZh": "女友礼拜五 · 报社谈判交锋",
+      "titleEn": "His Girl Friday · Offer",
+      "sceneTitle": "加里·格兰特 · 极速幽默职场拉锯战",
+      "summaryZh": "影史语速最快经典喜剧之一（公有领域原声）：高阶 B2 连读辨音绝佳磨耳素材，掌握 what is the use of、get along、hard feelings 与 What is that supposed to mean。",
+      "durationLabel": "00:40",
+      "level": "b2",
+      "category": "hollywoodClassic",
+      "palette": "spotlightStage",
+      "lines": [
+        {
+          "id": "hgo_1",
+          "startMs": 300,
+          "endMs": 6200,
+          "en": "Are you going to listen to what I have to say? — Look, what's the use of fighting, Hildy? I tell you what: come back to work on the paper.",
+          "zh": "你到底听不听我说话？——听着，吵架有什么意思呢，希尔迪？我跟你说吧：回咱们报社上班吧。",
+          "linkingTip": "what's the use of（……有什么用呢）；I tell you what（我跟你说吧）。",
+          "clozeTarget": "what's the use of",
+          "speaker": "Hildy & Walter",
+          "highlightTerms": [
+            "what's the use of"
+          ]
+        },
+        {
+          "id": "hgo_2",
+          "startMs": 6250,
+          "endMs": 13100,
+          "en": "If we find we can't get along in a friendly fashion, we'll get married again. — What? — Certainly. I haven't any hard feelings.",
+          "zh": "要是咱俩没法以朋友方式相处，咱们就复婚嘛。——什么？——当然啦，我可一点都不记仇。",
+          "linkingTip": "get along（和睦相处）；no hard feelings（不记仇/别往心里去）超高频！",
+          "clozeTarget": "hard feelings",
+          "speaker": "Walter & Hildy",
+          "highlightTerms": [
+            "get along",
+            "hard feelings"
+          ]
+        },
+        {
+          "id": "hgo_3",
+          "startMs": 13200,
+          "endMs": 19200,
+          "en": "Oh, Walter, you're wonderful in a loathsome sort of way. Now please be quiet long enough for me to tell you what I came to say.",
+          "zh": "噢，沃尔特，你讨厌起来都这么让人哭笑不得。现在请你安静一会儿，听我把来意说完。",
+          "linkingTip": "sort of way（某种意义上）；long enough for me to... 绝妙复杂句型。",
+          "clozeTarget": "long enough",
+          "speaker": "Hildy",
+          "highlightTerms": [
+            "sort of"
+          ]
+        },
+        {
+          "id": "hgo_4",
+          "startMs": 19250,
+          "endMs": 23500,
+          "en": "We'll have some lunch... — I have a lunch date already. — Well, break it. — I cannot break it.",
+          "zh": "咱们一起吃顿午饭吧……——我已经有午饭约会了。——那就推掉。——我不能爽约。",
+          "linkingTip": "break a date（取消约会/爽约），动词 break 的地道搭配。",
+          "clozeTarget": "lunch date",
+          "speaker": "Walter & Hildy",
+          "highlightTerms": [
+            "break a date"
+          ]
+        },
+        {
+          "id": "hgo_5",
+          "startMs": 26800,
+          "endMs": 34200,
+          "en": "Oh, listen, Walter, you are no longer my husband and no longer my boss. — What's that supposed to mean?",
+          "zh": "听好了，沃尔特，你不再是我丈夫，也不再是我老板了。——你这话是什么意思？",
+          "linkingTip": "What's that supposed to mean?（你这话什么意思？）美剧经典反问！",
+          "clozeTarget": "supposed to mean",
+          "speaker": "Hildy & Walter",
+          "highlightTerms": [
+            "supposed to"
+          ]
+        },
+        {
+          "id": "hgo_6",
+          "startMs": 34250,
+          "endMs": 39600,
+          "en": "You're not coming back to the paper? — You are right, Mr. Burns, for the first time today. — Got a better offer, huh? — You bet I've got a better offer.",
+          "zh": "你不回报社了？——伯恩斯先生，你今天总算猜对一回。——拿到更好的工作机会啦？——那当然！",
+          "linkingTip": "You bet!（那是当然/绝对的），美式口语高频肯定词。",
+          "clozeTarget": "better offer",
+          "speaker": "Hildy & Walter",
+          "highlightTerms": [
+            "you bet"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_hgo_1",
+          "clipId": "his_girl_friday_offer",
+          "term": "no hard feelings",
+          "ipa": "/noʊ hɑːrd ˈfiːlɪŋz/",
+          "pos": "idiom",
+          "meaningZh": "别往心里去；没有芥蒂；不记仇",
+          "collocationNote": "商务谈判结束、婉拒提议或赛后握手高频礼貌用语。",
+          "exampleEn": "Even though we picked another plan, no hard feelings, right?",
+          "exampleZh": "虽然咱们最后选了另一个方案，可别介意啊，好吗？"
+        },
+        {
+          "id": "v_hgo_2",
+          "clipId": "his_girl_friday_offer",
+          "term": "you bet",
+          "ipa": "/juː bet/",
+          "pos": "idiom",
+          "meaningZh": "当然！没问题！不用客气！",
+          "collocationNote": "既可以回应感谢（相当于 You are welcome），也可以表强烈肯定。",
+          "exampleEn": "Are you joining our Friday movie night? — You bet!",
+          "exampleZh": "周五的电影之夜你来吗？——那必须来！"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "What's the use of ...? / No hard feelings.",
+        "scenarioZh": "在团队复盘出现分歧后，大度缓和气氛并把焦点拉回解决问题。",
+        "modelAnswer": "What's the use of arguing over yesterday's bug? No hard feelings — let's ship the fix together."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/his_girl_friday_offer.mp4",
+      "remoteSizeBytes": 1187381,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/his_girl_friday_offer.jpg",
+      "licenseAttribution": "His Girl Friday (1940) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "star_is_born_dreams",
+      "dayTag": "云端新片 · 870 KB",
+      "titleZh": "一个明星的诞生 · 追梦的代价",
+      "titleEn": "A Star Is Born (1937)",
+      "sceneTitle": "奥斯卡级追梦独白 · 震撼人心的经典励志",
+      "summaryZh": "1937 影史传奇彩色大片原声（仅 870 KB，公有领域）：祖母关于坚持梦想的动人演说，精学 keep right on going、make dreams come true 与 pay the price。",
+      "durationLabel": "00:35",
+      "level": "b2",
+      "category": "hollywoodClassic",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "sb_1",
+          "startMs": 500,
+          "endMs": 6300,
+          "en": "It was wonderful. But don't you think for one single minute that it was easy, Esther Blodgett.",
+          "zh": "那段岁月确实美妙。但艾丝特，你千万别有哪怕一分钟觉得那很容易。",
+          "linkingTip": "for one single minute（哪怕一分钟）极富感染力的强调状语！",
+          "clozeTarget": "one single minute",
+          "speaker": "Grandmother",
+          "highlightTerms": [
+            "single minute"
+          ]
+        },
+        {
+          "id": "sb_2",
+          "startMs": 7100,
+          "endMs": 12700,
+          "en": "We burned in summer and we froze in winter. But we kept right on going and we didn't complain.",
+          "zh": "我们熬过酷暑，也扛过严冬。可我们一直勇往直前，从没抱怨过一句。",
+          "linkingTip": "kept right on going（毅然坚持走下去），演讲与作文黄金短语！",
+          "clozeTarget": "kept right on going",
+          "speaker": "Grandmother",
+          "highlightTerms": [
+            "keep right on"
+          ]
+        },
+        {
+          "id": "sb_3",
+          "startMs": 12900,
+          "endMs": 17500,
+          "en": "Because we were doing what we wanted to do! Can you understand that?",
+          "zh": "因为我们在做自己真正想做的事！你能明白这份感受吗？",
+          "linkingTip": "wanted to do 轻快自然，重音落在 wanted 上情绪饱满。",
+          "clozeTarget": "wanted to do",
+          "speaker": "Grandmother",
+          "highlightTerms": []
+        },
+        {
+          "id": "sb_4",
+          "startMs": 19600,
+          "endMs": 27600,
+          "en": "Yes, I can. — Could you do it? Could you do it even if it broke your heart?",
+          "zh": "是的，我明白。——那你能做到吗？哪怕会让你心碎，你也能坚持下去吗？",
+          "linkingTip": "even if（即使/哪怕），条件虚拟语气让提问充满力量。",
+          "clozeTarget": "even if it broke",
+          "speaker": "Esther & Grandmother",
+          "highlightTerms": [
+            "even if"
+          ]
+        },
+        {
+          "id": "sb_5",
+          "startMs": 28200,
+          "endMs": 34200,
+          "en": "Because remember, Esther, for every dream of yours you make come true, you'll pay the price in heartbreak.",
+          "zh": "因为要记住，艾丝特，你实现的每一个梦想，都要用心碎来付出代价。",
+          "linkingTip": "pay the price（付出代价），奥斯卡级经典人生台词，背下来受用终身！",
+          "clozeTarget": "pay the price",
+          "speaker": "Grandmother",
+          "highlightTerms": [
+            "make come true",
+            "pay the price"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_sb_1",
+          "clipId": "star_is_born_dreams",
+          "term": "pay the price",
+          "ipa": "/peɪ ðə praɪs/",
+          "pos": "idiom",
+          "meaningZh": "付出代价；承受后果",
+          "collocationNote": "写作与演讲高频金句：Great breakthroughs require paying the price in effort.",
+          "exampleEn": "If you skip fundamentals now, you will pay the price later.",
+          "exampleZh": "如果现在跳过基本功，以后迟早要付出代价。"
+        },
+        {
+          "id": "v_sb_2",
+          "clipId": "star_is_born_dreams",
+          "term": "keep right on",
+          "ipa": "/kiːp raɪt ɒn/",
+          "pos": "phr. v.",
+          "meaningZh": "毫不犹豫地继续前进；一直坚持",
+          "collocationNote": "比普通的 keep going 更有坚定不移的画面感。",
+          "exampleEn": "Even when progress felt slow, she kept right on practicing every morning.",
+          "exampleZh": "即便感觉进步缓慢，她依然每天清晨坚持练习。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "We kept right on ... because we were doing what we wanted to do.",
+        "scenarioZh": "写一句激励自己的英文，描述你为了热爱而持续坚持的一件事。",
+        "modelAnswer": "Even when the script felt fast, I kept right on shadowing because I truly wanted to master natural English."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/star_is_born_dreams.mp4",
+      "remoteSizeBytes": 890364,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/star_is_born_dreams.jpg",
+      "licenseAttribution": "A Star Is Born (1937) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "popeye_sindbad_boast",
+      "dayTag": "云端新片 · 2.70 MB",
+      "titleZh": "大力水手 · 辛巴达的吹嘘",
+      "titleEn": "Popeye Meets Sindbad (1936)",
+      "sceneTitle": "经典彩色冒险动画 · 爵士韵律与俚语",
+      "summaryZh": "弗莱舍工作室 1936 彩色经典动画原声（公有领域）：轻松欢快的音乐韵律，精学 phenomenal、dirty look 与经典谚语 Two heads are better than one。",
+      "durationLabel": "00:41",
+      "level": "b1",
+      "category": "classicCartoon",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "pp_1",
+          "startMs": 500,
+          "endMs": 9000,
+          "en": "Oh, who's the most phenomenal, extra-special kind of fellow? Sindbad the Sailor!",
+          "zh": "噢，谁是最了不起、最独一无二的英雄好汉？水手辛巴达！",
+          "linkingTip": "phenomenal /fəˈnɑːmɪnəl/（非凡的/惊人的），夸赞人或作品的超高级词！",
+          "clozeTarget": "phenomenal",
+          "speaker": "Sindbad",
+          "highlightTerms": [
+            "phenomenal"
+          ]
+        },
+        {
+          "id": "pp_2",
+          "startMs": 11000,
+          "endMs": 17000,
+          "en": "From the Valley of Serpents these diamonds I took. I cleaned out those serpents with one dirty look!",
+          "zh": "这些钻石是我从毒蛇谷夺来的，我只瞪了一眼就把那群毒蛇全扫光啦！",
+          "linkingTip": "dirty look（怒目瞪视/白眼）；clean out（彻底清空/横扫）。",
+          "clozeTarget": "one dirty look",
+          "speaker": "Sindbad",
+          "highlightTerms": [
+            "dirty look",
+            "clean out"
+          ]
+        },
+        {
+          "id": "pp_3",
+          "startMs": 25000,
+          "endMs": 34000,
+          "en": "Now look at this monster, so strong and so huge. He'd frighten King Kong, but he's only my stooge.",
+          "zh": "再看看这头怪物，又壮又庞大。他连金刚都能吓住，却只是我的小跟班。",
+          "linkingTip": "frighten（吓唬）；huge /hjuːdʒ/ 夸张重音。",
+          "clozeTarget": "strong and so huge",
+          "speaker": "Sindbad",
+          "highlightTerms": [
+            "frighten"
+          ]
+        },
+        {
+          "id": "pp_4",
+          "startMs": 34100,
+          "endMs": 41000,
+          "en": "The capture of Boola for me was just fun. Whoever said two heads were better than one?",
+          "zh": "抓捕布拉对我来说不过是小菜一碟。谁说“三个臭皮匠顶个诸葛亮（两个脑袋比一个强）”来着？",
+          "linkingTip": "two heads are better than one（集思广益/双拳难敌四手），必背英语谚语！",
+          "clozeTarget": "better than one",
+          "speaker": "Sindbad",
+          "highlightTerms": [
+            "two heads are better than one"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_pp_1",
+          "clipId": "popeye_sindbad_boast",
+          "term": "phenomenal",
+          "ipa": "/fəˈnɑːmɪnəl/",
+          "pos": "adj.",
+          "meaningZh": "非凡的；惊人的；极其出色的",
+          "collocationNote": "比 good / great 高级十倍的夸赞词：You did a phenomenal job!",
+          "exampleEn": "The cast delivered a phenomenal performance on opening night.",
+          "exampleZh": "演员们在首演之夜献上了惊艳绝伦的表演。"
+        },
+        {
+          "id": "v_pp_2",
+          "clipId": "popeye_sindbad_boast",
+          "term": "two heads are better than one",
+          "ipa": "/tuː hedz ɑːr ˈbetər ðæn wʌn/",
+          "pos": "proverb",
+          "meaningZh": "集思广益；两个脑袋总比一个聪明",
+          "collocationNote": "团队头脑风暴、结伴学习时最地道的开场谚语。",
+          "exampleEn": "Let's review this design together — two heads are better than one.",
+          "exampleZh": "咱们一起评审这个方案吧——集思广益嘛。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "phenomenal / two heads are better than one",
+        "scenarioZh": "夸赞队友的出色表现，并邀请一起协作攻克下一个难题。",
+        "modelAnswer": "You did a phenomenal job on the prototype — let us pair up on the polish, since two heads are better than one."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/popeye_sindbad_boast.mp4",
+      "remoteSizeBytes": 2831760,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/popeye_sindbad_boast.jpg",
+      "licenseAttribution": "Popeye the Sailor Meets Sindbad the Sailor (1936) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "night_dead_broadcast",
+      "dayTag": "云端新片 · C1 新闻 · 1.86 MB",
+      "titleZh": "活死人之夜 · 紧急新闻播报",
+      "titleEn": "Night of the Living Dead (1968)",
+      "sceneTitle": "高阶 C1 · 纯正美式电视突发新闻广播",
+      "summaryZh": "1968 影史公有领域经典原声：罕见的原汁原味美式应急新闻主播播报！极适合雅思/托福/母语级精听训练，掌握 official sources、venture outside、course of action 与 in spite of。",
+      "durationLabel": "00:40",
+      "level": "c1",
+      "category": "hollywoodClassic",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "nd_1",
+          "startMs": 400,
+          "endMs": 8800,
+          "en": "The only advice our reporters have been able to get from official sources is for private citizens to stay in their homes behind locked doors.",
+          "zh": "本台记者目前能从官方渠道获得的唯一建议，是请普通民众锁好门窗留在家中。",
+          "linkingTip": "official sources（官方消息源）；behind locked doors 典型新闻精炼表达。",
+          "clozeTarget": "official sources",
+          "speaker": "News Anchor",
+          "highlightTerms": [
+            "official sources"
+          ]
+        },
+        {
+          "id": "nd_2",
+          "startMs": 8900,
+          "endMs": 16500,
+          "en": "Do not venture outside, for any reason, until the nature of this crisis has been determined and until we can advise what course of action to take.",
+          "zh": "切勿因任何理由外出，直至查明本次危机性质并公布应对方案为止。",
+          "linkingTip": "venture outside（冒险外出）；course of action（行动方案），雅思托福 C1 必背！",
+          "clozeTarget": "course of action",
+          "speaker": "News Anchor",
+          "highlightTerms": [
+            "venture outside",
+            "course of action"
+          ]
+        },
+        {
+          "id": "nd_3",
+          "startMs": 16600,
+          "endMs": 22600,
+          "en": "Keep listening to radio and TV for any special instructions as this crisis develops further.",
+          "zh": "随着事态进一步发展，请持续收听广播和收看电视以获取特别指示。",
+          "linkingTip": "special instructions（特别指令）；as ... develops further（随着事态演进）。",
+          "clozeTarget": "special instructions",
+          "speaker": "News Anchor",
+          "highlightTerms": [
+            "develops further"
+          ]
+        },
+        {
+          "id": "nd_4",
+          "startMs": 22700,
+          "endMs": 30300,
+          "en": "Thousands of office and factory workers are being urged to stay at their places of employment, not to make any attempt to get to their homes.",
+          "zh": "成千上万名写字楼和工厂员工正被紧急呼吁留在工作场所，切勿试图返回家中。",
+          "linkingTip": "are being urged to（正被敦促……），新闻报道高频现在进行时被动语态！",
+          "clozeTarget": "make any attempt",
+          "speaker": "News Anchor",
+          "highlightTerms": [
+            "urged to"
+          ]
+        },
+        {
+          "id": "nd_5",
+          "startMs": 30400,
+          "endMs": 39400,
+          "en": "However, in spite of this urging and warning, streets and highways are packed with frantic people trying to reach their families, or apparently to flee just anywhere.",
+          "zh": "然而，尽管一再呼吁警告，街道与高速公路仍挤满了惊慌失措的民众，他们试图赶回家人身边或逃往任何地方。",
+          "linkingTip": "in spite of（尽管）；packed with（挤满）；frantic（惊慌失措的），满分新闻词汇！",
+          "clozeTarget": "in spite of",
+          "speaker": "News Anchor",
+          "highlightTerms": [
+            "in spite of",
+            "packed with",
+            "frantic"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_nd_1",
+          "clipId": "night_dead_broadcast",
+          "term": "course of action",
+          "ipa": "/kɔːrs ɒv ˈækʃən/",
+          "pos": "n. phr.",
+          "meaningZh": "行动方案；应对措施",
+          "collocationNote": "外企高管会议与经济学人高频词：decide on the best course of action。",
+          "exampleEn": "Before reacting, let us assess the data and choose the wisest course of action.",
+          "exampleZh": "在采取行动前，咱们先评估数据再选出最明智的方案。"
+        },
+        {
+          "id": "v_nd_2",
+          "clipId": "night_dead_broadcast",
+          "term": "in spite of",
+          "ipa": "/ɪn spaɪt ɒv/",
+          "pos": "prep. phr.",
+          "meaningZh": "尽管；不管（同义 despite，后接名词短语）",
+          "collocationNote": "高频辨析：in spite of + 名词；despite 直接加名词（不加 of）。",
+          "exampleEn": "In spite of the heavy rain, the outdoor concert went ahead as planned.",
+          "exampleZh": "尽管下着大雨，露天音乐会仍按计划举行。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "In spite of ..., the safest course of action is to ...",
+        "scenarioZh": "模仿英文新闻或商务简报风格，用 C1 句式给出一条冷静专业的建议。",
+        "modelAnswer": "In spite of the tight deadline, the safest course of action is to run every automated test before release."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/night_dead_broadcast.mp4",
+      "remoteSizeBytes": 1948605,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/night_dead_broadcast.jpg",
+      "licenseAttribution": "Night of the Living Dead (1968) · Public Domain via Wikimedia Commons",
       "isCustom": false
     }
   ]

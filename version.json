@@ -1,29 +1,29 @@
 {
-  "version": "1.3.0",
-  "buildNumber": 4,
+  "version": "1.4.0",
+  "buildNumber": 5,
   "releasedAt": "2026-12-02",
-  "title": "15 支真原声电影库 + 动态云端片库一键拉新",
+  "title": "25 支真原声电影库（A2–C1 全梯度）+ 深度审核 7 项核心修复",
   "notes": [
-    "100% 真人原声电影片库扩容至 15 支！新增《罗马假日》《卡萨布兰卡》《福尔摩斯》《巴厘岛之路》《谜中谜·格兰特》《精灵惊魂》《格列佛游记》。",
-    "全新动态云端片库（catalog.json）：下拉或点击右上角云同步免重装发现新片，卡片右侧直接一键按需下载。",
-    "新增片源状态筛选（全部片源 / 离线可播 / 云端可下载）与经典动画分类，云端电影剧照实时呈现。",
-    "支持「我的 → 存储与缓存管理」分项或一键清理影片/录音/更新包缓存，学习进度与语料库永久保留。"
+    "100% 真人原声片库扩容至 25 支！新增 C1 突发新闻播报《活死人之夜》、奥斯卡追梦独白《一个明星的诞生》、《贝蒂娃娃灰姑娘》《大力水手》《恐怖小店》《福尔摩斯·华生》等 10 支新原声切片。",
+    "深度审核修复 Android 帧级精准跳转（SEEK_CLOSEST），单句 A-B 循环不再跳回前一句；新增时间轴防抖、跟读自动暂停与小屏长字幕零溢出。",
+    "语料闪卡升级 Anki 队列轮转（「还需巩固」移至队尾并显示出处片名），片库新增全局关键词搜索。",
+    "「我的」页新增词卡美/英音切换、默认精听语速偏好与一键清缓存二次确认保护。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "0DDDB0F357E401CC4FE70DB90B606484BC2B48254AD4B6523EB48501CEAE6A05",
-      "sizeBytes": 22264998
+      "sha256": "61AEF4BCB44F2DA0CB8EFD03EA904863EBBCF9DADBB11C483A36B96D662B460D",
+      "sizeBytes": 22330678
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "963D818619799DA68A5BC1E9BCF725DAB54838FD340D862373F959BFCFFF9DB8",
-      "sizeBytes": 19925208
+      "sha256": "A502F30A1610F53289729E0F9875968FBE8B25B06D079A113FF2214A6E4C41E4",
+      "sizeBytes": 19974504
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "68CFF656D1278FD6D9AB1955FD9471868AAAD7D1F98DF3202DD76CC2C774E634",
-      "sizeBytes": 23698153
+      "sha256": "BDDCAE9A5529D3DAB91A2742FDA20D75F67D2656C92CCD820AEA252470F7BA66",
+      "sizeBytes": 23763833
     }
   }
 }
