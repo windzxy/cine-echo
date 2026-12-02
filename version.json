@@ -1,26 +1,29 @@
 {
-  "version": "0.0.0",
-  "buildNumber": 0,
+  "version": "1.0.0",
+  "buildNumber": 1,
   "releasedAt": "2026-12-02",
-  "title": "影语回声（CineEcho）公开分发仓库初始化",
+  "title": "影语回声 v1.0.0 正式发布：真 MP4 三遍精听、影子跟读与听写仿写闭环",
   "notes": [
-    "公开下载与在线更新清单仓库已初始化，等待首个正式签名版本发布。"
+    "内置 2 支极致压缩真实 MP4 精听样板（小猪一家雨后泥水坑 389 KB + 阿甘公路启示 220 KB）与 9 大精选课程。",
+    "支持 Android 原生硬解视频舞台（盲听 → 英文 → 中英对照毫秒级字幕同步、单句 A-B 循环与 0.72x–1.12x 变速）。",
+    "支持离线麦克风影子跟读录音与原声 A/B 对比、词级智能听写批改、艾宾浩斯闪卡快刷与本地 MP4+SRT 自由导入。",
+    "内置 SHA-256 硬件校验与会话式自动重启在线更新，支持手机、平板与折叠屏双栏自适应。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "",
-      "sizeBytes": 0
+      "sha256": "CCAA79B8A7915D884E2DE11C365FBE198C469E9DBCB7343D72AA610E185AD896",
+      "sizeBytes": 19221314
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "",
-      "sizeBytes": 0
+      "sha256": "2FB0D17A492812739376C67D84107FC84BF54107FE68A8EBA7F95386548ADD6A",
+      "sizeBytes": 16865140
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "",
-      "sizeBytes": 0
+      "sha256": "469C268220C0917019BDD655E2E8F853078EEBF1306BD69ADF362512F2CE0620",
+      "sizeBytes": 20654465
     }
   }
 }
