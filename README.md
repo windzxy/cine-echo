@@ -1,45 +1,51 @@
-# 🎬 CineEcho
+<h1 align="center">🎬 CineEcho</h1>
 
-> **看 100% 真实电影、名家演讲、前沿科技、环球纪录与芝麻街亲子原声，打通英语「听 · 说 · 写」闭环精学**  
-> 0 广告 · 0 内购 · 无需注册登录 · 60 支 × 十大题材全景原声库 · CDN 镜像断点续传 · 随时一键清理缓存
+<p align="center">用电影对白、名家演讲、前沿科技、环球纪实与亲子原声，练习听力、口语与写作。</p>
 
----
+<p align="center">
+  <a href="CineEcho-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版</strong></a>
+  · <a href="#android-安装包">其他安装包</a>
+  · <a href="#原声片库">浏览片库</a>
+</p>
 
-## ⬇️ 立即下载（Android 正式版 `v1.7.0`）
+<p align="center">内置原声可离线播放 · 无广告 · 无内购 · 无需注册</p>
 
-不知道选哪个版本？**绝大多数现代安卓手机和平板直接点第一行下载即可**（安装包仅 `21.42 MB`）：
+## 原声片库
 
-| 推荐选择 | 适合设备 | 文件大小 | 下载入口 |
-| :--- | :--- | ---: | :--- |
-| **⭐ 通用标准版（强烈推荐）** | 绝大多数安卓手机与平板（64 位） | `21.42 MB` | [**⬇️ 点击直接下载**](CineEcho-arm64-v8a-release.apk?raw=true) |
-| **老旧机型兼容版** | 多年前的 32 位老款安卓设备 | `19.27 MB` | [**⬇️ 点击直接下载**](CineEcho-armeabi-v7a-release.apk?raw=true) |
-| **电脑模拟器版** | 安卓模拟器或 x86 平板 | `22.79 MB` | [**⬇️ 点击直接下载**](CineEcho-x86_64-release.apk?raw=true) |
+打开片库，按题材与收藏筛选，用 CEFR 难度标记挑选适合自己的片段。内置片段可以直接播放，云端片段支持多源 CDN 镜像与断点续传按需下载。
 
-### ✨ `v1.7.0` 十大题材 × 60 支全景原声片库
-- 🎞️ **100% 真实原声 60 支精听库（3 支离线内置 + 57 支云端按需下载，合计仅 71.77 MB，平均 1.26 MB/片）**：
-  - 💡 **科技创想（NEW · 5 片）**：2 分钟看懂 AI、机器人会比人类更聪明吗、IBM 量子计算时代、易拉罐工业设计、零重力咖啡杯。
-  - 🌍 **环球人文（NEW · 5 片）**：1956 英伦 RP 航空纪录片《云端之歌》、美国黄石火山国家公园、斯洛文尼亚罗格拉雪山旅拍、大英博物馆 GLAM 英音计划、日本昇仙峡与武士古寺。
-  - 👨‍👩‍👧 **亲子百科（NEW · 5 片）**：芝麻街大峡谷护林员、经典绘本实景共读《棕熊，你看见什么？》、芝麻街健康饮食、空间站毛衣针水滴实验、宇航员太空营养课堂。
-  - 🎙️ **名家演讲（5 片）**：桑德伯格 & 马兹伯克利毕业演讲、奥巴马科学展、诺奖得主伯南克金融课、MIT 工程导论。
-  - 💼 **职场生活（5 片）**：新加坡 NOBU 星级主厨厨房 24 小时（2 场）、职场家庭峰会、小小厨神晚宴、NIOSH 真实医护访谈。
-  - 🔬 **科普纪录（10 片）**：NASA 太空旅行、海平面上升、海洋动力学、火星古海洋、科学家访谈、詹姆斯·韦伯太空望远镜（2 场）、阿尔忒弥斯、阿波罗 11 号登月实录。
-  - 🎬 **好莱坞经典（14 片）**：《罗马假日》《卡萨布兰卡》《一个明星的诞生》《福尔摩斯》（2 场纯正英音）、《谜中谜》（2 场）、《女友礼拜五》（2 场）、《巴厘岛之路》（2 场）、《恐怖小店》《突然之间》《活死人之夜》。
-  - 🧸 **院线 3D & 经典 2D 动画（7 片）**：《辛特尔》《大象之梦》《精灵惊魂》（2 场）、《贝蒂娃娃》《格列佛游记》《大力水手》。
-  - 🚀 **真人科幻原声（4 片）**：《钢铁之泪》天桥争执、天台和解、行动倒计时与暖心嘱托。
-- 🎧 **精听工坊四大全新黑科技**：**字幕连读弱读标注（C‿V）**、**三遍阶梯变速挑战（0.85x → 1.0x → 1.15x）**、**银幕双击左右 ±3 秒手势**、**通勤纯音频盲听模式**。
-- 🔥 **习惯养成与数据可视化**：新增 **每日 10 分钟微习惯进度环**、**我的收藏专属片单**、**8 周精学热力图** 与 **十大题材精通度分布**。
-- ⚡ **高速稳定云缓存**：全面升级 **jsDelivr 全球 CDN + GitHub 多源镜像回退** 与 **HTTP Range 断点续传**。
-- 🛡️ **应用内安全自动更新**：已安装 `v1.0.0` – `v1.6.0` 的设备打开 App 即可自动校验 SHA-256 并覆盖升级。
+| 题材 | 可以听到什么 |
+| --- | --- |
+| 💡 科技创想 | 2 分钟看懂 AI、机器人智能公开课、IBM 量子计算展望、易拉罐工业设计与零重力咖啡杯趣味物理。 |
+| 🌍 环球人文 | 1956 英伦 RP 航空纪录片《云端之歌》、大英博物馆英音计划、黄石国家公园、斯洛文尼亚雪山旅拍与日本昇仙峡。 |
+| 👨‍👩‍👧 亲子百科 | 芝麻街大峡谷护林员、草坪共读经典绘本《棕熊，你看见什么？》、芝麻街健康饮食、空间站水滴实验与太空营养课堂。 |
+| 🎙️ 名家演讲 | 桑德伯格与喜剧人马兹的伯克利毕业演讲、奥巴马在白宫科学展的发言、伯南克的金融课，以及 MIT 工程导论。 |
+| 💼 职场生活 | 跟随镜头走进新加坡 NOBU 主厨的厨房，听医护人员访谈、职场家庭峰会对话与小小厨神的晚宴致谢。 |
+| 🔬 科普纪录 | 从海洋动力学、海平面变化听到韦伯太空望远镜与阿尔忒弥斯计划，还能听到阿波罗 11 号登月时的无线电通话。 |
+| 🎬 经典电影 | 听《罗马假日》《卡萨布兰卡》的银幕对白，在《福尔摩斯》里熟悉英式发音，或用《活死人之夜》的新闻播报挑战进阶听力。 |
+| 🧸 动画 | 从《辛特尔》《大象之梦》《精灵惊魂》的角色对白，听到《格列佛游记》《大力水手》的经典动画原声。 |
+| 🚀 真人科幻 | 在《钢铁之泪》的天桥争执、天台和解与行动倒计时中，听人物的语气如何随剧情变化。 |
 
----
+## 精听练习
 
-## ⚖️ 正版片源致谢（Public Domain & CC-BY / CC BY-SA）
-- Sesame Street National Parks / White House Easter Egg Roll / NASA ISS STEMonstration / Science off the Sphere / Science@NASA / Shell Film Unit (*Song of the Clouds*) / USAF Yokota / Apollo 11 / Artemis / Federal Reserve / NIOSH — Public Domain via Wikimedia Commons
-- Artificial Intelligence Explained / University of the Netherlands / IBM Research Quantum / Bill Hammack (Engineerguy) / USGS Yellowstone / Rogla Travel / Wikimedia UK GLAM / UC Berkeley Keynotes / MITx 6.002x / NOBU Singapore — CC-BY / CC BY-SA via Wikimedia Commons
-- Classic Hollywood & Blender Open Movies — Public Domain / Blender Foundation CC-BY
+- **沉浸精听工具箱**　开启英文字幕「连读弱读标注（C‿V）」与三遍「阶梯变速挑战（0.85x → 1.0x → 1.15x）」，双击银幕左右可快退或快进 3 秒，也可一键切换「通勤纯音频盲听」与字幕字号。
+- **每日微习惯与成长复盘**　首页提供「每日 10 分钟微习惯」进度环与「继续上次精听」入口；「我的」页可查看 8 周精学热力图与各题材精通度分布。
+- **我的收藏与离线缓存**　将常听片段加入收藏，出门前批量缓存通勤离线包（自动切换多源镜像与断点续传）；听完后可在「我的 → 存储与缓存管理」随时清理空间。
+
+## Android 安装包
+
+大多数 Android 手机和平板请选择**标准版**。
+
+| 版本 | 适用设备 | 大小 | 下载 v1.7.0 |
+| --- | --- | ---: | --- |
+| **标准版（推荐）** | 64 位 ARM 手机、平板 | 21.42 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
+| 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.27 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
+| 模拟器版 | x86_64 安卓模拟器、平板 | 22.79 MB | [下载 x86_64](CineEcho-x86_64-release.apk?raw=true) |
+
+已安装 v1.0.0 至 v1.6.0 的用户可在 App 内更新，应用会在安装前自动校验 SHA-256。
 
 <details>
-<summary>🔐 进阶用户：查看 v1.7.0 安装包 SHA-256 校验信息</summary>
+<summary>查看 v1.7.0 安装包的 SHA-256 校验值</summary>
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | ---: | :--- |
@@ -48,3 +54,9 @@
 | `CineEcho-x86_64-release.apk` | `23896765` bytes | `C15074024967DB84A8D0A0C61AC33B9F4AFCD31C1B02849B5E20AA00D9F395B0` |
 
 </details>
+
+## 片源致谢
+
+- Sesame Street National Parks, White House Easter Egg Roll, NASA ISS STEMonstration, Science off the Sphere, Science@NASA, Shell Film Unit (*Song of the Clouds*), USAF Yokota, White House Science Fair, Working Families Summit, Kids' State Dinner, Federal Reserve Lecture Series (Ben Bernanke), NIOSH CDC, Apollo 11 / Artemis — Public Domain via Wikimedia Commons
+- Artificial Intelligence Explained, University of the Netherlands, IBM Research Quantum, Bill Hammack (Engineerguy), USGS Yellowstone, Rogla Travel, Wikimedia UK GLAM, UC Berkeley Commencement Keynotes (Sheryl Sandberg, Maz Jobrani), MITx 6.002x, *24 Hours in a Celebrity Chef Restaurant: NOBU* — CC-BY / CC BY-SA via Wikimedia Commons
+- Classic Hollywood & Open Movies (*Roman Holiday*, *Casablanca*, *A Star Is Born*, *Sherlock Holmes*, *Charade*, *His Girl Friday*, *Road to Bali*, *Little Shop of Horrors*, *Suddenly*, *Night of the Living Dead*, *Betty Boop*, *Gulliver's Travels*, *Popeye*, *Sprite Fright*, *Tears of Steel*, *Sintel*, *Elephants Dream*) — Public Domain / Blender Foundation CC-BY
