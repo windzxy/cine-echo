@@ -1,29 +1,29 @@
 {
-  "version": "1.1.0",
-  "buildNumber": 2,
+  "version": "1.2.0",
+  "buildNumber": 3,
   "releasedAt": "2026-12-02",
-  "title": "CineEcho v1.1.0：3 支真实电影原声片段、全新定制图标与英文名统一",
+  "title": "CineEcho v1.2.0：100% 真原声 8 片电影库、电影剧照海报与缓存清理中心",
   "notes": [
-    "全面升级为 3 支 100% 真实原声英语电影片段（《钢铁之泪》真人实拍 2 幕 + 《辛特尔》院线级 3D 电影原声，CC-BY 3.0）。",
-    "采用 640x360 电影宽银幕黑边无损比例封装，字幕落于底边不遮挡人脸，三片总计仅 2.54 MB。",
-    "应用展示名全面统一为 CineEcho，换上全新定制海边治愈系全密度自适应图标。",
-    "支持应用内 SHA-256 安全自动更新、本地 MP4+SRT 自由导入、离线影子跟读对比与听写智能批改。"
+    "全片库彻底清零非原声课程，扩容至 8 支 100% 真实电影原声（新增奥黛丽·赫本《谜中谜》、《女友礼拜五》、《大象之梦》与《钢铁之泪》新幕）。",
+    "采用「3 支离线内置 + 5 支云端按需缓存」轻量化架构，不膨胀 APK 体积。",
+    "新增「我的 → 存储与缓存管理」中心，支持分项或一键清理影片缓存、跟读录音与安装包缓存，永久保留学习进度与词卡。",
+    "全面升级真实电影剧照海报卡片、可拖拽电影时间轴与毫秒级三遍字幕同步。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "03A755AAE3AF5E763DE23D5994DD99E00A1ED0932DB8D0320D54E1E500CE05FD",
-      "sizeBytes": 21865160
+      "sha256": "B0226130D5EC7637D2E6121D708008D6ABDD25B87B62A9A6F9532A681ADD7950",
+      "sizeBytes": 22146929
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "B7006E59EAE99728533BB1C18E58739F244603F676E78EFC3592D119D938FE63",
-      "sizeBytes": 19541750
+      "sha256": "26BE30FF9342CC151B3FD653E26153D2D8FDB36DB375496FF94013B4B914B062",
+      "sizeBytes": 19741603
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "CD820EF4896799F8DBDB73753B2E8CED1909B4D8AC3E3F650B09106BEAF62F1D",
-      "sizeBytes": 23298311
+      "sha256": "5518712EF378C0A18980DFA6ACFA8E63432E8D6F136FCA1E2C4A480D7365FE0C",
+      "sizeBytes": 23580084
     }
   }
 }
