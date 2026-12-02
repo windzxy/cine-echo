@@ -1,29 +1,29 @@
 {
-  "version": "1.0.0",
-  "buildNumber": 1,
+  "version": "1.1.0",
+  "buildNumber": 2,
   "releasedAt": "2026-12-02",
-  "title": "影语回声 v1.0.0 正式发布：真 MP4 三遍精听、影子跟读与听写仿写闭环",
+  "title": "CineEcho v1.1.0：3 支真实电影原声片段、全新定制图标与英文名统一",
   "notes": [
-    "内置 2 支极致压缩真实 MP4 精听样板（小猪一家雨后泥水坑 389 KB + 阿甘公路启示 220 KB）与 9 大精选课程。",
-    "支持 Android 原生硬解视频舞台（盲听 → 英文 → 中英对照毫秒级字幕同步、单句 A-B 循环与 0.72x–1.12x 变速）。",
-    "支持离线麦克风影子跟读录音与原声 A/B 对比、词级智能听写批改、艾宾浩斯闪卡快刷与本地 MP4+SRT 自由导入。",
-    "内置 SHA-256 硬件校验与会话式自动重启在线更新，支持手机、平板与折叠屏双栏自适应。"
+    "全面升级为 3 支 100% 真实原声英语电影片段（《钢铁之泪》真人实拍 2 幕 + 《辛特尔》院线级 3D 电影原声，CC-BY 3.0）。",
+    "采用 640x360 电影宽银幕黑边无损比例封装，字幕落于底边不遮挡人脸，三片总计仅 2.54 MB。",
+    "应用展示名全面统一为 CineEcho，换上全新定制海边治愈系全密度自适应图标。",
+    "支持应用内 SHA-256 安全自动更新、本地 MP4+SRT 自由导入、离线影子跟读对比与听写智能批改。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "CCAA79B8A7915D884E2DE11C365FBE198C469E9DBCB7343D72AA610E185AD896",
-      "sizeBytes": 19221314
+      "sha256": "03A755AAE3AF5E763DE23D5994DD99E00A1ED0932DB8D0320D54E1E500CE05FD",
+      "sizeBytes": 21865160
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "2FB0D17A492812739376C67D84107FC84BF54107FE68A8EBA7F95386548ADD6A",
-      "sizeBytes": 16865140
+      "sha256": "B7006E59EAE99728533BB1C18E58739F244603F676E78EFC3592D119D938FE63",
+      "sizeBytes": 19541750
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "469C268220C0917019BDD655E2E8F853078EEBF1306BD69ADF362512F2CE0620",
-      "sizeBytes": 20654465
+      "sha256": "CD820EF4896799F8DBDB73753B2E8CED1909B4D8AC3E3F650B09106BEAF62F1D",
+      "sizeBytes": 23298311
     }
   }
 }
