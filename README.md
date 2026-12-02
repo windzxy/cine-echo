@@ -17,47 +17,47 @@
 | 题材 | 可以听到什么 |
 | --- | --- |
 | 💡 科技创想 | 2 分钟看懂 AI、机器人智能公开课、IBM 量子计算展望、易拉罐工业设计与零重力咖啡杯趣味物理。 |
-| 🌍 环球人文 | 1956 英伦 RP 航空纪录片《云端之歌》、大英博物馆英音计划、黄石国家公园、斯洛文尼亚雪山旅拍与日本昇仙峡。 |
-| 👨‍👩‍👧 亲子百科 | 芝麻街 Elmo 与故事会系列、草坪共读经典绘本《棕熊，你看见什么？》、空间站水滴实验与太空营养课堂。 |
-| 🎙️ 名家演讲 | 桑德伯格毕业演讲、喜剧人马兹单口喜剧专场与伯克利演说、奥巴马科学展、伯南克金融课与 MIT 工程导论。 |
+| 🌍 环球人文 | 迪士尼幻想工程师幕后、英伦 RP 航空纪录片《云端之歌》、大英博物馆英音计划、黄石公园与日本昇仙峡。 |
+| 👨‍👩‍👧 亲子百科 | 经典童话《木偶奇遇记》原版预告、芝麻街 Elmo 与故事会系列、草坪共读《棕熊》与空间站趣味实验。 |
+| 🎙️ 名家演讲 | 奥普拉深度专访、桑德伯格毕业演讲、喜剧人马兹单口专场、奥巴马科学展、伯南克金融课与 MIT 工程导论。 |
 | 💼 职场生活 | 跟随镜头走进新加坡 NOBU 主厨的厨房，听医护人员访谈、职场家庭峰会对话与小小厨神的晚宴致谢。 |
 | 🔬 科普纪录 | 从海洋动力学、海平面变化听到韦伯太空望远镜与阿尔忒弥斯计划，还能听到阿波罗 11 号登月时的无线电通话。 |
-| 🎬 经典电影 | 听《罗马假日》《卡萨布兰卡》《恋恋不忘》《麦林托克》《离婚女人》的经典生活斗嘴，在《福尔摩斯》系列里精练英式发音。 |
-| 🧸 动画 | 从《辛特尔》《大象之梦》《精灵惊魂》的角色对白，听到《格列佛游记》《大力水手：阿拉丁与神灯》高清重制版原声。 |
-| 🚀 真人科幻 | 在《钢铁之泪》的天桥争执、天台和解与行动倒计时中，听人物的语气如何随剧情变化。 |
+| 🎬 经典电影 | 听《天伦乐》《非洲女王号》《名利场》《罗马假日》《卡萨布兰卡》《恋恋不忘》《麦林托克》《离婚女人》与《福尔摩斯》经典对白。 |
+| 🧸 动画 | 华纳《乐一通》《梅里旋律》高清修复、《宇宙洗衣店》《辛特尔》《精灵惊魂》3D 动画与《大力水手》经典原声。 |
+| 🚀 真人科幻 | 在《外太空九号计划》午夜塔台通话与《钢铁之泪》天桥争执中，听科幻影视的真实语境变化。 |
 
 ## 精听练习
 
-- **国内多源加速与断点续传**　内置 Fastly / Gcore / 国内加速镜像智能选路并记忆最快节点，可在「我的 → 云端网络加速节点」一键并发测速或填写自定义镜像；覆盖原声视频、海报缩略图、片库同步与安装包更新。
-- **放大全屏与零截断字幕**　点击「放大全屏」零中断进入沉浸影院，支持横竖屏自由切换、双击左右 ±3 秒与单击显隐播控；常规模式配备独立零截断电影字幕台，完整展示中英文长句、连读弱读标注（C‿V）与可点击词组。
-- **手机与平板横竖屏精调**　手机横屏与平板横屏自动切换左右独立滚动双栏精听工坊；跟读与听写卡片内置快捷「上一句 / 下一句」步进条与大尺寸录音主按钮；平板横屏升级个人成长双列看板。
-- **离线私密导入与缓存管理**　可将本机保存的任意影视 MP4 与 .srt 双语字幕导入为专属三遍精听课；缓存的云端片段可在「我的 → 存储与缓存管理」随时一键清理空间。
+- **国内多源加速与断点续传**　内置 Fastly / Gcore / 国内加速镜像智能选路并记忆最快节点，支持一键测速与自定义镜像。
+- **放大全屏与零截断字幕**　点击「放大全屏」零中断进入沉浸影院，常规模式配备独立零截断电影字幕台与连读弱读标注（C‿V）。
+- **手机与平板横竖屏精调**　横屏自动切换左右独立双栏精听工坊，跟读与听写卡片内置快捷步进条与大尺寸录音主按钮。
+- **离线私密导入与缓存管理**　支持将本机保存的任意影视 MP4 与 .srt 字幕导入为三遍精听课，云端缓存可一键清理。
 
 ## Android 安装包
 
 大多数 Android 手机和平板请选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v1.9.0 |
+| 版本 | 适用设备 | 大小 | 下载 v1.10.0 |
 | --- | --- | ---: | --- |
-| **标准版（推荐）** | 64 位 ARM 手机、平板 | 21.55 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
-| 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.38 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
-| 模拟器版 | x86_64 安卓模拟器、平板 | 22.92 MB | [下载 x86_64](CineEcho-x86_64-release.apk?raw=true) |
+| **标准版（推荐）** | 64 位 ARM 手机、平板 | 21.61 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
+| 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.43 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
+| 模拟器版 | x86_64 安卓模拟器、平板 | 22.98 MB | [下载 x86_64](CineEcho-x86_64-release.apk?raw=true) |
 
-已安装 v1.0.0 至 v1.8.0 的用户可在 App 内更新，应用会在安装前自动校验 SHA-256。
+已安装旧版本的用户可在 App 内直接更新，应用会在安装前自动校验 SHA-256。
 
 <details>
-<summary>查看 v1.9.0 安装包的 SHA-256 校验值</summary>
+<summary>查看 v1.10.0 安装包的 SHA-256 校验值</summary>
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | ---: | :--- |
-| `CineEcho-arm64-v8a-release.apk` | `22595786` bytes | `055D950691D446BEBCED3D8100A6FBCB4AD875C427AF285B891A767AD6041AC8` |
-| `CineEcho-armeabi-v7a-release.apk` | `20321528` bytes | `20FD232BEA67EBE715DB5C03156227CF0103311FF5E4DB61000F02474049136E` |
-| `CineEcho-x86_64-release.apk` | `24028937` bytes | `1C13B77F96144BDF36E686117B302A40DBD4674D9B48D0F089419D6AD1109169` |
+| `CineEcho-arm64-v8a-release.apk` | `22661322` bytes | `A287743EDDA7DE960CB46FB77DBF23653AE61B172EE9A3DA75E002D1D94AC101` |
+| `CineEcho-armeabi-v7a-release.apk` | `20370680` bytes | `71FE04AD487FEBEE15328B4755A2AC56B0017D7DEFA2CF9BB1ECEC1BF243D293` |
+| `CineEcho-x86_64-release.apk` | `24094477` bytes | `5CD6945D59BBE3517E67B48963110DD907EED24653C9B9848887A9E2A3E9D14F` |
 
 </details>
 
 ## 片源致谢
 
-- Sesame Street National Parks & White House Storytime Series, NASA ISS STEMonstration, Science off the Sphere, Science@NASA, Shell Film Unit (*Song of the Clouds*), USAF Yokota, White House Science Fair, Working Families Summit, Kids' State Dinner, Federal Reserve Lecture Series (Ben Bernanke), NIOSH CDC, Apollo 11 / Artemis — Public Domain via Wikimedia Commons
-- Maz Jobrani Stand-Up & Commencement Keynotes, Artificial Intelligence Explained, University of the Netherlands, IBM Research Quantum, Bill Hammack (Engineerguy), USGS Yellowstone, Rogla Travel, Wikimedia UK GLAM, UC Berkeley Keynotes, MITx 6.002x, *24 Hours in a Celebrity Chef Restaurant: NOBU* — CC-BY / CC BY-SA via Wikimedia Commons
-- Classic Hollywood & Open Movies (*Roman Holiday*, *Casablanca*, *A Star Is Born*, *Sherlock Holmes* series, *Love Affair*, *McLintock!*, *The Divorcee*, *Charade*, *His Girl Friday*, *Road to Bali*, *Little Shop of Horrors*, *Suddenly*, *Night of the Living Dead*, *Betty Boop*, *Gulliver's Travels*, *Popeye*, *Sprite Fright*, *Tears of Steel*, *Sintel*, *Elephants Dream*) — Public Domain / Blender Foundation CC-BY
+- Sesame Street, NASA ISS / Science@NASA / Apollo 11 / Artemis, White House Summit (Oprah Winfrey & Michelle Obama), Disney Hall of Presidents Behind the Scenes, Shell Film Unit, Federal Reserve, NIOSH CDC — Public Domain via Wikimedia Commons
+- Maz Jobrani, Artificial Intelligence Explained, University of the Netherlands, IBM Research Quantum, Bill Hammack, USGS Yellowstone, Rogla Travel, Wikimedia UK GLAM, UC Berkeley, MITx 6.002x, NOBU — CC-BY / CC BY-SA via Wikimedia Commons
+- Classic Hollywood & Open Movies (*Looney Tunes*, *Merrie Melodies*, *Cosmos Laundromat*, *Pinocchio* 1940 Trailer, *Life with Father*, *The African Queen* Trailer, *Becky Sharp*, *Plan 9 from Outer Space*, *Roman Holiday*, *Casablanca*, *Sherlock Holmes*, *Love Affair*, *McLintock!*, *The Divorcee*, *Charade*, *His Girl Friday*, *Popeye*, *Sprite Fright*, *Tears of Steel*, *Sintel*, *Elephants Dream*) — Public Domain / Blender Foundation CC-BY

@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-02",
+  "version": 10,
+  "updatedAt": "2026-12-03",
   "clips": [
     {
       "id": "charade_alpine_cafe",
@@ -138,7 +138,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/charade_alpine_cafe.mp4",
-      "remoteSizeBytes": 1532648,
+      "remoteSizeBytes": 1532620,
       "thumbnailAssetPath": "assets/thumbs/charade_alpine_cafe.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/charade_alpine_cafe.jpg",
       "licenseAttribution": "Charade (1963) · Public Domain via Wikimedia Commons",
@@ -266,7 +266,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/his_girl_friday_banter.mp4",
-      "remoteSizeBytes": 839408,
+      "remoteSizeBytes": 839372,
       "thumbnailAssetPath": "assets/thumbs/his_girl_friday_banter.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/his_girl_friday_banter.jpg",
       "licenseAttribution": "His Girl Friday (1940) · Public Domain via Wikimedia Commons",
@@ -381,7 +381,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/elephants_dream_listen.mp4",
-      "remoteSizeBytes": 1097754,
+      "remoteSizeBytes": 1097728,
       "thumbnailAssetPath": "assets/thumbs/elephants_dream_listen.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/elephants_dream_listen.jpg",
       "licenseAttribution": "Elephants Dream (2006) · Blender Foundation / Orange Open Movie (CC-BY 2.5)",
@@ -484,7 +484,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/tears_of_steel_launch.mp4",
-      "remoteSizeBytes": 1956950,
+      "remoteSizeBytes": 1956966,
       "thumbnailAssetPath": "assets/thumbs/tos_team_launch.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/tos_team_launch.jpg",
       "licenseAttribution": "Tears of Steel (2012) · Blender Foundation (CC-BY 3.0)",
@@ -575,7 +575,7 @@
       "videoAssetPath": "",
       "videoUri": "",
       "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/tears_of_steel_coach.mp4",
-      "remoteSizeBytes": 763112,
+      "remoteSizeBytes": 763084,
       "thumbnailAssetPath": "assets/thumbs/tos_coach_advice.jpg",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/tos_coach_advice.jpg",
       "licenseAttribution": "Tears of Steel (2012) · Blender Foundation (CC-BY 3.0)",
@@ -7511,6 +7511,1011 @@
       "thumbnailAssetPath": "",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/sherlock_secret_weapon.jpg",
       "licenseAttribution": "Sherlock Holmes and the Secret Weapon (1943) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "looney_puss_booty",
+      "dayTag": "经典动画 · 1.21 MB",
+      "titleZh": "《乐一通》· 顽皮猫与消失的金丝雀",
+      "titleEn": "Looney Tunes: Puss n' Booty (1943 HD)",
+      "sceneTitle": "华纳高清修复动画 · 家庭日常推测口语",
+      "summaryZh": "华纳兄弟《乐一通》1943 年高清修复原声（Public Domain）：老奶奶满屋找金丝雀的经典动画桥段，精学 couldn't have done 与 flown away。",
+      "durationLabel": "00:36",
+      "level": "a2",
+      "category": "classicCartoon",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "lpb_1",
+          "startMs": 450,
+          "endMs": 5900,
+          "en": "He must be here. He couldn't have gotten out of the house. Here, Dickie!",
+          "zh": "它一定就在这儿，不可能跑出屋子的。来，迪基！",
+          "linkingTip": "must be（肯定在）与 couldn't have gotten out（不可能跑出去），黄金推测句型！",
+          "clozeTarget": "couldn't have gotten out",
+          "speaker": "Mrs. Petunia",
+          "highlightTerms": [
+            "couldn't have"
+          ]
+        },
+        {
+          "id": "lpb_2",
+          "startMs": 16600,
+          "endMs": 21100,
+          "en": "Oh, Dickie, there you are. I thought I'd find—",
+          "zh": "哦，迪基，原来你在这儿！我就知道我会找到——",
+          "linkingTip": "There you are!（原来你在这儿！），找东西或找到人时超高频口语。",
+          "clozeTarget": "there you are",
+          "speaker": "Mrs. Petunia",
+          "highlightTerms": [
+            "there you are"
+          ]
+        },
+        {
+          "id": "lpb_3",
+          "startMs": 25600,
+          "endMs": 30300,
+          "en": "Dickie! Oh, dear, he's flown away.",
+          "zh": "迪基！哎呀，它飞走了。",
+          "linkingTip": "flown away 连读 /floʊn‿əˈweɪ/，现在完成时表示已经飞走的结果。",
+          "clozeTarget": "flown away",
+          "speaker": "Mrs. Petunia",
+          "highlightTerms": []
+        },
+        {
+          "id": "lpb_4",
+          "startMs": 30350,
+          "endMs": 35750,
+          "en": "I can't understand it. That's the fifth canary we've lost this month.",
+          "zh": "我真想不明白，这已经是咱们这个月弄丢的第五只金丝雀了！",
+          "linkingTip": "understand it 连读 /ˌʌndərˈstænd‿ɪt/；That's the + 序数词 + we've lost 经典完成时。",
+          "clozeTarget": "fifth canary",
+          "speaker": "Mrs. Petunia",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_lpb_1",
+          "clipId": "looney_puss_booty",
+          "term": "couldn't have",
+          "ipa": "/ˈkʊdənt hæv/",
+          "pos": "modal phr.",
+          "meaningZh": "过去不可能做了某事（表肯定推测）",
+          "collocationNote": "后接动词过去分词，常用于日常推理与悬疑剧：He couldn't have left yet.",
+          "exampleEn": "She couldn't have forgotten her umbrella on a rainy day.",
+          "exampleZh": "下雨天她不可能忘记带伞的。"
+        },
+        {
+          "id": "v_lpb_2",
+          "clipId": "looney_puss_booty",
+          "term": "there you are",
+          "ipa": "/ðer juː ɑːr/",
+          "pos": "phr.",
+          "meaningZh": "原来你在这儿；给你（递东西时）",
+          "collocationNote": "影视日常超高频感叹句，找人、找宠物或递餐时都能用。",
+          "exampleEn": "Oh, there you are! I have been looking everywhere for my keys.",
+          "exampleZh": "哦，原来在这儿！我满世界找我的钥匙呢。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "It must be here. It couldn't have ...",
+        "scenarioZh": "在家里找不到耳机或钥匙时，用英语推测它肯定还在屋里。",
+        "modelAnswer": "My earbuds must be here. They couldn't have fallen out of my bag."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/looney_puss_booty.mp4",
+      "remoteSizeBytes": 1266451,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/looney_puss_booty.jpg",
+      "licenseAttribution": "Frank Tashlin · Looney Tunes: Puss n' Booty (1943) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "merrie_fox_pop",
+      "dayTag": "经典动画 · 0.92 MB",
+      "titleZh": "《梅里旋律》· 狐狸与乌鸦斗嘴",
+      "titleEn": "Merrie Melodies: Fox Pop (1942 HD)",
+      "sceneTitle": "查克·琼斯高清修复动画 · 地道美式俚语",
+      "summaryZh": "动画大师查克·琼斯《梅里旋律》高清修复原声（Public Domain）：快节奏美式俚语拌嘴与复古电台播报，精学 mind my own business 与 a bite of lunch。",
+      "durationLabel": "00:33",
+      "level": "b1",
+      "category": "classicCartoon",
+      "palette": "autumnIvy",
+      "lines": [
+        {
+          "id": "mfp_1",
+          "startMs": 250,
+          "endMs": 6700,
+          "en": "Is that fox crazy? Hey you! Hey, wait a minute! Wait a minute!",
+          "zh": "那只狐狸疯了吗？嘿，你！嘿，等一下！等一下！",
+          "linkingTip": "wait a minute 经典连读 /weɪt‿ə ˈmɪnɪt/，口语极速弱读。",
+          "clozeTarget": "wait a minute",
+          "speaker": "Crow",
+          "highlightTerms": []
+        },
+        {
+          "id": "mfp_2",
+          "startMs": 7750,
+          "endMs": 13500,
+          "en": "What's bitin' you anyhow? — What's bitin' me? What's bitin' me?!",
+          "zh": "你到底是怎么了嘛？——我怎么了？你问我怎么了？！",
+          "linkingTip": "What's biting you?（是什么让你这么抓狂/不痛快？），超鲜活的美式俚语！",
+          "clozeTarget": "What's bitin' you",
+          "speaker": "Crow & Fox",
+          "highlightTerms": [
+            "bitin' you"
+          ]
+        },
+        {
+          "id": "mfp_3",
+          "startMs": 14500,
+          "endMs": 21300,
+          "en": "Look, I was up at the cabin here another day, just get myself a bite of lunch. I'm minding my own business when—",
+          "zh": "听着，前两天我就在这小屋边上随便找点午饭垫垫肚子，安安静静各干各的，结果——",
+          "linkingTip": "a bite of lunch（随便吃口午饭）与 mind my own business（管好自己的事/没招惹谁）。",
+          "clozeTarget": "minding my own business",
+          "speaker": "Fox",
+          "highlightTerms": [
+            "a bite of lunch",
+            "minding my own business"
+          ]
+        },
+        {
+          "id": "mfp_4",
+          "startMs": 28250,
+          "endMs": 33200,
+          "en": "This program is brought to you each day through the courtesy of the Sterling Silver Fox Farm.",
+          "zh": "本节目每日由斯特林银狐农场倾情赞助播出。",
+          "linkingTip": "brought to you by / through the courtesy of（由……倾情赞助），广播播客必考句式！",
+          "clozeTarget": "brought to you",
+          "speaker": "Radio Announcer",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_mfp_1",
+          "clipId": "merrie_fox_pop",
+          "term": "minding my own business",
+          "ipa": "/ˈmaɪndɪŋ maɪ oʊn ˈbɪznəs/",
+          "pos": "v. phr.",
+          "meaningZh": "管好自己的事；安分待着没招惹谁",
+          "collocationNote": "美剧讲奇遇故事的万能开头：I was just minding my own business when...",
+          "exampleEn": "I was just minding my own business when a cat jumped onto my desk.",
+          "exampleZh": "我正安安静静干自己的事，一只猫突然跳上了我的桌子。"
+        },
+        {
+          "id": "v_mfp_2",
+          "clipId": "merrie_fox_pop",
+          "term": "a bite of lunch",
+          "ipa": "/ə baɪt əv lʌntʃ/",
+          "pos": "n. phr.",
+          "meaningZh": "随便吃一口午饭；简餐",
+          "collocationNote": "常作 grab a bite / get a bite to eat，比 have lunch 更轻松地道。",
+          "exampleEn": "Let us grab a quick bite of lunch before the afternoon meeting.",
+          "exampleZh": "下午开会前咱们随便吃点午饭吧。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I was just minding my own business when ...",
+        "scenarioZh": "用美剧式开场白讲述一次生活中意想不到的小插曲。",
+        "modelAnswer": "I was just minding my own business at the cafe when an old friend walked in."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/merrie_fox_pop.mp4",
+      "remoteSizeBytes": 968711,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/merrie_fox_pop.jpg",
+      "licenseAttribution": "Chuck Jones · Merrie Melodies: Fox Pop (1942) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "cosmos_laundromat",
+      "dayTag": "院线3D动画 · 1.31 MB",
+      "titleZh": "《宇宙洗衣店》· 你是个冒险家，弗兰克",
+      "titleEn": "Cosmos Laundromat (Blender 3D)",
+      "sceneTitle": "皮克斯级 3D 奇幻动画 · 现代英美对话",
+      "summaryZh": "Blender 工作室 3D 奇幻动画名作原声（CC BY-SA 3.0）：神秘推销员维克多偶遇小羊弗兰克，清晰现代影视配音，精学 in the middle of something 与 come a long way。",
+      "durationLabel": "00:44",
+      "level": "b1",
+      "category": "studioAnimation",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "clm_1",
+          "startMs": 500,
+          "endMs": 5500,
+          "en": "Do you have a moment, sir? — I'm kind of in the middle of something here.",
+          "zh": "先生，您现在有空吗？——我这儿正忙着一点事呢。",
+          "linkingTip": "kind of in the middle of something（正忙着某件事），礼貌婉拒打扰的神级句型！",
+          "clozeTarget": "in the middle of something",
+          "speaker": "Victor & Franck",
+          "highlightTerms": [
+            "in the middle of something"
+          ]
+        },
+        {
+          "id": "clm_2",
+          "startMs": 5550,
+          "endMs": 9900,
+          "en": "Yes? Thank you. I've come a long way for you, Franck.",
+          "zh": "有空吗？太感谢了。弗兰克，我可是大老远专程为你而来的。",
+          "linkingTip": "come a long way（远道而来；也常指“取得长足进步”），一词双关超实用。",
+          "clozeTarget": "come a long way",
+          "speaker": "Victor",
+          "highlightTerms": [
+            "come a long way"
+          ]
+        },
+        {
+          "id": "clm_3",
+          "startMs": 19500,
+          "endMs": 30000,
+          "en": "My name is Victor. — Hi. — And you are… You are Franck.",
+          "zh": "我叫维克多。——你好。——而你是……你是弗兰克。",
+          "linkingTip": "注意重音落在 Victor 与 Franck 上，戏剧停顿营造悬念感。",
+          "clozeTarget": "My name is Victor",
+          "speaker": "Victor & Franck",
+          "highlightTerms": []
+        },
+        {
+          "id": "clm_4",
+          "startMs": 31000,
+          "endMs": 38500,
+          "en": "You are so much more than just a sheep, aren't you? — Oh yeah? How would you know?",
+          "zh": "你绝不仅仅是一只普通的羊，对吧？——哦是吗？你怎么会知道？",
+          "linkingTip": "more than just（远不止是……）；How would you know?（你怎么会知道？），反问语气地道！",
+          "clozeTarget": "so much more than",
+          "speaker": "Victor & Franck",
+          "highlightTerms": []
+        },
+        {
+          "id": "clm_5",
+          "startMs": 40800,
+          "endMs": 43300,
+          "en": "Look at you. You're an adventurer, Franck.",
+          "zh": "看看你自己，你天生就是个冒险家，弗兰克。",
+          "linkingTip": "Look at you 连读 /lʊk‿æt juː/，充满感染力的鼓励金句。",
+          "clozeTarget": "an adventurer",
+          "speaker": "Victor",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_clm_1",
+          "clipId": "cosmos_laundromat",
+          "term": "in the middle of something",
+          "ipa": "/ɪn ðə ˈmɪdəl əv ˈsʌmθɪŋ/",
+          "pos": "prep. phr.",
+          "meaningZh": "正忙着做某事（抽不开身）",
+          "collocationNote": "电话或办公室被打断时极高频：Sorry, I am right in the middle of something.",
+          "exampleEn": "Can I call you back? I am kind of in the middle of something.",
+          "exampleZh": "我待会儿回你电话行吗？我现在手头正忙着点事。"
+        },
+        {
+          "id": "v_clm_2",
+          "clipId": "cosmos_laundromat",
+          "term": "come a long way",
+          "ipa": "/kʌm ə lɔːŋ weɪ/",
+          "pos": "v. phr.",
+          "meaningZh": "远道而来；取得很大进步",
+          "collocationNote": "既可表物理距离，也可夸赞成长：Your English has come a long way!",
+          "exampleEn": "Thank you for coming such a long way to celebrate with us.",
+          "exampleZh": "谢谢你大老远赶来和我们一起庆祝。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Sorry, I am kind of in the middle of ... right now.",
+        "scenarioZh": "礼貌告知同事或朋友你正在忙手头的事情，稍后回复。",
+        "modelAnswer": "Sorry, I am kind of in the middle of a listening session right now."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/cosmos_laundromat.mp4",
+      "remoteSizeBytes": 1378390,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/cosmos_laundromat.jpg",
+      "licenseAttribution": "Blender Foundation · Cosmos Laundromat (First Cycle) · CC BY-SA 3.0 via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "pinocchio_trailer_1940",
+      "dayTag": "亲子百科 · 1.47 MB",
+      "titleZh": "《木偶奇遇记》· 1940 原版动画预告",
+      "titleEn": "Pinocchio (1940 Original Trailer)",
+      "sceneTitle": "经典童话影史原声 · 亲子角色趣味介绍",
+      "summaryZh": "1940 年经典动画电影《木偶奇遇记》原版院线预告（Public Domain）：从《白雪公主》引出匹诺曹、老木匠盖比特与小金鱼克莱奥，发音字正腔圆，精学 full-length feature 与 mischievous。",
+      "durationLabel": "00:37",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "pin_1",
+          "startMs": 300,
+          "endMs": 8000,
+          "en": "When Walt Disney gave you his first full-length feature, Snow White and the Seven Dwarfs became a nation's friends.",
+          "zh": "当华特·迪士尼献上首部动画长片时，《白雪公主和七个小矮人》成为了全美观众的好朋友。",
+          "linkingTip": "full-length feature（长片电影），影评与预告片核心词汇。",
+          "clozeTarget": "full-length feature",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "full-length feature"
+          ]
+        },
+        {
+          "id": "pin_2",
+          "startMs": 8800,
+          "endMs": 19000,
+          "en": "You made Dopey the star of his day, and Heigh-Ho your favorite song! Now Walt Disney brings you his first and only full-length feature since Snow White.",
+          "zh": "你们让糊涂蛋成了当红明星，《嘿吼》成了大家最爱的歌！如今华特·迪士尼带来继《白雪公主》之后的首部全新长片。",
+          "linkingTip": "star of his day（风靡一时的明星）；first and only（唯一且首部）。",
+          "clozeTarget": "your favorite song",
+          "speaker": "Narrator",
+          "highlightTerms": []
+        },
+        {
+          "id": "pin_3",
+          "startMs": 22700,
+          "endMs": 29200,
+          "en": "Which one of this grand new group of characters will be your favorite? Will it be mischievous little Pinocchio himself?",
+          "zh": "这群全新登场的精彩角色里，哪一位会是你的最爱？会是调皮捣蛋的小匹诺曹本人吗？",
+          "linkingTip": "mischievous 读作 /ˈmɪstʃɪvəs/（三音节，别多读成四音节！），意为“顽皮可爱的”。",
+          "clozeTarget": "mischievous little Pinocchio",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "mischievous"
+          ]
+        },
+        {
+          "id": "pin_4",
+          "startMs": 29450,
+          "endMs": 36400,
+          "en": "Will it be Geppetto, the kindly old woodcarver? Will it be fluttery, frivolous Cleo the goldfish?",
+          "zh": "会是慈祥的老木匠盖比特，还是爱撒娇的小金鱼克莱奥呢？",
+          "linkingTip": "kindly old woodcarver（慈祥的老木雕师），亲子绘本描绘人物绝佳搭配。",
+          "clozeTarget": "kindly old woodcarver",
+          "speaker": "Narrator",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_pin_1",
+          "clipId": "pinocchio_trailer_1940",
+          "term": "full-length feature",
+          "ipa": "/ˌfʊl leŋθ ˈfiːtʃər/",
+          "pos": "n. phr.",
+          "meaningZh": "电影长片；完整时长院线片",
+          "collocationNote": "与 short film（短片）相对，常见于动画与电影介绍。",
+          "exampleEn": "That studio spent five years animating its first full-length feature.",
+          "exampleZh": "那家工作室花了五年时间制作它的首部动画长片。"
+        },
+        {
+          "id": "v_pin_2",
+          "clipId": "pinocchio_trailer_1940",
+          "term": "mischievous",
+          "ipa": "/ˈmɪstʃɪvəs/",
+          "pos": "adj.",
+          "meaningZh": "调皮的；爱恶作剧但讨人喜欢的",
+          "collocationNote": "形容小孩、小猫或动画主角的黄金形容词：a mischievous smile。",
+          "exampleEn": "The mischievous puppy hid my slipper under the sofa.",
+          "exampleZh": "这只调皮的小狗把我的拖鞋藏到了沙发底下。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Which one of these characters will be your favorite? Will it be ...?",
+        "scenarioZh": "向孩子或朋友推荐一部动画片里的两个有趣角色。",
+        "modelAnswer": "Which one of these characters will be your favorite? Will it be the clever fox or the brave little bear?"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/pinocchio_trailer_1940.mp4",
+      "remoteSizeBytes": 1539211,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/pinocchio_trailer_1940.jpg",
+      "licenseAttribution": "Pinocchio (1940 Original Theatrical Trailer) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "obama_disney_hall",
+      "dayTag": "环球人文 · 1.12 MB",
+      "titleZh": "迪士尼幻想工程师 · 幕后匠心揭秘",
+      "titleEn": "Behind the Scenes: Disney's Hall of Presidents",
+      "sceneTitle": "华特迪士尼经典项目幕后 · 地道职场解说",
+      "summaryZh": "迪士尼幻想工程师团队揭秘华特·迪士尼亲自设计的经典项目幕后制作（Public Domain）：真实美式职场团队访谈，精学 sticklers for detail 与 lifelike and believable。",
+      "durationLabel": "00:37",
+      "level": "b1",
+      "category": "cultureTravel",
+      "palette": "emeraldBench",
+      "lines": [
+        {
+          "id": "odh_1",
+          "startMs": 250,
+          "endMs": 8900,
+          "en": "Hall of Presidents is one of our classic Disney attractions that was actually designed by Walt Disney himself,",
+          "zh": "“总统厅”是迪士尼的经典游乐项目之一，实际上是由华特·迪士尼本人亲自设计的，",
+          "linkingTip": "one of our classic attractions（我们的经典景点之一），旅游与文化介绍高频句型。",
+          "clozeTarget": "classic Disney attractions",
+          "speaker": "Kathy Fisher (Disney)",
+          "highlightTerms": []
+        },
+        {
+          "id": "odh_2",
+          "startMs": 8950,
+          "endMs": 17500,
+          "en": "and he always described it as this grand cavalcade of history that features every President who's ever served in the United States of America.",
+          "zh": "他一直把它形容为一场宏大的历史巡礼，汇聚了美国历史上每一位曾任职的总统。",
+          "linkingTip": "describe it as（将它形容为……）；feature 动词意为“以……为特色/呈现”。",
+          "clozeTarget": "described it as",
+          "speaker": "Kathy Fisher (Disney)",
+          "highlightTerms": []
+        },
+        {
+          "id": "odh_3",
+          "startMs": 17550,
+          "endMs": 29250,
+          "en": "And what's so great about this and every other Disney endeavor is, we are such sticklers for attention to detail, so everything about this show is as accurate as possible.",
+          "zh": "这个项目以及迪士尼所有作品最了不起的地方在于，我们对细节吹毛求疵，力求舞台上的一切尽可能精准。",
+          "linkingTip": "stickler for detail（极其讲究细节的人/细节控），地道高分职场词组！",
+          "clozeTarget": "sticklers for attention to detail",
+          "speaker": "Eric Jacobson (Disney)",
+          "highlightTerms": [
+            "sticklers for"
+          ]
+        },
+        {
+          "id": "odh_4",
+          "startMs": 29300,
+          "endMs": 37150,
+          "en": "So we've done hours and years of research on each of the characters, each of the figures, to make it as lifelike and as believable as possible.",
+          "zh": "因此我们对每个角色、每尊人偶都投入了长达数年的研究，只为让它尽可能栩栩如生、真实可信。",
+          "linkingTip": "as lifelike and as believable as possible（尽可能栩栩如生且令人信服）。",
+          "clozeTarget": "lifelike and as believable",
+          "speaker": "Eric Jacobson (Disney)",
+          "highlightTerms": [
+            "lifelike"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_odh_1",
+          "clipId": "obama_disney_hall",
+          "term": "sticklers for",
+          "ipa": "/ˈstɪklərz fɔːr/",
+          "pos": "n. phr.",
+          "meaningZh": "对……极其讲究的人；细节控",
+          "collocationNote": "常见搭配 a stickler for detail / punctuality / quality。",
+          "exampleEn": "Our product designer is a real stickler for clean typography.",
+          "exampleZh": "我们的产品设计师对排版整洁度极其讲究。"
+        },
+        {
+          "id": "v_odh_2",
+          "clipId": "obama_disney_hall",
+          "term": "lifelike",
+          "ipa": "/ˈlaɪflaɪk/",
+          "pos": "adj.",
+          "meaningZh": "栩栩如生的；逼真的",
+          "collocationNote": "描述动画、模型、雕塑或人物表演时的常用褒义词。",
+          "exampleEn": "The lighting makes the animated characters look remarkably lifelike.",
+          "exampleZh": "这组灯光让动画角色看起来栩栩如生。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "We are such sticklers for ..., so everything is as ... as possible.",
+        "scenarioZh": "介绍你或团队在工作/创作中对品质与细节的坚持。",
+        "modelAnswer": "We are such sticklers for sound clarity, so every clip is as crisp as possible."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/obama_disney_hall.mp4",
+      "remoteSizeBytes": 1170060,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/obama_disney_hall.jpg",
+      "licenseAttribution": "White House / Disney Imagineers · Behind the Scenes: Disney's Hall of Presidents · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "life_with_father_1947",
+      "dayTag": "好莱坞经典 · 1.30 MB",
+      "titleZh": "《天伦乐》· 第一天上班的早餐餐桌",
+      "titleEn": "Life with Father (1947) · Breakfast Table",
+      "sceneTitle": "伊丽莎白·泰勒主演 · 温馨美式家庭喜剧",
+      "summaryZh": "迈克尔·柯蒂斯执导经典家庭喜剧《天伦乐》原声（Public Domain）：女主人温柔安抚第一天来家里帮忙的安妮，像情景喜剧一样温暖清晰，精学 get along 与 tell by。",
+      "durationLabel": "00:36",
+      "level": "a2",
+      "category": "hollywoodClassic",
+      "palette": "centralPerk",
+      "lines": [
+        {
+          "id": "lwf_1",
+          "startMs": 300,
+          "endMs": 5750,
+          "en": "Good mornin', ma'am. — Good morning, Annie. How are you getting along? — Alright, ma'am, I hope.",
+          "zh": "早安，夫人。——早安，安妮，你适应得怎么样啦？——还好，夫人，希望一切顺利。",
+          "linkingTip": "How are you getting along?（你近来/进展怎么样？），超地道日常问候！",
+          "clozeTarget": "How are you getting along",
+          "speaker": "Annie & Mrs. Day",
+          "highlightTerms": [
+            "getting along"
+          ]
+        },
+        {
+          "id": "lwf_2",
+          "startMs": 5800,
+          "endMs": 13750,
+          "en": "Now don't be nervous just because this is your first day. Everything's going to be alright. — But I do hope nothing goes wrong.",
+          "zh": "别因为今天是第一天上班就紧张，一切都会很顺利的。——可我真希望别出任何差错。",
+          "linkingTip": "I do hope（用助动词 do 强调“我真的希望”）；go wrong（出错/出差错）。",
+          "clozeTarget": "nothing goes wrong",
+          "speaker": "Mrs. Day & Annie",
+          "highlightTerms": []
+        },
+        {
+          "id": "lwf_3",
+          "startMs": 13800,
+          "endMs": 24550,
+          "en": "Oh, no, Annie. The cream and sugar go down at this end. — Oh, I thought in the center, ma'am, everyone could reach them easy. — Mr. Day sits here. — Oh, excuse me.",
+          "zh": "哦不对，安妮，奶油和糖罐要放在这一头。——我还以为放中间大家拿起来方便呢。——戴先生坐这儿。——哦，实在抱歉。",
+          "linkingTip": "go down at this end（放在这一头），用动词 go 表示物品“该放哪儿”，母语者最爱！",
+          "clozeTarget": "go down at this end",
+          "speaker": "Mrs. Day & Annie",
+          "highlightTerms": []
+        },
+        {
+          "id": "lwf_4",
+          "startMs": 24600,
+          "endMs": 35900,
+          "en": "I didn't know where to place the napkins, ma'am. — You can tell by the rings. The boys have their initials. C for Clarence, he sits here. J for John, here.",
+          "zh": "夫人，我不知道餐巾该摆哪儿。——看餐巾环就能分辨，男孩们的环上刻着名字首字母，C 是克拉伦斯坐这儿，J 是约翰坐这儿。",
+          "linkingTip": "You can tell by...（你可以通过……分辨/看出来），生活实用满分句型！",
+          "clozeTarget": "You can tell by",
+          "speaker": "Annie & Mrs. Day",
+          "highlightTerms": [
+            "tell by"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_lwf_1",
+          "clipId": "life_with_father_1947",
+          "term": "getting along",
+          "ipa": "/ˈɡetɪŋ əˈlɔːŋ/",
+          "pos": "v. phr.",
+          "meaningZh": "进展；适应；相处得来",
+          "collocationNote": "既可问“进展如何”，也可说 get along well with someone（和某人处得来）。",
+          "exampleEn": "How are you getting along with your new teammates this week?",
+          "exampleZh": "这周你和新团队成员磨合得怎么样？"
+        },
+        {
+          "id": "v_lwf_2",
+          "clipId": "life_with_father_1947",
+          "term": "tell by",
+          "ipa": "/tel baɪ/",
+          "pos": "v. phr.",
+          "meaningZh": "通过……辨别出来；由……看得出",
+          "collocationNote": "常搭配情态动词 can / could：You can tell by his accent that he is from London.",
+          "exampleEn": "You can tell by the aroma that the coffee was freshly roasted.",
+          "exampleZh": "光闻这股香气你就能分辨出咖啡是刚烘焙的。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Don't be nervous just because ... Everything's going to be alright.",
+        "scenarioZh": "鼓励一位第一天入职或即将上台演讲的朋友放轻松。",
+        "modelAnswer": "Don't be nervous just because this is your first presentation. Everything's going to be alright."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/life_with_father_1947.mp4",
+      "remoteSizeBytes": 1361299,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/life_with_father_1947.jpg",
+      "licenseAttribution": "Life with Father (1947, dir. Michael Curtiz) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "african_queen_trailer",
+      "dayTag": "好莱坞经典 · 1.64 MB",
+      "titleZh": "《非洲女王号》· 鲍嘉与赫本顺流冒险",
+      "titleEn": "The African Queen (1951 Trailer)",
+      "sceneTitle": "奥斯卡最佳男主名片 · 欢喜冤家针锋相对",
+      "summaryZh": "奥斯卡影帝亨弗莱·鲍嘉与凯瑟琳·赫本经典冒险名片原版预告（Public Domain）：两人在非洲丛林水道上的火花斗嘴，精学 take my promise back 与 reckless adventure。",
+      "durationLabel": "00:38",
+      "level": "b2",
+      "category": "hollywoodClassic",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "aqt_1",
+          "startMs": 300,
+          "endMs": 8100,
+          "en": "You promised you'd go downriver. — There's death a dozen times over down the river. — You promised. — Well, I'm taking my promise back!",
+          "zh": "你答应过要顺流而下的！——顺河下去简直是九死一生！——你答应过的！——那好，我现在收回我的承诺！",
+          "linkingTip": "take my promise back（收回承诺/反悔），吵架斗嘴超高能地道短语！",
+          "clozeTarget": "taking my promise back",
+          "speaker": "Rose & Charlie",
+          "highlightTerms": [
+            "taking my promise back"
+          ]
+        },
+        {
+          "id": "aqt_2",
+          "startMs": 8800,
+          "endMs": 22100,
+          "en": "Filmed in the treacherous wilds of Africa and directed by John Huston, two people lived a reckless adventure against a savagely thrilling background.",
+          "zh": "全片实景拍摄于险象环生的非洲荒野，由约翰·休斯顿执导，一对男女在惊心动魄的绝境中展开了一场孤注一掷的冒险。",
+          "linkingTip": "reckless adventure（孤注一掷/不顾后果的冒险）；treacherous wilds（危机四伏的荒野）。",
+          "clozeTarget": "reckless adventure",
+          "speaker": "Narrator",
+          "highlightTerms": [
+            "reckless"
+          ]
+        },
+        {
+          "id": "aqt_3",
+          "startMs": 25800,
+          "endMs": 31400,
+          "en": "Charlie Allnut, lazy, grimy, no better than he should be,",
+          "zh": "查理·奥尔纳特——懒散、邋遢、吊儿郎当，",
+          "linkingTip": "no better than he should be（美英习惯用语：品行不咋样/吊儿郎当）。",
+          "clozeTarget": "no better than",
+          "speaker": "Narrator",
+          "highlightTerms": []
+        },
+        {
+          "id": "aqt_4",
+          "startMs": 31450,
+          "endMs": 37900,
+          "en": "and Rosie, straight-faced, rosy, fair, who learns about life — all about it!",
+          "zh": "以及端庄清秀的罗西，在这里真正领悟了人生——人生的全部真谛！",
+          "linkingTip": "learns about life — all about it! 重复强调的经典电影旁白节奏。",
+          "clozeTarget": "learns about life",
+          "speaker": "Narrator",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_aqt_1",
+          "clipId": "african_queen_trailer",
+          "term": "taking my promise back",
+          "ipa": "/ˈteɪkɪŋ maɪ ˈprɒmɪs bæk/",
+          "pos": "v. phr.",
+          "meaningZh": "收回承诺；反悔（亦常用 take back what I said）",
+          "collocationNote": "美剧争执常用：I take it back!（我收回刚才的话！）",
+          "exampleEn": "You cannot take your promise back after we already booked the tickets.",
+          "exampleZh": "票都已经订好了，你可不能反悔收回承诺。"
+        },
+        {
+          "id": "v_aqt_2",
+          "clipId": "african_queen_trailer",
+          "term": "reckless",
+          "ipa": "/ˈrekləs/",
+          "pos": "adj.",
+          "meaningZh": "鲁莽的；不顾后果的；孤注一掷的",
+          "collocationNote": "常搭配 reckless driving（鲁莽驾驶）或 a reckless adventure。",
+          "exampleEn": "Setting sail right before a tropical storm sounded like a reckless plan.",
+          "exampleZh": "在热带风暴来临前起航听起来像是个鲁莽的计划。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "You promised you would ... — Well, I am taking my promise back!",
+        "scenarioZh": "和朋友开玩笑互怼：对方反悔不想早起晨跑。",
+        "modelAnswer": "You promised you would join my 6 a.m. run! — Well, I am taking my promise back!"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/african_queen_trailer.mp4",
+      "remoteSizeBytes": 1717987,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/african_queen_trailer.jpg",
+      "licenseAttribution": "The African Queen (1951 Theatrical Trailer) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "becky_sharp_1935",
+      "dayTag": "好莱坞经典 · 0.81 MB",
+      "titleZh": "《名利场》· 贝姬的犀利英伦独白",
+      "titleEn": "Becky Sharp (1935) · No Tears",
+      "sceneTitle": "影史首部全彩名著改编 · 典雅英式讽刺",
+      "summaryZh": "影史首部三色特艺彩色电影《贝姬·夏普》（改编自萨克雷名著《名利场》，Public Domain）：纯正典雅的英伦腔调与辛辣机智的对白，精学 leftover food 与 luxury of emotion。",
+      "durationLabel": "00:31",
+      "level": "b2",
+      "category": "hollywoodClassic",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "bks_1",
+          "startMs": 50,
+          "endMs": 6900,
+          "en": "Oh, well, there's too much bad poetry in the world anyway. — But Becky, haven't you a single tear for the years you've spent here?",
+          "zh": "哦得了，反正这世上的烂诗本来就够多了。——可是贝姬，你在这里度过了这么多年，难道连一滴眼泪都舍不得流吗？",
+          "linkingTip": "haven't you a single tear（经典英式疑问省略 got，语气优雅又带感叹）。",
+          "clozeTarget": "a single tear",
+          "speaker": "Becky & Amelia",
+          "highlightTerms": []
+        },
+        {
+          "id": "bks_2",
+          "startMs": 6950,
+          "endMs": 15650,
+          "en": "No, my sweet, tears are not expected of charity pupils. Oh, no, no tears. Humility. Gratitude for an education not so very useful, but, oh, so genteel.",
+          "zh": "不，亲爱的，靠资助念书的学生哪配流眼泪。不流泪，要学会谦卑——要感激这顿算不上实用、却显得体面极了的教育。",
+          "linkingTip": "expected of（对某人所期望的）；genteel（装模作样般斯文体面的，反讽神词）。",
+          "clozeTarget": "expected of",
+          "speaker": "Becky",
+          "highlightTerms": [
+            "genteel"
+          ]
+        },
+        {
+          "id": "bks_3",
+          "startMs": 15700,
+          "endMs": 22550,
+          "en": "And curtsies for the leftover food of the second table. And the lovely frocks that the other girls will no longer wear.",
+          "zh": "还要为二等餐桌剩下的残羹剩菜行屈膝礼，为别的姑娘不再穿的漂亮裙子道谢。",
+          "linkingTip": "leftover food（剩菜剩饭），日常点餐和居家英语必备词！",
+          "clozeTarget": "leftover food",
+          "speaker": "Becky",
+          "highlightTerms": [
+            "leftover"
+          ]
+        },
+        {
+          "id": "bks_4",
+          "startMs": 22600,
+          "endMs": 30300,
+          "en": "Oh, no, Laura. No tears. We orphans must learn that the luxury of emotion is for our betters.",
+          "zh": "哦不，劳拉，绝不流泪。我们这些孤儿必须懂得，情绪的奢侈品只属于那些高人一等的大人物。",
+          "linkingTip": "the luxury of emotion（情绪的奢侈感），极具文学张力的金句表达！",
+          "clozeTarget": "luxury of emotion",
+          "speaker": "Becky",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_bks_1",
+          "clipId": "becky_sharp_1935",
+          "term": "leftover",
+          "ipa": "/ˈleftoʊvər/",
+          "pos": "adj. / n.",
+          "meaningZh": "剩余的；剩菜（复数 leftovers）",
+          "collocationNote": "美英日常超高频：We can heat up the leftovers for dinner.",
+          "exampleEn": "Let us pack the leftover pasta so nothing goes to waste.",
+          "exampleZh": "咱们把剩下的意面打包带走，免得浪费。"
+        },
+        {
+          "id": "v_bks_2",
+          "clipId": "becky_sharp_1935",
+          "term": "genteel",
+          "ipa": "/dʒenˈtiːl/",
+          "pos": "adj.",
+          "meaningZh": "文雅体面的；略带做作的淑女风范",
+          "collocationNote": "英伦古装剧如《傲慢与偏见》《唐顿庄园》常见高阶词。",
+          "exampleEn": "Behind her genteel manners lay a razor-sharp sense of humor.",
+          "exampleZh": "在她温文尔雅的举止背后，藏着极其敏锐的幽默感。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "There is too much ... in the world anyway.",
+        "scenarioZh": "用轻松略带幽默的口吻吐槽生活中让你无奈的小事。",
+        "modelAnswer": "There is too much unnecessary jargon in office emails anyway."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/becky_sharp_1935.mp4",
+      "remoteSizeBytes": 847020,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/becky_sharp_1935.jpg",
+      "licenseAttribution": "Becky Sharp (1935, Vanity Fair adaptation) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "plan9_outer_space",
+      "dayTag": "真人科幻 · 0.72 MB",
+      "titleZh": "《外太空九号计划》· 午夜塔台通话",
+      "titleEn": "Plan 9 from Outer Space (1959)",
+      "sceneTitle": "影史 Cult 科幻鼻祖 · 驾驶舱与塔台互怼",
+      "summaryZh": "好莱坞影史最著名 Cult 科幻片《外太空九号计划》原声（Public Domain）：凌晨四点客机机长与伯班克塔台之间的幽默无线电互怼，精学 right on schedule、for good 与 You got me that time。",
+      "durationLabel": "00:34",
+      "level": "b1",
+      "category": "sciFiLive",
+      "palette": "ceruleanStudio",
+      "lines": [
+        {
+          "id": "p9s_1",
+          "startMs": 180,
+          "endMs": 8250,
+          "en": "Fifteen to four. — Yup, right on schedule. There's the old San Fernando Valley out there now.",
+          "zh": "差一刻四点了。——没错，分秒不差正点抵达，前面就是圣费尔南多山谷了。",
+          "linkingTip": "right on schedule（完全准点/按计划推进），出差旅行与项目汇报必背！",
+          "clozeTarget": "right on schedule",
+          "speaker": "Jeff & Danny",
+          "highlightTerms": [
+            "right on schedule"
+          ]
+        },
+        {
+          "id": "p9s_2",
+          "startMs": 8300,
+          "endMs": 15850,
+          "en": "You better radio in for landing instructions, Danny. — Right, Jeff. Burbank Tower, this is American Flight 812, over.",
+          "zh": "丹尼，你最好用无线电呼叫获取降落指令。——收到，杰夫。伯班克塔台，这里是美国航空 812 航班，完毕。",
+          "linkingTip": "radio in（通过无线电联络上报）；over（无线电通话中表示“我说完了，请讲”）。",
+          "clozeTarget": "landing instructions",
+          "speaker": "Jeff & Danny",
+          "highlightTerms": []
+        },
+        {
+          "id": "p9s_3",
+          "startMs": 16150,
+          "endMs": 24400,
+          "en": "Wouldn't surprise me any if he's asleep this time of the morning. — American Flight 812, this is Burbank Tower.",
+          "zh": "大清早这个点，他要是睡着了我可一点也不意外。——美国航空 812 航班，这里是伯班克塔台。",
+          "linkingTip": "Wouldn't surprise me if...（要是……我一点都不意外），省去主语 It 的地道美式口语。",
+          "clozeTarget": "Wouldn't surprise me",
+          "speaker": "Danny & Mac",
+          "highlightTerms": []
+        },
+        {
+          "id": "p9s_4",
+          "startMs": 24450,
+          "endMs": 33700,
+          "en": "If I were asleep you'd never get on the ground! Your case maybe you'd be up there for good. Over. — You got me that time, Mac.",
+          "zh": "我要真睡着了，你们可永远别想落地！换作你的话，怕是要永远挂在天上了，完毕。——这次算你赢了，麦克！",
+          "linkingTip": "for good（永久地，不是“为了好事”！）；You got me that time（这回算你捉弄到我了/算你赢了）。",
+          "clozeTarget": "up there for good",
+          "speaker": "Mac & Danny",
+          "highlightTerms": [
+            "for good",
+            "You got me"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_p9s_1",
+          "clipId": "plan9_outer_space",
+          "term": "right on schedule",
+          "ipa": "/raɪt ɒn ˈskedʒuːl/",
+          "pos": "prep. phr.",
+          "meaningZh": "完全准点；严格按计划进行",
+          "collocationNote": "反义表达为 behind schedule（落后于计划），提前则是 ahead of schedule。",
+          "exampleEn": "The morning express train pulled into the station right on schedule.",
+          "exampleZh": "早班快车分秒不差地准点驶入车站。"
+        },
+        {
+          "id": "v_p9s_2",
+          "clipId": "plan9_outer_space",
+          "term": "for good",
+          "ipa": "/fɔːr ɡʊd/",
+          "pos": "adv. phr.",
+          "meaningZh": "永久地；彻底地（极易误解的高频短语）",
+          "collocationNote": "注意不是“为了好处”，而是 permanently：She moved to Seattle for good.",
+          "exampleEn": "After years of traveling, they decided to settle down by the coast for good.",
+          "exampleZh": "漂泊多年后，他们决定在海边彻底定居下来。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Everything is right on schedule, and ...",
+        "scenarioZh": "向团队或同行伙伴汇报行程或项目一切按计划顺利推进。",
+        "modelAnswer": "Everything is right on schedule, and we should arrive before sunset."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/plan9_outer_space.mp4",
+      "remoteSizeBytes": 759268,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/plan9_outer_space.jpg",
+      "licenseAttribution": "Plan 9 from Outer Space (1959, dir. Ed Wood) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "oprah_michelle_talk",
+      "dayTag": "名家演讲 · 0.82 MB",
+      "titleZh": "奥普拉专访 · 人生的首要功课是认识自己",
+      "titleEn": "Oprah Winfrey × Michelle Obama Talk",
+      "sceneTitle": "王牌脱口秀级深度对话 · 现代美式成长金句",
+      "summaryZh": "脱口秀女王奥普拉·温弗瑞与米歇尔·奥巴马同台对谈原声（Public Domain）：回应“如何面对外界期待与自我价值”，语速从容真诚，精学 get to know ourselves 与 limited definitions。",
+      "durationLabel": "00:32",
+      "level": "b1",
+      "category": "publicSpeaking",
+      "palette": "spotlightStage",
+      "lines": [
+        {
+          "id": "omt_1",
+          "startMs": 350,
+          "endMs": 10000,
+          "en": "Very good question. Well, one of the things that I always tell my mentees, I tell my daughters,",
+          "zh": "非常好的问题。嗯，我一直反复告诉我的年轻学员们和两个女儿的一件事，",
+          "linkingTip": "Very good question（访谈与面试争取思考时间的黄金过渡句）；mentee（受指导的年轻学员）。",
+          "clozeTarget": "tell my mentees",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "mentees"
+          ]
+        },
+        {
+          "id": "omt_2",
+          "startMs": 10050,
+          "endMs": 18450,
+          "en": "is that our first job in life as women, I think, is to get to know ourselves. And I think a lot of times we don't do that.",
+          "zh": "就是我认为我们人生的第一项功课，是真正认识自己。而很多时候，我们并没有做到这一点。",
+          "linkingTip": "get to know（逐渐深入地了解），比单纯的 know 更有“探索与成长”的过程感。",
+          "clozeTarget": "get to know ourselves",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "get to know"
+          ]
+        },
+        {
+          "id": "omt_3",
+          "startMs": 18500,
+          "endMs": 26100,
+          "en": "We spend our time pleasing, satisfying, looking out into the world to define who we are,",
+          "zh": "我们把大把时间花在讨好他人、迎合期待上，向外在世界寻找别人对我们的定义，",
+          "linkingTip": "spend time doing sth.（花时间做某事）；define who we are（定义自己是谁）。",
+          "clozeTarget": "define who we are",
+          "speaker": "Michelle Obama",
+          "highlightTerms": []
+        },
+        {
+          "id": "omt_4",
+          "startMs": 26150,
+          "endMs": 31100,
+          "en": "listening to the messages, the images, the limited definitions that people have of who we are.",
+          "zh": "一味倾听那些外界讯息、刻板印象，以及别人强加在我们身上的狭隘定义。",
+          "linkingTip": "三连排比 messages, images, limited definitions，标准高分英文演讲修辞！",
+          "clozeTarget": "limited definitions",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "limited definitions"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_omt_1",
+          "clipId": "oprah_michelle_talk",
+          "term": "get to know",
+          "ipa": "/ɡet tuː noʊ/",
+          "pos": "v. phr.",
+          "meaningZh": "逐渐了解；深入认识",
+          "collocationNote": "社交与自我成长高频动词短语：I really enjoyed getting to know your team.",
+          "exampleEn": "Taking quiet walks each evening helped me get to know myself better.",
+          "exampleZh": "每天傍晚安静散步让我更加了解自己。"
+        },
+        {
+          "id": "v_omt_2",
+          "clipId": "oprah_michelle_talk",
+          "term": "limited definitions",
+          "ipa": "/ˈlɪmɪtɪd ˌdefɪˈnɪʃənz/",
+          "pos": "n. phr.",
+          "meaningZh": "狭隘的定义；刻板标签",
+          "collocationNote": "雅思/托福写作与深度访谈高分搭配：break free from limited definitions。",
+          "exampleEn": "Do not let other people's limited definitions hold back your curiosity.",
+          "exampleZh": "不要让别人狭隘的标签束缚了你的好奇心。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "One of the things I always remind myself is to get to know ...",
+        "scenarioZh": "分享一句你常常提醒自己的个人成长心得。",
+        "modelAnswer": "One of the things I always remind myself is to get to know what truly excites me."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/oprah_michelle_talk.mp4",
+      "remoteSizeBytes": 856514,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/oprah_michelle_talk.jpg",
+      "licenseAttribution": "White House Summit · Oprah Winfrey & First Lady Michelle Obama · Public Domain via Wikimedia Commons",
       "isCustom": false
     }
   ]

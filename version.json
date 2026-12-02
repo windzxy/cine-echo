@@ -1,29 +1,26 @@
 {
-  "version": "1.9.0",
-  "buildNumber": 10,
-  "releasedAt": "2026-12-02",
-  "title": "国内多源 CDN 加速路由（一键测速优选）+ 10 支芝麻街/喜剧/福尔摩斯真原声 + 本机剧集导入升级",
+  "version": "1.10.0",
+  "buildNumber": 11,
+  "releasedAt": "2026-12-03",
+  "title": "新增 10 支经典电影、动画与名人访谈原声切片",
   "notes": [
-    "彻底解决中国大陆访问 GitHub 不稳定问题！全新上线多源 CDN 智能加速路由（Fastly / Gcore / ghfast / gh-proxy / 自定义镜像），覆盖云端 MP4、电影海报缩略图、片库同步与安全更新。",
-    "「我的 → 云端网络加速节点」新增「一键测速优选节点」与「自定义加速镜像」，自动记忆最快可用线路并支持断点续传。",
-    "新增 10 支正版真人原声精选：4 支芝麻街 Elmo & 故事会亲子启蒙、1939 高清重制《大力水手：阿拉丁》、喜剧人马兹单口专场、经典美式生活斗嘴与英伦《福尔摩斯》。",
-    "升级「导入本机剧集 / 字幕」工作流：支持将手机里自存的《小猪佩奇》《老友记》等 MP4 与 .srt 双语字幕 100% 离线私密导入为三遍精听课。"
+    "新增《乐一通》《梅里旋律》《宇宙洗衣店》《木偶奇遇记》《天伦乐》《非洲女王号》《名利场》《外太空九号计划》、迪士尼幕后与奥普拉专访等 10 支影视动画原声。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "055D950691D446BEBCED3D8100A6FBCB4AD875C427AF285B891A767AD6041AC8",
-      "sizeBytes": 22595786
+      "sha256": "A287743EDDA7DE960CB46FB77DBF23653AE61B172EE9A3DA75E002D1D94AC101",
+      "sizeBytes": 22661322
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "20FD232BEA67EBE715DB5C03156227CF0103311FF5E4DB61000F02474049136E",
-      "sizeBytes": 20321528
+      "sha256": "71FE04AD487FEBEE15328B4755A2AC56B0017D7DEFA2CF9BB1ECEC1BF243D293",
+      "sizeBytes": 20370680
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "1C13B77F96144BDF36E686117B302A40DBD4674D9B48D0F089419D6AD1109169",
-      "sizeBytes": 24028937
+      "sha256": "5CD6945D59BBE3517E67B48963110DD907EED24653C9B9848887A9E2A3E9D14F",
+      "sizeBytes": 24094477
     }
   }
 }
