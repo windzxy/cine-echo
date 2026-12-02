@@ -1,40 +1,48 @@
-# 🎬 CineEcho
+<h1 align="center">🎬 CineEcho</h1>
 
-> **看 100% 真实电影、名家演讲、NASA 科普与职场 Vlog 原声，打通英语「听 · 说 · 写」闭环精学**  
-> 0 广告 · 0 内购 · 无需注册登录 · 45 支 × 七大题材原声库 · 动态云端新片按需下载 · 随时一键清理缓存
+<p align="center">用电影对白、演讲和日常访谈的英语原声，练习听力、口语与写作。</p>
 
----
+<p align="center">
+  <a href="CineEcho-arm64-v8a-release.apk?raw=true"><strong>下载 Android 标准版</strong></a>
+  · <a href="#android-安装包">其他安装包</a>
+  · <a href="#原声片库">浏览片库</a>
+</p>
 
-## ⬇️ 立即下载（Android 正式版 `v1.6.0`）
+<p align="center">内置原声可离线播放 · 无广告 · 无内购 · 无需注册</p>
 
-不知道选哪个版本？**绝大多数现代安卓手机和平板直接点第一行下载即可**（安装包仅 `21.36 MB`）：
+## 原声片库
 
-| 推荐选择 | 适合设备 | 文件大小 | 下载入口 |
-| :--- | :--- | ---: | :--- |
-| **⭐ 通用标准版（强烈推荐）** | 绝大多数安卓手机与平板（64 位） | `21.36 MB` | [**⬇️ 点击直接下载**](CineEcho-arm64-v8a-release.apk?raw=true) |
-| **老旧机型兼容版** | 多年前的 32 位老款安卓设备 | `19.14 MB` | [**⬇️ 点击直接下载**](CineEcho-armeabi-v7a-release.apk?raw=true) |
-| **电脑模拟器版** | 安卓模拟器或 x86 平板 | `22.73 MB` | [**⬇️ 点击直接下载**](CineEcho-x86_64-release.apk?raw=true) |
+打开片库，按题材筛选，用 CEFR 难度标记挑选适合自己的片段。内置片段可以直接播放，云端片段可按需下载。
 
-### ✨ `v1.6.0` 七大题材 × 45 支全景原声片库
-- 🎞️ **100% 真实原声 45 支精听库（3 支离线内置 + 42 支云端按需下载，42 支合计仅 53.97 MB，平均 1.28 MB/片）**：
-  - 🎙️ **名家演讲（全新 5 片）**：桑德伯格 & 喜剧人马兹 UC Berkeley 毕业主题演讲、奥巴马白宫科学展、诺奖得主伯南克大学金融课、MIT 6.002x 工程导论。
-  - 💼 **职场生活（全新 5 片）**：新加坡 NOBU 星级主厨厨房 24 小时（2 场跨国职场 Vlog）、职场家庭峰会现场访谈、小小厨神晚宴致谢、美国 NIOSH 真实医护访谈。
-  - 🔬 **科普纪录（10 片）**：NASA 太空旅行、海平面上升、海洋动力学、火星古海洋、太空节日灯火与科学家访谈、詹姆斯·韦伯太空望远镜（2 场 C1）、阿尔忒弥斯月球基地、阿波罗 11 号登月真实无线电通话。
-  - 🎬 **好莱坞经典（14 片）**：《罗马假日》《卡萨布兰卡》《一个明星的诞生》《福尔摩斯》（2 场纯正英音 RP）、《谜中谜》（2 场）、《女友礼拜五》（2 场）、《巴厘岛之路》（2 场）、《恐怖小店》《突然之间》、C1 新闻播报《活死人之夜》。
-  - 🧸 **院线 3D & 经典 2D 动画（7 片）**：《辛特尔》《大象之梦》《精灵惊魂》（2 场现代英式）、《贝蒂娃娃：灰姑娘》《格列佛游记》《大力水手：辛巴达》。
-  - 🚀 **真人科幻原声（4 片）**：《钢铁之泪》天桥争执、天台和解、行动倒计时与暖心嘱托。
-- ✨ **智能续学 & 舒适精听升级**：新增 **「继续上次精听」卡片**、**字幕字号一键切换（小/标准/大）**、**七大题材专属视觉图标**、**语料直跳原片**、**-3 秒回退重听** 与 **通勤离线包批量缓存**。
-- 🛡️ **应用内安全自动更新**：已安装 `v1.0.0` – `v1.5.0` 的设备打开 App 即可自动校验 SHA-256 并覆盖升级。
+| 题材 | 可以听到什么 |
+| --- | --- |
+| 🎙️ 名家演讲 | 桑德伯格与喜剧人马兹的伯克利毕业演讲、奥巴马在白宫科学展的发言、伯南克的金融课，以及 MIT 工程导论。 |
+| 💼 职场生活 | 跟随镜头走进新加坡 NOBU 主厨的厨房，听医护人员访谈、职场家庭峰会对话与小小厨神的晚宴致谢。 |
+| 🔬 科普纪录 | 从海洋动力学、海平面变化听到韦伯太空望远镜与阿尔忒弥斯计划，还能听到阿波罗 11 号登月时的无线电通话。 |
+| 🎬 经典电影 | 听《罗马假日》《卡萨布兰卡》的银幕对白，在《福尔摩斯》里熟悉英式发音，或用《活死人之夜》的新闻播报挑战进阶听力。 |
+| 🧸 动画 | 从《辛特尔》《大象之梦》《精灵惊魂》的角色对白，听到《格列佛游记》《大力水手》的经典动画原声。 |
+| 🚀 真人科幻 | 在《钢铁之泪》的天桥争执、天台和解与行动倒计时中，听人物的语气如何随剧情变化。 |
 
----
+## 精听练习
 
-## ⚖️ 正版片源致谢（Public Domain & CC-BY）
-- UC Berkeley Commencement Keynotes (Sheryl Sandberg, Maz Jobrani), MITx 6.002x, *24 Hours in a Celebrity Chef Restaurant: NOBU* — CC-BY via Wikimedia Commons
-- White House Science Fair, Working Families Summit, Kids' State Dinner, Federal Reserve Lecture Series (Ben Bernanke), NIOSH CDC, NASA / Apollo 11 / Artemis — US Government Public Domain via Wikimedia Commons
-- Classic Hollywood & Open Movies (*Roman Holiday*, *Casablanca*, *A Star Is Born*, *Sherlock Holmes*, *Charade*, *His Girl Friday*, *Road to Bali*, *Little Shop of Horrors*, *Suddenly*, *Night of the Living Dead*, *Betty Boop*, *Gulliver's Travels*, *Popeye*, *Sprite Fright*, *Tears of Steel*, *Sintel*, *Elephants Dream*) — Public Domain / Blender Foundation CC-BY
+- **重听一句对白**　从语料直接跳到原片，回退 3 秒再听一遍。字幕可切换小、标准和大字号。
+- **接着上次听**　下次打开 App，点「继续上次精听」即可回到上次的片段。
+- **准备通勤离线包**　出门前批量缓存想听的片段。听完后，可在「我的 → 存储与缓存管理」清理空间。
+
+## Android 安装包
+
+大多数 Android 手机和平板请选择**标准版**。
+
+| 版本 | 适用设备 | 大小 | 下载 v1.6.0 |
+| --- | --- | ---: | --- |
+| **标准版（推荐）** | 64 位 ARM 手机、平板 | 21.36 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
+| 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.14 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
+| 模拟器版 | x86_64 安卓模拟器、平板 | 22.73 MB | [下载 x86_64](CineEcho-x86_64-release.apk?raw=true) |
+
+已安装 v1.0.0 至 v1.5.0 的用户可在 App 内更新，应用会在安装前自动校验 SHA-256。
 
 <details>
-<summary>🔐 进阶用户：查看 v1.6.0 安装包 SHA-256 校验信息</summary>
+<summary>查看 v1.6.0 安装包的 SHA-256 校验值</summary>
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | ---: | :--- |
@@ -43,3 +51,9 @@
 | `CineEcho-x86_64-release.apk` | `23830581` bytes | `07C8AE832B76F1D015F84C7F255ED3D74BFA5FBC53D0AAE06CEB9C8E0DF2DCE6` |
 
 </details>
+
+## 片源致谢
+
+- UC Berkeley Commencement Keynotes (Sheryl Sandberg, Maz Jobrani), MITx 6.002x, *24 Hours in a Celebrity Chef Restaurant: NOBU* — CC-BY via Wikimedia Commons
+- White House Science Fair, Working Families Summit, Kids' State Dinner, Federal Reserve Lecture Series (Ben Bernanke), NIOSH CDC, NASA / Apollo 11 / Artemis — US Government Public Domain via Wikimedia Commons
+- Classic Hollywood & Open Movies (*Roman Holiday*, *Casablanca*, *A Star Is Born*, *Sherlock Holmes*, *Charade*, *His Girl Friday*, *Road to Bali*, *Little Shop of Horrors*, *Suddenly*, *Night of the Living Dead*, *Betty Boop*, *Gulliver's Travels*, *Popeye*, *Sprite Fright*, *Tears of Steel*, *Sintel*, *Elephants Dream*) — Public Domain / Blender Foundation CC-BY
