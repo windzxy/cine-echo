@@ -1,25 +1,25 @@
 {
-  "version": "2.1.1",
-  "buildNumber": 14,
+  "version": "2.1.2",
+  "buildNumber": 15,
   "releasedAt": "2026-12-03",
-  "title": "极速版本检测弹窗 + 手机端极简单行排版",
+  "title": "修复银幕中央播放按钮点击失效问题",
   "notes": [
-    "修复更新清单受 CDN 缓存滞后导致旧版延迟弹窗的问题，新增切回前台自动检测更新，并整合手机端单行排版与独立分栏设置页。"
+    "修复视频画面中央播放按钮被遮挡及原生 MediaPlayer 启播竞态导致点击无法播放的问题，并精简底部播放按钮文字避免窄屏截断。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "9281D2B61704FC36C999A22C284C92E3707621883D8CEAA28AE95562E1C59465",
+      "sha256": "0773C16C918EDB3B3EC5BB17C00518222B0F9F7163AB3FC1718A32E4123F5E8C",
       "sizeBytes": 22661914
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "031011FDA99D95351A05DFB541D9136AB9AF9C8F7DA17F52143C709E2DCF3DCB",
+      "sha256": "BF24695EF98085C2AE1ECFB71C6B66A512254AE75B59A743091E34165D75D1C4",
       "sizeBytes": 20387656
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "4CAA9354FA32AABF7E23676E125AE530EA19B5DA32E6D48530EA69EB7ED2367A",
+      "sha256": "21E1CCC55C5222F496C11CA04928A67E0C245DBEA4F21F8232BF3550FA826542",
       "sizeBytes": 24095065
     }
   }
