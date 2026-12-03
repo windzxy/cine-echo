@@ -28,16 +28,16 @@
 
 ## 精听练习
 
+- **2.0 统一视觉与排版系统**　艺廊冷白 × 皇家靛蓝 × 电影琥珀金双模式主题，全站严守统一标题与卡片字号标尺，阅读清澈舒朗。
 - **国内多源加速与断点续传**　内置 Fastly / Gcore / 国内加速镜像智能选路并记忆最快节点，支持一键测速与自定义镜像。
 - **放大全屏与零截断字幕**　点击「放大全屏」零中断进入沉浸影院，常规模式配备独立零截断电影字幕台与连读弱读标注（C‿V）。
-- **手机与平板横竖屏精调**　横屏自动切换左右独立双栏精听工坊，跟读与听写卡片内置快捷步进条与大尺寸录音主按钮。
-- **离线私密导入与缓存管理**　支持将本机保存的任意影视 MP4 与 .srt 字幕导入为三遍精听课，云端缓存可一键清理。
+- **手机与平板横竖屏精调**　横屏自动切换左右独立双栏精听工坊，支持本机 MP4 与 .srt 字幕离线私密导入。
 
 ## Android 安装包
 
 大多数 Android 手机和平板请选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v1.10.0 |
+| 版本 | 适用设备 | 大小 | 下载 v2.0.0 |
 | --- | --- | ---: | --- |
 | **标准版（推荐）** | 64 位 ARM 手机、平板 | 21.61 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
 | 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.43 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
@@ -46,13 +46,13 @@
 已安装旧版本的用户可在 App 内直接更新，应用会在安装前自动校验 SHA-256。
 
 <details>
-<summary>查看 v1.10.0 安装包的 SHA-256 校验值</summary>
+<summary>查看 v2.0.0 安装包的 SHA-256 校验值</summary>
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | ---: | :--- |
-| `CineEcho-arm64-v8a-release.apk` | `22661322` bytes | `A287743EDDA7DE960CB46FB77DBF23653AE61B172EE9A3DA75E002D1D94AC101` |
-| `CineEcho-armeabi-v7a-release.apk` | `20370680` bytes | `71FE04AD487FEBEE15328B4755A2AC56B0017D7DEFA2CF9BB1ECEC1BF243D293` |
-| `CineEcho-x86_64-release.apk` | `24094477` bytes | `5CD6945D59BBE3517E67B48963110DD907EED24653C9B9848887A9E2A3E9D14F` |
+| `CineEcho-arm64-v8a-release.apk` | `22661462` bytes | `017317B87B9966B39850DCB610E4E500FF193E3213BE375C45298ADB08B04AB6` |
+| `CineEcho-armeabi-v7a-release.apk` | `20370820` bytes | `7E0FDAFE411BC94D58AC853A33EB7024EF3CBEBD37081B24B151B9FBDD5A256B` |
+| `CineEcho-x86_64-release.apk` | `24094617` bytes | `30E3DF837941AA7EF52B74DA843C2A407B622357F202BCD2907E847198F371BE` |
 
 </details>
 

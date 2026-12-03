@@ -1,26 +1,26 @@
 {
-  "version": "1.10.0",
-  "buildNumber": 11,
+  "version": "2.0.0",
+  "buildNumber": 12,
   "releasedAt": "2026-12-03",
-  "title": "新增 10 支经典电影、动画与名人访谈原声切片",
+  "title": "全新 2.0 视觉重塑：统一全站标题字号与靛蓝琥珀配色",
   "notes": [
-    "新增《乐一通》《梅里旋律》《宇宙洗衣店》《木偶奇遇记》《天伦乐》《非洲女王号》《名利场》《外太空九号计划》、迪士尼幕后与奥普拉专访等 10 支影视动画原声。"
+    "彻底统一全站手机页面标题字号（18sp）与卡片分区标尺，全面升级艺廊冷白×皇家靛蓝×电影琥珀金双模式配色与沉浸式个人看板。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "A287743EDDA7DE960CB46FB77DBF23653AE61B172EE9A3DA75E002D1D94AC101",
-      "sizeBytes": 22661322
+      "sha256": "017317B87B9966B39850DCB610E4E500FF193E3213BE375C45298ADB08B04AB6",
+      "sizeBytes": 22661462
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "71FE04AD487FEBEE15328B4755A2AC56B0017D7DEFA2CF9BB1ECEC1BF243D293",
-      "sizeBytes": 20370680
+      "sha256": "7E0FDAFE411BC94D58AC853A33EB7024EF3CBEBD37081B24B151B9FBDD5A256B",
+      "sizeBytes": 20370820
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "5CD6945D59BBE3517E67B48963110DD907EED24653C9B9848887A9E2A3E9D14F",
-      "sizeBytes": 24094477
+      "sha256": "30E3DF837941AA7EF52B74DA843C2A407B622357F202BCD2907E847198F371BE",
+      "sizeBytes": 24094617
     }
   }
 }
