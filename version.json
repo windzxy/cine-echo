@@ -1,26 +1,26 @@
 {
-  "version": "2.1.0",
-  "buildNumber": 13,
+  "version": "2.1.1",
+  "buildNumber": 14,
   "releasedAt": "2026-12-03",
-  "title": "手机端极简单行排版与分栏设置页升级",
+  "title": "极速版本检测弹窗 + 手机端极简单行排版",
   "notes": [
-    "全面精简冗余文案确保手机端单行清爽显示，并将「我的」升级为一屏轻览、可折叠统计与独立分栏设置页（网络加速、学习与外观、存储缓存、版本与备份）。"
+    "修复更新清单受 CDN 缓存滞后导致旧版延迟弹窗的问题，新增切回前台自动检测更新，并整合手机端单行排版与独立分栏设置页。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "45575B906B6A76592CBECCD5A38DE6C0E9C8DB18E52AD4D407F70017EBF7B6FB",
+      "sha256": "9281D2B61704FC36C999A22C284C92E3707621883D8CEAA28AE95562E1C59465",
       "sizeBytes": 22661914
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "81827F76AC122EFAE2DDB2F3621B7604D40DD6C4CF7BB242CB5DA963CF2158BC",
+      "sha256": "031011FDA99D95351A05DFB541D9136AB9AF9C8F7DA17F52143C709E2DCF3DCB",
       "sizeBytes": 20387656
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "F247C1F2189F6694E8639DE1891E05D026F1B43E8F5C6AFF705ECB265189B6FB",
-      "sizeBytes": 24095069
+      "sha256": "4CAA9354FA32AABF7E23676E125AE530EA19B5DA32E6D48530EA69EB7ED2367A",
+      "sizeBytes": 24095065
     }
   }
 }
