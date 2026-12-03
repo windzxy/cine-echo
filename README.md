@@ -8,11 +8,11 @@
   · <a href="#原声片库">浏览片库</a>
 </p>
 
-<p align="center">内置原声可离线播放 · 国内多源 CDN 加速 · 无广告 · 无内购 · 无需注册</p>
+<p align="center">内置原声可离线播放 · 多源 CDN 智能加速 · 无广告 · 无内购 · 无需注册</p>
 
 ## 原声片库
 
-打开片库，按题材与收藏筛选，用 CEFR 难度标记挑选适合自己的片段。内置片段可以直接播放，云端片段支持**中国大陆多源 CDN 智能加速（Fastly / Gcore / 国内镜像 / 自定义镜像）**与断点续传按需下载；亦支持在 App 内**导入本机 MP4 剧集与 .srt 字幕**进行 100% 离线私密精听。
+打开片库，按题材与收藏筛选，用 CEFR 难度标记挑选适合自己的片段。内置片段可以直接播放，云端片段支持**多源 CDN 智能加速**与断点续传按需下载；亦支持在 App 内**导入本机 MP4 剧集与 .srt 字幕**进行 100% 离线私密精听。
 
 | 题材 | 可以听到什么 |
 | --- | --- |
@@ -28,8 +28,8 @@
 
 ## 精听练习
 
-- **2.0 统一视觉与排版系统**　艺廊冷白 × 皇家靛蓝 × 电影琥珀金双模式主题，全站严守统一标题与卡片字号标尺，阅读清澈舒朗。
-- **国内多源加速与断点续传**　内置 Fastly / Gcore / 国内加速镜像智能选路并记忆最快节点，支持一键测速与自定义镜像。
+- **极简排版与分栏设置**　统一全站 18sp 单行标题与清爽卡片布局，「我的」支持一屏轻览、可折叠学习统计与独立分栏设置页。
+- **多源加速与断点续传**　内置多源 CDN 智能选路并记忆最快线路，支持在「网络加速」一键测速优选或填写自定义线路。
 - **放大全屏与零截断字幕**　点击「放大全屏」零中断进入沉浸影院，常规模式配备独立零截断电影字幕台与连读弱读标注（C‿V）。
 - **手机与平板横竖屏精调**　横屏自动切换左右独立双栏精听工坊，支持本机 MP4 与 .srt 字幕离线私密导入。
 
@@ -37,22 +37,22 @@
 
 大多数 Android 手机和平板请选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v2.0.0 |
+| 版本 | 适用设备 | 大小 | 下载 v2.1.0 |
 | --- | --- | ---: | --- |
 | **标准版（推荐）** | 64 位 ARM 手机、平板 | 21.61 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
-| 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.43 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
+| 老旧机型兼容版 | 32 位 ARM 手机、平板 | 19.44 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
 | 模拟器版 | x86_64 安卓模拟器、平板 | 22.98 MB | [下载 x86_64](CineEcho-x86_64-release.apk?raw=true) |
 
 已安装旧版本的用户可在 App 内直接更新，应用会在安装前自动校验 SHA-256。
 
 <details>
-<summary>查看 v2.0.0 安装包的 SHA-256 校验值</summary>
+<summary>查看 v2.1.0 安装包的 SHA-256 校验值</summary>
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | ---: | :--- |
-| `CineEcho-arm64-v8a-release.apk` | `22661462` bytes | `017317B87B9966B39850DCB610E4E500FF193E3213BE375C45298ADB08B04AB6` |
-| `CineEcho-armeabi-v7a-release.apk` | `20370820` bytes | `7E0FDAFE411BC94D58AC853A33EB7024EF3CBEBD37081B24B151B9FBDD5A256B` |
-| `CineEcho-x86_64-release.apk` | `24094617` bytes | `30E3DF837941AA7EF52B74DA843C2A407B622357F202BCD2907E847198F371BE` |
+| `CineEcho-arm64-v8a-release.apk` | `22661914` bytes | `45575B906B6A76592CBECCD5A38DE6C0E9C8DB18E52AD4D407F70017EBF7B6FB` |
+| `CineEcho-armeabi-v7a-release.apk` | `20387656` bytes | `81827F76AC122EFAE2DDB2F3621B7604D40DD6C4CF7BB242CB5DA963CF2158BC` |
+| `CineEcho-x86_64-release.apk` | `24095069` bytes | `F247C1F2189F6694E8639DE1891E05D026F1B43E8F5C6AFF705ECB265189B6FB` |
 
 </details>
 

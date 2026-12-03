@@ -1,26 +1,26 @@
 {
-  "version": "2.0.0",
-  "buildNumber": 12,
+  "version": "2.1.0",
+  "buildNumber": 13,
   "releasedAt": "2026-12-03",
-  "title": "全新 2.0 视觉重塑：统一全站标题字号与靛蓝琥珀配色",
+  "title": "手机端极简单行排版与分栏设置页升级",
   "notes": [
-    "彻底统一全站手机页面标题字号（18sp）与卡片分区标尺，全面升级艺廊冷白×皇家靛蓝×电影琥珀金双模式配色与沉浸式个人看板。"
+    "全面精简冗余文案确保手机端单行清爽显示，并将「我的」升级为一屏轻览、可折叠统计与独立分栏设置页（网络加速、学习与外观、存储缓存、版本与备份）。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "017317B87B9966B39850DCB610E4E500FF193E3213BE375C45298ADB08B04AB6",
-      "sizeBytes": 22661462
+      "sha256": "45575B906B6A76592CBECCD5A38DE6C0E9C8DB18E52AD4D407F70017EBF7B6FB",
+      "sizeBytes": 22661914
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "7E0FDAFE411BC94D58AC853A33EB7024EF3CBEBD37081B24B151B9FBDD5A256B",
-      "sizeBytes": 20370820
+      "sha256": "81827F76AC122EFAE2DDB2F3621B7604D40DD6C4CF7BB242CB5DA963CF2158BC",
+      "sizeBytes": 20387656
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "30E3DF837941AA7EF52B74DA843C2A407B622357F202BCD2907E847198F371BE",
-      "sizeBytes": 24094617
+      "sha256": "F247C1F2189F6694E8639DE1891E05D026F1B43E8F5C6AFF705ECB265189B6FB",
+      "sizeBytes": 24095069
     }
   }
 }
