@@ -1,26 +1,26 @@
 {
-  "version": "2.1.5",
-  "buildNumber": 18,
+  "version": "2.1.6",
+  "buildNumber": 19,
   "releasedAt": "2026-12-07",
-  "title": "修復部分版本更新提示無適配機型的問題",
+  "title": "Watchish 雙向深鏈互通、專屬篩選、全屏直達原片與自動詞彙閃卡",
   "notes": [
-    "修復檢查更新時解析自建加速清單偶發提示無適配機型的問題，現已全面相容自建專線與 GitHub 清單並支援國內滿速自動更新。"
+    "新增 cineecho:// 雙向深鏈回跳、片庫 Watchish 專屬篩選與金標、全屏直達原片播放，以及 Watchish 切片自動提取高亮詞彙與艾賓浩斯閃卡。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "80AF2074BFE7360B70B76618686256C3AC52552CADA22444F09ED56315B948B6",
-      "sizeBytes": 22728246
+      "sha256": "BFC5FD3FF4A47F6DC762C89B86190DFABED9F7B90DA37DFEC7968551AD02D5C8",
+      "sizeBytes": 22728330
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "9BC25A5BF286DFDBC989E609EF4913B5E5C79EB771D54553396A5560B2B66997",
-      "sizeBytes": 20453984
+      "sha256": "22599B3A156B207DC89140C083D87174C5763457BA040C56F95BF13442D0472D",
+      "sizeBytes": 20470452
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "2D64FF4C49667BAC31CA63AAD0E490FAE06E48FC9F1CD7FAD077B8296EA526C5",
-      "sizeBytes": 24161401
+      "sha256": "6BC0A3F51136C577B287E9D4389ED9E6BA738B0E0A1AAD0179A927CD206EBA18",
+      "sizeBytes": 24161481
     }
   }
 }
