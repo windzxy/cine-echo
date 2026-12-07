@@ -1,26 +1,26 @@
 {
-  "version": "2.1.4",
-  "buildNumber": 17,
+  "version": "2.1.5",
+  "buildNumber": 18,
   "releasedAt": "2026-12-07",
-  "title": "Watchish 播放源自動切片聯動與一鍵跳轉完整原片",
+  "title": "修復部分版本更新提示無適配機型的問題",
   "notes": [
-    "新增 Watchish 播放源自動 FFmpeg 切片同步引擎與 App 內一鍵跳轉 Watchish 觀看完整原片，並支援前台自動刷新最新雲端片庫。"
+    "修復檢查更新時解析自建加速清單偶發提示無適配機型的問題，現已全面相容自建專線與 GitHub 清單並支援國內滿速自動更新。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "357204508B3FD79AF6F74D28A90C66D9075F448C82BD237C4E54F815339F3B15",
+      "sha256": "80AF2074BFE7360B70B76618686256C3AC52552CADA22444F09ED56315B948B6",
       "sizeBytes": 22728246
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "5A03E5BD8068A424F5E3B8FAB9AD0EB497C7A18179F83CC354D4181D8B859040",
+      "sha256": "9BC25A5BF286DFDBC989E609EF4913B5E5C79EB771D54553396A5560B2B66997",
       "sizeBytes": 20453984
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "ADB3AF8CE9C74F4BDF1E979B960EE71EE2BDF630F1D644F5B5234CECFA0A8DFB",
-      "sizeBytes": 24161397
+      "sha256": "2D64FF4C49667BAC31CA63AAD0E490FAE06E48FC9F1CD7FAD077B8296EA526C5",
+      "sizeBytes": 24161401
     }
   }
 }
