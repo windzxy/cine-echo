@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-03",
+  "version": 11,
+  "updatedAt": "2026-12-07",
   "clips": [
     {
       "id": "charade_alpine_cafe",
@@ -8516,6 +8516,509 @@
       "thumbnailAssetPath": "",
       "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/oprah_michelle_talk.jpg",
       "licenseAttribution": "White House Summit · Oprah Winfrey & First Lady Michelle Obama · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "three_stooges_court",
+      "dayTag": "好莱坞经典 · 0.59 MB",
+      "titleZh": "《三个臭皮匠》· 法庭爆笑抗议",
+      "titleEn": "The Three Stooges: Disorder in the Court",
+      "sceneTitle": "蓝光修复情景喜剧 · 经典律政口语",
+      "summaryZh": "美式黄金年代情景喜剧《三个臭皮匠》蓝光修复原声（Public Domain）：爆笑法庭辩论名场面，精学 I object, Your Honor 与 Objection sustained。",
+      "durationLabel": "00:30",
+      "level": "b1",
+      "category": "hollywoodClassic",
+      "palette": "warmLoft",
+      "lines": [
+        {
+          "id": "tsc_1",
+          "startMs": 240,
+          "endMs": 5860,
+          "en": "Yes, but I didn't do it. — Then who killed Kirk Robbin? — I don't know.",
+          "zh": "是的，但我没有干。——那谁杀了柯克·罗宾？——我不知道。",
+          "linkingTip": "didn't do it 快语流连读；美剧律政交叉盘问经典快节奏。",
+          "clozeTarget": "didn't do it",
+          "speaker": "Prosecutor & Witness",
+          "highlightTerms": []
+        },
+        {
+          "id": "tsc_2",
+          "startMs": 5860,
+          "endMs": 12370,
+          "en": "Didn't you kill Kirk Robbin? — I object, Your Honor, and ask that the last question be stricken from the records.",
+          "zh": "难道不是你杀的吗？——法官大人我反对！请求将上一个问题从庭审记录中删除。",
+          "linkingTip": "I object, Your Honor（法官大人我反对），律政美剧最高频金句！",
+          "clozeTarget": "I object, Your Honor",
+          "speaker": "Prosecutor & Defense",
+          "highlightTerms": [
+            "I object"
+          ]
+        },
+        {
+          "id": "tsc_3",
+          "startMs": 12370,
+          "endMs": 18000,
+          "en": "It is merely an attempt to influence this intelligent, broad-minded and most intellectual jury.",
+          "zh": "这纯粹是企图诱导我们这群聪明、开明又极具智慧的陪审团！",
+          "linkingTip": "broad-minded（思想开明大度的）；merely an attempt（纯粹是企图）。",
+          "clozeTarget": "broad-minded",
+          "speaker": "Defense",
+          "highlightTerms": [
+            "broad-minded"
+          ]
+        },
+        {
+          "id": "tsc_4",
+          "startMs": 23510,
+          "endMs": 29300,
+          "en": "Objection sustained. — Thank you, Your Honor. That is all.",
+          "zh": "反对有效。——谢谢法官大人。我的提问到此为止。",
+          "linkingTip": "Objection sustained（反对有效），反义为 Objection overruled（反对无效）。",
+          "clozeTarget": "Objection sustained",
+          "speaker": "Judge & Defense",
+          "highlightTerms": [
+            "Objection sustained"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_tsc_1",
+          "clipId": "three_stooges_court",
+          "term": "Objection sustained",
+          "ipa": "/əbˈdʒekʃən səˈsteɪnd/",
+          "pos": "phr.",
+          "meaningZh": "反对有效（法官采纳异议）",
+          "collocationNote": "律政美剧必会术语；驳回反对则说 Objection overruled。",
+          "exampleEn": "The judge nodded and announced, \"Objection sustained.\"",
+          "exampleZh": "法官点点头宣布：“反对有效。”"
+        },
+        {
+          "id": "v_tsc_2",
+          "clipId": "three_stooges_court",
+          "term": "broad-minded",
+          "ipa": "/ˌbrɔːd ˈmaɪndɪd/",
+          "pos": "adj.",
+          "meaningZh": "心胸开阔的；思想开明的",
+          "collocationNote": "与 narrow-minded（心胸狭隘的）成对记忆，口语写作通用。",
+          "exampleEn": "Traveling abroad helps you become more broad-minded.",
+          "exampleZh": "出国旅行能帮助你变得更开明豁达。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "I object! That is merely an attempt to ...",
+        "scenarioZh": "和朋友开玩笑抗议对方耍赖改规则。",
+        "modelAnswer": "I object! That is merely an attempt to skip your turn doing the dishes."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/three_stooges_court.mp4",
+      "remoteSizeBytes": 620641,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/three_stooges_court.jpg",
+      "licenseAttribution": "The Three Stooges: Disorder in the Court (1936, Blu-ray Restoration) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "patriotic_popeye_1957",
+      "dayTag": "经典动画 · 1.38 MB",
+      "titleZh": "《大力水手》· 烟花安全与棒球游戏",
+      "titleEn": "Patriotic Popeye (1957)",
+      "sceneTitle": "全彩经典家庭动画 · 亲子日常趣味对话",
+      "summaryZh": "1957 年彩色《大力水手》动画原声（Public Domain）：大力水手劝小侄子远离烟花改打棒球的欢乐日常，精学 what's the big idea 与 safe and sane。",
+      "durationLabel": "00:40",
+      "level": "a2",
+      "category": "classicCartoon",
+      "palette": "amberHighway",
+      "lines": [
+        {
+          "id": "pp57_1",
+          "startMs": 250,
+          "endMs": 6380,
+          "en": "Aw gee, what's the big idea Uncle Popeye? You spoiled our 4th of July.",
+          "zh": "哎呀，波派叔叔你干嘛呀？你把我们的国庆日都搅黄啦！",
+          "linkingTip": "what's the big idea（你安的什么心/到底想干嘛），动画与美剧高频吐槽！",
+          "clozeTarget": "what's the big idea",
+          "speaker": "Nephews",
+          "highlightTerms": [
+            "the big idea"
+          ]
+        },
+        {
+          "id": "pp57_2",
+          "startMs": 6550,
+          "endMs": 14460,
+          "en": "Listen kids, fireworks is too dangerous. I'm going to see that you have a safe and sane 4th of July.",
+          "zh": "听着孩子们，烟花太危险了。我要确保你们过一个既安全又理智的节日。",
+          "linkingTip": "see that...（确保/留心做到某事）；safe and sane 押头韵短语。",
+          "clozeTarget": "safe and sane",
+          "speaker": "Popeye",
+          "highlightTerms": [
+            "safe and sane"
+          ]
+        },
+        {
+          "id": "pp57_3",
+          "startMs": 15400,
+          "endMs": 24700,
+          "en": "Aw, who wants to be safe? — Yeah, and who wants to be sane? — Just a minute kids, and we'll all play some nice games.",
+          "zh": "啊，谁想要安全呀？——对呀，谁想要理智呀？——稍等一下孩子们，咱们一起玩些好玩的游戏。",
+          "linkingTip": "Just a minute（稍等一下），日常最自然缓冲语。",
+          "clozeTarget": "play some nice games",
+          "speaker": "Nephews & Popeye",
+          "highlightTerms": []
+        },
+        {
+          "id": "pp57_4",
+          "startMs": 33750,
+          "endMs": 39860,
+          "en": "Come on Uncle Popeye, let's play baseball. — That's a good game, let's go!",
+          "zh": "来吧波派叔叔，咱们打棒球吧！——这游戏不错，走起！",
+          "linkingTip": "That's a good game, let's go! 轻快上扬语调，亲子口语超好用。",
+          "clozeTarget": "let's play baseball",
+          "speaker": "Nephews & Popeye",
+          "highlightTerms": []
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_pp57_1",
+          "clipId": "patriotic_popeye_1957",
+          "term": "the big idea",
+          "ipa": "/ðə bɪɡ aɪˈdiːə/",
+          "pos": "n. phr.",
+          "meaningZh": "（口语抗议）搞什么名堂；什么意思",
+          "collocationNote": "常用于 Hey, what is the big idea? 表示不满或质问。",
+          "exampleEn": "Hey, what is the big idea taking my seat while I got coffee?",
+          "exampleZh": "嘿，我去拿咖啡你干嘛占我座位呀？"
+        },
+        {
+          "id": "v_pp57_2",
+          "clipId": "patriotic_popeye_1957",
+          "term": "safe and sane",
+          "ipa": "/seɪf ænd seɪn/",
+          "pos": "adj. phr.",
+          "meaningZh": "安全稳妥的；理智不冒险的",
+          "collocationNote": "经典押头韵搭配，常见于节日安全与亲子提醒。",
+          "exampleEn": "Let us keep our weekend hike safe and sane before the rain starts.",
+          "exampleZh": "下雨前咱们周末徒步还是以安全稳妥为主吧。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Come on, let's play ... — That's a good game, let's go!",
+        "scenarioZh": "邀请朋友或孩子一起玩一项你喜欢的户外运动或桌游。",
+        "modelAnswer": "Come on, let's play badminton in the park. — That's a good game, let's go!"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/patriotic_popeye_1957.mp4",
+      "remoteSizeBytes": 1449450,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/patriotic_popeye_1957.jpg",
+      "licenseAttribution": "Patriotic Popeye (1957) · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "wh_correspondents_laughs",
+      "dayTag": "名家演讲 · 1.03 MB",
+      "titleZh": "白宫记者晚宴 · 高情商美式脱口秀",
+      "titleEn": "White House Correspondents' Dinner Roast",
+      "sceneTitle": "王牌喜剧晚宴 · 幽默停顿与自嘲艺术",
+      "summaryZh": "白宫记者协会晚宴经典喜剧开场原声（Public Domain）：教科书级美式脱口秀幽默停顿、互动抛梗与自嘲表达，精学 pause for laughter 与 let me try that again。",
+      "durationLabel": "00:40",
+      "level": "b1",
+      "category": "publicSpeaking",
+      "palette": "spotlightStage",
+      "lines": [
+        {
+          "id": "wcl_1",
+          "startMs": 330,
+          "endMs": 8500,
+          "en": "Good evening. Pause for laughter.",
+          "zh": "大家晚上好。（照着提词器念）“此处停顿等待笑声。”",
+          "linkingTip": "故意把提词器备注念出来的经典冷幽默，美式脱口秀必学技巧！",
+          "clozeTarget": "Pause for laughter",
+          "speaker": "Barack Obama",
+          "highlightTerms": [
+            "Pause for laughter"
+          ]
+        },
+        {
+          "id": "wcl_2",
+          "startMs": 8500,
+          "endMs": 17100,
+          "en": "Wait a minute, this may not be working as well as I— Let me try that again. Good evening, everybody.",
+          "zh": "等一下，这招好像没我想的那么管用——让我重新来一次。各位晚上好！",
+          "linkingTip": "Let me try that again（让我再试一次），现场冷场化解神器！",
+          "clozeTarget": "try that again",
+          "speaker": "Barack Obama",
+          "highlightTerms": [
+            "try that again"
+          ]
+        },
+        {
+          "id": "wcl_3",
+          "startMs": 22730,
+          "endMs": 28530,
+          "en": "I would like to welcome you all to the 10-day anniversary of my first 100 days.",
+          "zh": "欢迎大家来到我“执政满百天”的十天周年纪念日。",
+          "linkingTip": "welcome you all to...（欢迎各位莅临……），正式开场万能句式。",
+          "clozeTarget": "welcome you all to",
+          "speaker": "Barack Obama",
+          "highlightTerms": []
+        },
+        {
+          "id": "wcl_4",
+          "startMs": 33030,
+          "endMs": 40030,
+          "en": "I am Barack Obama. Most of you covered me. All of you voted for me.",
+          "zh": "我是巴拉克·奥巴马。在座大多数记者都报道过我，而你们全都把票投给了我。",
+          "linkingTip": "cover someone（新闻行业高频动词：报道/跟拍某人），一词多义必掌握！",
+          "clozeTarget": "covered me",
+          "speaker": "Barack Obama",
+          "highlightTerms": [
+            "covered"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_wcl_1",
+          "clipId": "wh_correspondents_laughs",
+          "term": "try that again",
+          "ipa": "/traɪ ðæt əˈɡen/",
+          "pos": "v. phr.",
+          "meaningZh": "重新试一次；再来一遍",
+          "collocationNote": "口语说错、演讲卡壳或游戏重来时最自然的救场语。",
+          "exampleEn": "Oops, I mixed up the slide order—let me try that again.",
+          "exampleZh": "哎呀我把幻灯片顺序搞反了，让我重新来一次。"
+        },
+        {
+          "id": "v_wcl_2",
+          "clipId": "wh_correspondents_laughs",
+          "term": "covered",
+          "ipa": "/ˈkʌvərd/",
+          "pos": "v.",
+          "meaningZh": "（新闻）采访报道；涵盖",
+          "collocationNote": "媒体领域超高频：She covered the Olympics for three weeks.",
+          "exampleEn": "Reporters from twenty countries covered the launch event.",
+          "exampleZh": "来自二十个国家的记者报道了这场发布会。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Wait a minute, let me try that again. Good evening, everybody!",
+        "scenarioZh": "用轻松幽默的方式在小组分享开场打破紧张气氛。",
+        "modelAnswer": "Wait a minute, my mic was muted—let me try that again. Good morning, everybody!"
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/wh_correspondents_laughs.mp4",
+      "remoteSizeBytes": 1082133,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/wh_correspondents_laughs.jpg",
+      "licenseAttribution": "White House Correspondents' Dinner · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "michelle_kids_qa",
+      "dayTag": "亲子百科 · 0.96 MB",
+      "titleZh": "白宫亲子问答 · 给孩子们的暖心致谢",
+      "titleEn": "Michelle Obama: Q&A with Children",
+      "sceneTitle": "真实亲子英文互动 · 温暖清晰美音",
+      "summaryZh": "白宫“带孩子上班日”问答现场原声（Public Domain）：语速从容、用词亲切，精学 make sacrifices、just as much as 与 supposed to do。",
+      "durationLabel": "00:35",
+      "level": "a2",
+      "category": "kidsFamily",
+      "palette": "emeraldBench",
+      "lines": [
+        {
+          "id": "mkq_1",
+          "startMs": 390,
+          "endMs": 9820,
+          "en": "This is an important day for all of us because your parents spend so much time here helping me and the President,",
+          "zh": "今天对我们大家都很重要，因为你们的爸爸妈妈花了很多时间在这里协助我和总统，",
+          "linkingTip": "spend time doing sth.（花时间做某事），英语核心高分句型！",
+          "clozeTarget": "spend so much time",
+          "speaker": "Michelle Obama",
+          "highlightTerms": []
+        },
+        {
+          "id": "mkq_2",
+          "startMs": 9830,
+          "endMs": 16290,
+          "en": "and we know that a lot of times they do it because you all make the sacrifices to be here.",
+          "zh": "我们知道很多时候他们能安心工作，是因为你们也做出了很多牺牲与配合。",
+          "linkingTip": "make sacrifices（做出牺牲/付出），情感真挚的高频搭配。",
+          "clozeTarget": "make the sacrifices",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "make the sacrifices"
+          ]
+        },
+        {
+          "id": "mkq_3",
+          "startMs": 16290,
+          "endMs": 23930,
+          "en": "You guys are helping us just as much as your parents are. So first of all I just want to say thank you.",
+          "zh": "你们帮了我们和你们父母一样多的忙。所以首先我想向你们说声谢谢。",
+          "linkingTip": "just as much as（和……一样多）；first of all（首先），逻辑清晰！",
+          "clozeTarget": "just as much as",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "just as much as"
+          ]
+        },
+        {
+          "id": "mkq_4",
+          "startMs": 23930,
+          "endMs": 34060,
+          "en": "Thank you for being patient and making sure that you're doing what you're supposed to do at home.",
+          "zh": "谢谢你们如此有耐心，也把家里该做的事情都乖乖做好。",
+          "linkingTip": "be supposed to do（应该做某事），日常亲子与职场必备短语！",
+          "clozeTarget": "supposed to do",
+          "speaker": "Michelle Obama",
+          "highlightTerms": [
+            "supposed to"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_mkq_1",
+          "clipId": "michelle_kids_qa",
+          "term": "just as much as",
+          "ipa": "/dʒʌst æz mʌtʃ æz/",
+          "pos": "adv. phr.",
+          "meaningZh": "和……一样多；丝毫不亚于",
+          "collocationNote": "表达平等肯定与鼓励的绝佳句式。",
+          "exampleEn": "Listening carefully matters just as much as speaking fluently.",
+          "exampleZh": "认真倾听和流利表达同样重要。"
+        },
+        {
+          "id": "v_mkq_2",
+          "clipId": "michelle_kids_qa",
+          "term": "supposed to",
+          "ipa": "/səˈpoʊzd tuː/",
+          "pos": "v. phr.",
+          "meaningZh": "应该；理应；按约定应当",
+          "collocationNote": "美语常弱读成 /səˈpoʊstə/，听力必考弱读点！",
+          "exampleEn": "We were supposed to meet at seven, right?",
+          "exampleZh": "我们原本约好七点见面的，对吧？"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "Thank you for being patient and making sure that ...",
+        "scenarioZh": "真诚感谢家人或同事最近对你的理解与支持。",
+        "modelAnswer": "Thank you for being patient and making sure that everything stayed on track."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/michelle_kids_qa.mp4",
+      "remoteSizeBytes": 1008920,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/michelle_kids_qa.jpg",
+      "licenseAttribution": "White House Take Our Daughters and Sons to Work Day · Public Domain via Wikimedia Commons",
+      "isCustom": false
+    },
+    {
+      "id": "the_lady_refuses_1931",
+      "dayTag": "好莱坞经典 · 1.33 MB",
+      "titleZh": "《淑女的拒绝》· 英伦管家与庄园礼仪",
+      "titleEn": "The Lady Refuses (1931) · Butler Banter",
+      "sceneTitle": "唐顿庄园式英伦雅致对白 · 经典管家幽默",
+      "summaryZh": "1931 年经典剧情片《淑女的拒绝》原声（Public Domain）：宛如《唐顿庄园》的英伦绅士与管家克制幽默拌嘴，精学 One does one's best 与 none too good。",
+      "durationLabel": "00:43",
+      "level": "b2",
+      "category": "hollywoodClassic",
+      "palette": "indigoDream",
+      "lines": [
+        {
+          "id": "tlr_1",
+          "startMs": 420,
+          "endMs": 9630,
+          "en": "Too gloomy, Dobbs. Much too severe. — Sorry, sir. One does one's best. — Oh, quite. Just take away the ship thing, will you?",
+          "zh": "太阴沉了，多布斯，太严肃了。——抱歉先生，我已尽力而为。——嗯确实，把那个船摆件撤掉好吗？",
+          "linkingTip": "One does one's best（经典英式克制谦辞“尽力而为”）；Oh, quite（纯正英音“正是如此”）。",
+          "clozeTarget": "One does one's best",
+          "speaker": "Sir Gerald & Dobbs",
+          "highlightTerms": [
+            "One does one's best"
+          ]
+        },
+        {
+          "id": "tlr_2",
+          "startMs": 12330,
+          "endMs": 19040,
+          "en": "More vivacity is needed. Chaste, yes, certainly, Dobbs, but not funereal.",
+          "zh": "房间里需要更多生气。端庄素雅当然好，多布斯，但别搞得像葬礼一样死气沉沉。",
+          "linkingTip": "vivacity（生气勃勃/明快活力），英式文学与美学高频词！",
+          "clozeTarget": "More vivacity",
+          "speaker": "Sir Gerald",
+          "highlightTerms": [
+            "vivacity"
+          ]
+        },
+        {
+          "id": "tlr_3",
+          "startMs": 21210,
+          "endMs": 26210,
+          "en": "Here we are. The deft feminine touch, Dobbs.",
+          "zh": "这就对了嘛，多布斯，这就是恰到好处的柔美点缀。",
+          "linkingTip": "Here we are（这就对了/搞定）；deft touch（灵巧的手法/点睛之笔）。",
+          "clozeTarget": "Here we are",
+          "speaker": "Sir Gerald",
+          "highlightTerms": []
+        },
+        {
+          "id": "tlr_4",
+          "startMs": 33320,
+          "endMs": 42460,
+          "en": "You've taken the wine from my pet bin, haven't you? — The very best. — Yes, well, the best is none too good for the occasion.",
+          "zh": "你从我珍藏的酒格里拿酒了，对吧？——拿了最好的一瓶。——嗯，为了这个场合，再好的酒也不为过。",
+          "linkingTip": "none too good for the occasion（再好也配得上这场合），绝妙英式赞美！",
+          "clozeTarget": "none too good",
+          "speaker": "Sir Gerald & Dobbs",
+          "highlightTerms": [
+            "none too good"
+          ]
+        }
+      ],
+      "vocabCards": [
+        {
+          "id": "v_tlr_1",
+          "clipId": "the_lady_refuses_1931",
+          "term": "One does one's best",
+          "ipa": "/wʌn dʌz wʌnz best/",
+          "pos": "phr.",
+          "meaningZh": "（英式优雅谦辞）尽力而为",
+          "collocationNote": "《唐顿庄园》《王冠》等英剧经典口头禅，兼具礼貌与冷幽默。",
+          "exampleEn": "\"What a spotless room!\" \"Thank you, madam—one does one's best.\"",
+          "exampleZh": "“这房间真是一尘不染！”“谢谢夫人，分内之事尽力而为。”"
+        },
+        {
+          "id": "v_tlr_2",
+          "clipId": "the_lady_refuses_1931",
+          "term": "none too good",
+          "ipa": "/nʌn tuː ɡʊd/",
+          "pos": "adj. phr.",
+          "meaningZh": "再好也不为过；完全配得上",
+          "collocationNote": "常用句式：The best is none too good for someone/the occasion.",
+          "exampleEn": "For our parents' anniversary, the best restaurant is none too good.",
+          "exampleZh": "为了父母的结婚纪念日，再好的餐厅也不为过。"
+        }
+      ],
+      "imitationPrompt": {
+        "pattern": "The best is none too good for ...",
+        "scenarioZh": "为一个重要的庆祝时刻挑选礼物或晚餐时用英式表达夸赞。",
+        "modelAnswer": "The best coffee beans are none too good for a sunny Sunday morning."
+      },
+      "videoAssetPath": "",
+      "videoUri": "",
+      "remoteVideoUrl": "https://github.com/windzxy/cine-echo/raw/main/clips/the_lady_refuses_1931.mp4",
+      "remoteSizeBytes": 1395068,
+      "thumbnailAssetPath": "",
+      "remoteThumbnailUrl": "https://raw.githubusercontent.com/windzxy/cine-echo/main/thumbs/the_lady_refuses_1931.jpg",
+      "licenseAttribution": "The Lady Refuses (1931) · Public Domain via Wikimedia Commons",
       "isCustom": false
     }
   ]
