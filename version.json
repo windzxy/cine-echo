@@ -1,27 +1,27 @@
 {
-  "version": "5.8.0",
-  "buildNumber": 56,
+  "version": "5.9.0",
+  "buildNumber": 57,
   "releasedAt": "2026-12-16",
-  "title": "影子跟读本句词数节奏参考、影院搜索即时命中部数提示与金句仿写整页导出",
+  "title": "三遍精听通关庆祝弹窗（直达 Watchish 看全片 + 分享战报）、设置页 6 档默认语速与发布脚本 TLS 1.2 加固",
   "notes": [
-    "影子跟读实验室进度条新增当前台词精确英文词数参考（如「3.4s · 11 词」），开录前更好拿捏一口气语速节奏。",
-    "影院片库搜索框输入关键词时实时展示「找到 N 部匹配影片」计数提示，检索效率更高。",
-    "电影金句与仿写句库支持一键复制当前筛选结果中的全部金句与仿写笔记，方便沉淀整理。"
+    "三遍精听通关庆祝升级为柔和底部弹窗，清晰呈现本片句数与语速战果，支持一键直达 Watchish 看完整原片或复制通关战报。",
+    "学习偏好「默认语速」新增 0.65x 逐词辨音与 1.15x 进阶挑战档位，与影院精听工坊无缝对齐。",
+    "自动化发布管线强制启用 TLS 1.2，确保 jsDelivr 边缘缓存刷新与 GitHub Range 206 核验零误报通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "6EA1F84A309F9FB5852C755827EE84D9CD906CFA1C9240A6C8EC5153A2288353",
+      "sha256": "297B020A1EA5881619DA93F6F8EE680EFEDD490F4438BABA23D640D60B951E45",
       "sizeBytes": 23060126
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "0FC9AB1FAF21437FA18C8F3B571CB9A8EA83E74F97AE536E30CCEC64A4208C60",
-      "sizeBytes": 20785864
+      "sha256": "50EA2297E0763A8696F835BAB25E3BD430A9C68C2A2E3AFF585CF68B92E4C5DC",
+      "sizeBytes": 20785868
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "1F74E4682C857B645B17F452FC99DB8E5349A9039663EB3AFD7DB287A6E5A776",
+      "sha256": "3E9E8D7FD7D6E585F9B10C4A39F6B2AEA3EB81C99CD7E95CBA627508A2CF9C46",
       "sizeBytes": 24493277
     }
   }
