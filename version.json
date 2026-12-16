@@ -1,28 +1,28 @@
 {
-  "version": "5.0.0",
-  "buildNumber": 48,
+  "version": "5.1.0",
+  "buildNumber": 49,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 5.0 里程碑：字幕台与真全屏一键「存金句」、语料顶栏听音盲测快刷与服务端英文原声过滤引擎",
+  "title": "今日路线「▶ 继续精听」断点续学、台词本「仅看金句」聚焦筛选与拼图听写退格计数",
   "notes": [
-    "电影级双语字幕台在常规舞台与真全屏影院同步新增「存金句 / 已存金句」一键收藏胶囊，听见好台词无需退出全屏即可秒存入电影金句本。",
-    "语料中心顶栏新增「听音盲测快刷」快捷入口，一键直达纯听音艾宾浩斯闪卡并立即自动播报首张待复习词卡。",
-    "个人中心版本号徽标支持轻点直达版本更新与架构检验页；服务端新增 IsEnglishStudyCandidate 英文原声过滤引擎，彻底隔离普通话配音与非英语剧集。"
+    "影院首页「今日精听路线」自动置顶你正在学习中的影片（▶ 继续 · XX%），并实时展示累计已通关影片数，回归一秒续学。",
+    "精听台词精解面板新增「仅看本片已存金句」筛选按钮，长剧本下也能一键聚焦回味自己收藏的电影金句。",
+    "单手通勤「单词拼图」听写新增实时拼图进度（已拼 N/M 词）与一键「退格」按钮，操作体验更顺滑。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "8FDEF902F2DECFCA435CDCB6FBED149EC8BA9AD9F4697207A03E5F51144F82BE",
-      "sizeBytes": 23059462
+      "sha256": "64EB80588C7D14F32C071E4EE8BF4F4D2DF9F6A8074324A828FFD6C5BCEA8387",
+      "sizeBytes": 23059534
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "A67A64363FC963E067EA8C01AABBB6908CA3EABDAD346D34C745371BCBEE9382",
-      "sizeBytes": 20768816
+      "sha256": "F8254178AADFF66FB31E5AB1BD125D4C2490E0DD12146EAAEEA55891575A973F",
+      "sizeBytes": 20768888
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "6E7769A02EE0875BA79FD95A679A71C7B14253D94C5F8CC0F57767FDA652D275",
-      "sizeBytes": 24492613
+      "sha256": "9DD85500163BCDB8D725466A521B5F88768D84481B2DCFC79AFDE01ADF7631D7",
+      "sizeBytes": 24492685
     }
   }
 }
