@@ -1,28 +1,28 @@
 {
-  "version": "7.3.0",
-  "buildNumber": 71,
+  "version": "7.4.0",
+  "buildNumber": 72,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 7.3：仿写句 0.75x 慢速朗读与创作日期、热力图峰值日勋标及 46/46 全绿单测",
+  "title": "CineEcho 7.4：Watchish 播放秒位智能就近切片路由、片名回退深链与 47/47 全绿验证",
   "notes": [
-    "「我的仿写句库」每条个人造句新增 0.75x 慢速朗读按钮并展示创作日期，听清自己造句的语音停顿与成长时间线。",
-    "学习统计 56 天热力图点击个人历史单日最高记录格子时点亮「🏆 历史单日峰值」专属标记。",
-    "新增金句解析健壮性单测，全工作区自动化测试增至 46/46 全绿，云端 84 部无硬字幕片库健康在线。"
+    "双向深链路由升级：从 Watchish 携带播放秒数（t/sec/startSec）跳回 CineEcho 时，自动在同一部影片的多个无硬字幕切片中精准匹配时间最接近的场景；并新增片名（title）模糊回退匹配。",
+    "个人英雄档案副标题实时呈现已接入的 Watchish 联动切片数量，双 App 联动生态一目了然。",
+    "新增多切片秒位路由与片名回退自动化测试，全工作区测试跃升至 47/47 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "24FFF1420AB7FC1B4EADB4E11050D338533D96274F26938100059A51001568E0",
+      "sha256": "C9D380638F38D263488BE8B215439261CC9F1BD85E9169B8C5BECDCCCF54284B",
       "sizeBytes": 23060358
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "C9B69BA573422A5F5805ED8FE7FA1AC7F4D03D1586EB6A284763A52597FF1CD5",
-      "sizeBytes": 20835248
+      "sha256": "85602093DD878647089E9A177DCADF2719626E05AEB59E18B79ADD66D2F0BB61",
+      "sizeBytes": 20835252
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "584C7039CE8F9804B865EA00255314258CF5464AF718813FCF19BF253D6EE6F2",
-      "sizeBytes": 24493509
+      "sha256": "7F28ED056B35FBFD3C672151331F2A5B51B37EF9B73EDA60CDD206576A3D88D1",
+      "sizeBytes": 24493513
     }
   }
 }
