@@ -1,28 +1,28 @@
 {
-  "version": "3.8.0",
-  "buildNumber": 36,
+  "version": "3.9.0",
+  "buildNumber": 37,
   "releasedAt": "2026-12-16",
-  "title": "影子跟读「脱稿盲跟」模式、一键跳至下一未跟读句与首页「今日影语 · 换一句」",
+  "title": "精听听写一键跳至下一未过关句、任意单词英美口音即时对比与首页 Watchish 联动直达入口",
   "notes": [
-    "影子跟读实验室新增「脱稿盲跟」切换芯片，一键遮挡英文字幕，纯凭听觉模仿原声语音语调与连读节奏。",
-    "当前句跟读打卡后自动浮现「跳至第 N 句」未跟读捷径，无需逐句翻找漏网台词。",
-    "影院首页「今日影语」每日电影金句卡新增「换一句」洗牌刷新按钮，随时发现更多经典双语台词并一键听音直达精听。"
+    "精听听写批改区在当前句过关后自动浮现「跳至第 N 句」未听写捷径，全句达标呈现「🎉 全部听写通关」庆祝提示。",
+    "点查字幕任意单词弹窗新增「对比英音 / 对比美音」一键切换朗读芯片，1 秒听辨英美发音差异。",
+    "影院首页「今日 3 分钟精听路线」顶栏新增「Watchish N 片 →」直达筛选入口，一键聚焦全部双向联动原声切片。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "F216EE4C018FE66B4D9076405978C00C3C405DE4CDCF7FBA198FB1CE5438215D",
-      "sizeBytes": 22926830
+      "sha256": "CBACE1948CA27BFFA79B72C3ED16C39D71668555BC681D114B0C4A50995D2BA6",
+      "sizeBytes": 22926938
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "6CD7ECE06A054820673E312EB15958DC5702E67E36293BE6834E0656EF3266A6",
-      "sizeBytes": 20685340
+      "sha256": "D674037DE32302996D3D78253D978AC4BDDEA10566709FEE0C069CA734B6F1CA",
+      "sizeBytes": 20685444
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "73E5111B3CA08C484304EB5F6D8E623B43FECE0EB5C2325E356B9FA800C50990",
-      "sizeBytes": 24359985
+      "sha256": "4203366B251659C64E19751D44F23AAF619CB1FAD24B66DC2E51AA42C4C35D6C",
+      "sizeBytes": 24360089
     }
   }
 }
