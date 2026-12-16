@@ -1,28 +1,28 @@
 {
-  "version": "6.3.0",
-  "buildNumber": 61,
+  "version": "6.4.0",
+  "buildNumber": 62,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 6.3：影子跟读语速节奏自动点评、今日影语直达 Watchish 原片秒位与仿写参考范句朗读",
+  "title": "CineEcho 6.4：字幕导入一键粘贴剪贴板、影院工坊移动端导出 SRT 与精听路线难度/时长预览",
   "notes": [
-    "影子跟读实验室录音结束后自动比对实录时长与原声台词时长，实时给出「节奏贴近原声 ✓ / 语速略快 / 语速偏稳」温情教练反馈。",
-    "影院首页「今日影语」针对 Watchish 联动金句新增金色电视图标，一键秒级直达 Watchish 完整原片对应台词时间点。",
-    "句型仿写工坊展开「参考范句」后新增一键朗读按钮，先听地道英美音示范语调再提笔输出。"
+    "本地剧集/字幕导入弹窗新增「粘贴剪贴板」一键按钮（窄屏自动折行防溢出），与「复制 SRT」或外部字幕形成 1 秒导入闭环。",
+    "影院工坊顶栏「掌握度诊断」底窗新增「导出 SRT」按钮，手机竖屏用户无需平板双栏也能一键导出当前片段的标准双语 SRT 字幕。",
+    "影院首页「今日精听路线」每站卡片新增 CEFR 等级、片长与句数微标，开练前一眼评估难度与投入时长。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "7BDBEB4CFE5270A446AC1A5889DDB5B02058C7B8F651AD712C2A98810ABF951A",
-      "sizeBytes": 23060198
+      "sha256": "9EA2BAA3E400D795F02F04DC1950CA4075B086B9DE2FB3BE4521290871D50425",
+      "sizeBytes": 23060262
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "1D358DF65D814E9306719F2504530785D99D3D1467BD08ADC4AB4B42C54FF20D",
-      "sizeBytes": 20802320
+      "sha256": "7CC17356E8A1846769BC3B9EF6D14865B1151966CF50A35189A1BA7C7DE3ECF8",
+      "sizeBytes": 20802388
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "5828BE5375DA18CC7D9DDCD056B8507E838005CA7B2B86AD6D8FEA766AFF6712",
-      "sizeBytes": 24493349
+      "sha256": "8BBF427A4FD07750F1F767BD660380F54CA7BABB62DD35877F33207CB43290C3",
+      "sizeBytes": 24493417
     }
   }
 }
