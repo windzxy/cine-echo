@@ -1,27 +1,27 @@
 {
-  "version": "6.1.0",
-  "buildNumber": 59,
+  "version": "6.2.0",
+  "buildNumber": 60,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 6.1：听写实时连对连击徽章、语料库长按 0.75x 慢速朗读与个人页今日目标直达条",
+  "title": "CineEcho 6.2：一键导出标准双语 SRT 字幕、平板/桌面闪卡快捷键引导与历史单日峰值纪录",
   "notes": [
-    "听写工坊新增本轮连续过关连击计数器（连续听写过关 ≥2 句实时点亮金色「🔥 N连对」徽章），强化精听听写沉浸正反馈。",
-    "语料中心表达库支持长按任意词条直接触发 0.75x 慢速朗读（轻点复制词条，长按慢听发音细节），无需展开二级弹窗。",
-    "个人英雄档案卡新增可点击的「今日精听目标」实时进度条，一眼掌握当日达标状态并一键直达偏好页微调每日目标。"
+    "影院详情预览新增「复制 SRT」按钮（底层 SrtParser.formatClipAsSrt 完整支持标准 HH:MM:SS,mmm 双语时间码导出并配往返单测），一键带走外挂字幕或搭配 Watchish 使用。",
+    "艾宾浩斯闪卡快刷在平板与桌面宽屏自动展示键盘快捷键提示条（Space 翻面 · S 朗读 · ← 还需巩固 · → 记住了），释放外接键盘极速刷词效率。",
+    "学习统计热力图顶栏新增历史「最高 N 次/日」单日峰值纪录，与近 7 天日均节奏共同呈现个人突破轨迹。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "CBC8EE964903956DAFF54E4B25FD4D3CE6103708F8D847705FFFDA9B58631615",
+      "sha256": "09C7272FBC21420BE80B6382D5E73ECAEEA906A7C475D945132357BE5B04D76F",
       "sizeBytes": 23060198
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "167D6C3B490644C6716128330BB04123CB199E3720861F8302CB9F78AD4581DB",
-      "sizeBytes": 20785936
+      "sha256": "804A534555CF1A30D13D515AF3C81799D0A37FD7415C4CB6F4CDB0ADDBFE7074",
+      "sizeBytes": 20802320
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "DED765052EFDF0B604E6AE5D20A31227C07027C8573E73FB4FD496019E192814",
+      "sha256": "634D57D251098B1C8C7CEFE1D2CAC0A703BB08F5AB6B8090DF9B8AEF4E1504AF",
       "sizeBytes": 24493349
     }
   }
