@@ -1,29 +1,29 @@
 {
-  "version": "2.2.0",
-  "buildNumber": 20,
+  "version": "2.3.0",
+  "buildNumber": 21,
   "releasedAt": "2026-12-16",
-  "title": "盲听防剧透遮罩、2.5秒偷看微交互、字幕任意点词即查、影语回声跟读留白与 Watchish 精准秒数联动",
+  "title": "单词拼图单手听写、听音盲测闪卡、影子跟读 A/B 自动连播对比与盲盒开练",
   "notes": [
-    "盲听模式新增「偷看 2 秒」倒计时微交互（松手自动重新隐藏）与「防剧透遮罩」底部影院幕帘，彻底守护无字幕盲听体验。",
-    "字幕支持点击任意英文单词即查发音、语境与 0.75x 慢速重听本句。",
-    "新增「跟读留白」（影语回声模式）：单句循环结束后自动停顿 2.2 秒并提示开口跟读，再自动重播原声。",
-    "Watchish 一键看全片升级为精确秒数接续（自动叠加当前精听进度秒数）；服务端同步新增硬字幕 OCR 闸门与 2.39:1 黑边自动裁切修复引擎。"
+    "听写实验室新增「单词拼图」单手通勤模式：自动将电影台词拆词乱序，轻点词块按语序拼出整句并自动智能批改打卡。",
+    "语料中心新增「听音盲测」听觉优先闪卡模式：正面隐藏英文拼写，先听原声发音再翻牌核对拼写、音标与原片语境。",
+    "影子跟读实验室新增「A/B 连播对比」：一键先播电影原声、紧接自动衔接播放你的跟读回声，直观捕捉连读与语调差异。",
+    "影院首页新增「盲盒开练」快捷入口，一键随机进入未通关精听片段，告别选片犹豫。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "1DA58C597E7AF3378B99B715457F367B052A89E753A7BFDE669DE0FAF4975782",
-      "sizeBytes": 22794050
+      "sha256": "16A95D7D06B58D862042931D3DC0ED3842DA66B4090E7DB3EFFCF39015559183",
+      "sizeBytes": 22794402
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "DA072FD8DE904357A7D7E9A6BED9B592D4BFC5FBDF3042B6B18157D8F0927321",
-      "sizeBytes": 20487020
+      "sha256": "322A3DD0D1809A1D488BD741513393C4CD8D6EA39FFAB662DC21153988F26BA5",
+      "sizeBytes": 20520144
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "9BCB8CF93CEBB9072F67F4E725F8D300C1DE3BB5D56A8D2A351095B20E1B94E8",
-      "sizeBytes": 24161665
+      "sha256": "E7513FEE7FFF4CB57E6F7A48C33EA819F51C0D5809EECE2A1ECDF60E5956435E",
+      "sizeBytes": 24162017
     }
   }
 }
