@@ -1,28 +1,27 @@
 {
-  "version": "7.7.0",
-  "buildNumber": 75,
+  "version": "7.8.0",
+  "buildNumber": 76,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 7.7 紧急修复：同机已装 Watchish 无法联动唤起（支持包名兜底直启 + 自动复制片名 + TV/手机双包名识别）",
+  "title": "CineEcho 7.8：本机 Watchish 联动实时诊断卡（包名/版本/直启通道一键联调）与 50/50 自动化测试里程碑",
   "notes": [
-    "彻底修复「同设备已安装 Watchish 却提示未检测到 / 无法联动」真机缺陷：Android 原生桥接升级为三阶唤起（优先 watchish:// 深链直达 → 兼容国产 ROM 绕过 resolveActivity 误拦 → 若当前 Watchish 尚未声明 watchish:// IntentFilter 则自动按包名 com.wind.watchish / com.wind.watchish_tv 直启并透传深链参数）。",
-    "包名兜底直启 Watchish 时自动将对应电影片名或搜索词复制到剪贴板并给出清晰提示，切入 Watchish 后可直接一键粘贴搜片。",
-    "清理金句收藏卡片重复的 Watchish 按钮并抽离独立 watchish_launcher.dart 模块，保持 ARCH001–ARCH006 零违规与 49/49 全绿验证。"
+    "设置「版本与备份」新增「Watchish 联动诊断」实时检测卡：原生查询本机 Watchish 包名（手机/TV）、版本号与深链/包名直启通道状态，并内置「测试打开 Watchish」一键联调按钮。",
+    "新增听写单字符微拼写容错（closeTypo）部分得分测试，全工作区自动化测试突破 50/50 全绿里程碑！"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "4649A030207C9B6D790A33C00695A77EADB2DBE38D0856ED47114E39E1C9E849",
-      "sizeBytes": 23060418
+      "sha256": "91D520843CB34BC66D677467248C71AB9E625ECB4FBFDBF72C143C940D62DC41",
+      "sizeBytes": 23060462
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "58E2E8766A38ECCCE7E9EF7AFCAC45049603CB7039CF39CC1E1F6E8AFAF4E932",
-      "sizeBytes": 20835316
+      "sha256": "4A4070A235BD02702790C2A8D4D132AF83051B45782A3417A87BE2C98B0FA91C",
+      "sizeBytes": 20835356
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "A756C8CE40F695FF457270A53A2EB16DE712B66977A2B4B7A89427CE19637246",
-      "sizeBytes": 24559109
+      "sha256": "7805F8DD83E0E7E33CFFCA371A857654FD35ADABA2C987A4B1F6AB7D75BA3B7E",
+      "sizeBytes": 24559153
     }
   }
 }
