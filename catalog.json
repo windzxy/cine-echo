@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -1199,6 +1199,361 @@
       "watchishMediaId": "VOD-187b724d7c9e21",
       "watchishStartSec": 300,
       "watchishTitle": "古宅老友记：巴顿庄园鬼上身"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_scrubs_s11",
+      "imitationPrompt": {
+        "pattern": "You say it's like riding a bike, but I've never worried if a bike enjoyed itself enough",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "You say it's like riding a bike, but I've never worried if a bike enjoyed itself enough"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "You say it's like riding a bike, but I've never worried if a bike enjoyed itself enough",
+          "id": "ws_2026_scrubs_s11_l1",
+          "zh": "你说这就像骑自行车，但我从来没担心过自行车是否骑得开心。",
+          "endMs": 3960,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "worried"
+        },
+        {
+          "en": "to let me ride it again.",
+          "id": "ws_2026_scrubs_s11_l2",
+          "zh": "让我再骑一次。",
+          "endMs": 5360,
+          "startMs": 3960,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "again"
+        },
+        {
+          "en": "Thank you for ruining bikes and sex in one horrific sentence.",
+          "id": "ws_2026_scrubs_s11_l3",
+          "zh": "谢谢你用一句可怕的话把自行车和性都毁了。",
+          "endMs": 8400,
+          "startMs": 5360,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "horrific"
+        },
+        {
+          "en": "Please proceed.",
+          "id": "ws_2026_scrubs_s11_l4",
+          "zh": "请继续。",
+          "endMs": 9400,
+          "startMs": 8400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "proceed"
+        },
+        {
+          "en": "Okay.",
+          "id": "ws_2026_scrubs_s11_l5",
+          "zh": "那好吧～",
+          "endMs": 10400,
+          "startMs": 9400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Okay"
+        },
+        {
+          "en": "Let's see.",
+          "id": "ws_2026_scrubs_s11_l6",
+          "zh": "让大家看",
+          "endMs": 11400,
+          "startMs": 10400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Let's"
+        },
+        {
+          "en": "Your myelgias and cough are gone and the neuritis is better than that with willpower.",
+          "id": "ws_2026_scrubs_s11_l7",
+          "zh": "您的肌痛和咳嗽已经消失，神经炎比靠意志力时要好。",
+          "endMs": 15600,
+          "startMs": 11400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "willpower"
+        },
+        {
+          "en": "But your geophars are so low.",
+          "id": "ws_2026_scrubs_s11_l8",
+          "zh": "但你的地质分数太低了。",
+          "endMs": 18080,
+          "startMs": 15600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "geophars"
+        },
+        {
+          "en": "Is this part of your grand plan to get my kidneys to fail so you can go ahead and get",
+          "id": "ws_2026_scrubs_s11_l9",
+          "zh": "这是你宏大计划的一部分吗？让我肾衰竭，这样你就可以",
+          "endMs": 21200,
+          "startMs": 18080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "kidneys"
+        },
+        {
+          "en": "me one of yours?",
+          "id": "ws_2026_scrubs_s11_l10",
+          "zh": "我能要一个吗？",
+          "endMs": 23560,
+          "startMs": 21200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "yours"
+        },
+        {
+          "en": "Kidney, long, or testicle?",
+          "id": "ws_2026_scrubs_s11_l11",
+          "zh": "肾脏、阴茎还是睾丸？",
+          "endMs": 25880,
+          "startMs": 23560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "testicle"
+        },
+        {
+          "en": "If I've got an extra, your name is on it.",
+          "id": "ws_2026_scrubs_s11_l12",
+          "zh": "如果我有多余的，就会写上你的名字。",
+          "endMs": 28080,
+          "startMs": 25880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "extra"
+        },
+        {
+          "en": "Leave before I rip one of those out of your body.",
+          "id": "ws_2026_scrubs_s11_l13",
+          "zh": "在我把你身上的其中一个扯下来之前离开。",
+          "endMs": 30080,
+          "startMs": 28080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "before"
+        },
+        {
+          "en": "Okay.",
+          "id": "ws_2026_scrubs_s11_l14",
+          "zh": "那好吧～",
+          "endMs": 31080,
+          "startMs": 30080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Okay"
+        },
+        {
+          "en": "Bye bye.",
+          "id": "ws_2026_scrubs_s11_l15",
+          "zh": "再见。",
+          "endMs": 32080,
+          "startMs": 31080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Bye"
+        },
+        {
+          "en": "Oh, when your mentor is also your patient, you take notes.",
+          "id": "ws_2026_scrubs_s11_l16",
+          "zh": "哦，当你的导师也是你的病人时，你就要做笔记。",
+          "endMs": 36000,
+          "startMs": 32080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "patient"
+        }
+      ],
+      "palette": "centralPerk",
+      "remoteSizeBytes": 3268420,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_scrubs_s11.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_scrubs_s11.mp4",
+      "sceneTitle": "2026 经典重启喜剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "经典美式职场情景喜剧 2026 回归季，高频生活吐槽与幽默连珠炮对白，适合 B1/B2 影子跟读。",
+      "titleEn": "Scrubs S11 (2026)",
+      "titleZh": "实习医生风云 S11 · 医院日常喜剧",
+      "vocabCards": [
+        {
+          "id": "ws_2026_scrubs_s11_v1",
+          "ipa": "/riding/",
+          "pos": "高频词",
+          "term": "riding",
+          "clipId": "ws_2026_scrubs_s11",
+          "exampleEn": "You say it's like riding a bike, but I've never worried if a bike enjoyed itself enough",
+          "exampleZh": "你说这就像骑自行车，但我从来没担心过自行车是否骑得开心。",
+          "meaningZh": "骑乘",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_scrubs_s11_v2",
+          "ipa": "/worried/",
+          "pos": "高频词",
+          "term": "worried",
+          "clipId": "ws_2026_scrubs_s11",
+          "exampleEn": "You say it's like riding a bike, but I've never worried if a bike enjoyed itself enough",
+          "exampleZh": "你说这就像骑自行车，但我从来没担心过自行车是否骑得开心。",
+          "meaningZh": "害怕",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_scrubs_s11_v3",
+          "ipa": "/enjoyed/",
+          "pos": "高频词",
+          "term": "enjoyed",
+          "clipId": "ws_2026_scrubs_s11",
+          "exampleEn": "You say it's like riding a bike, but I've never worried if a bike enjoyed itself enough",
+          "exampleZh": "你说这就像骑自行车，但我从来没担心过自行车是否骑得开心。",
+          "meaningZh": "喜欢",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_scrubs_s11_v4",
+          "ipa": "/itself/",
+          "pos": "高频词",
+          "term": "itself",
+          "clipId": "ws_2026_scrubs_s11",
+          "exampleEn": "You say it's like riding a bike, but I've never worried if a bike enjoyed itself enough",
+          "exampleZh": "你说这就像骑自行车，但我从来没担心过自行车是否骑得开心。",
+          "meaningZh": "要注意",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-04f8e2104ec1c5",
+      "watchishStartSec": 260,
+      "watchishTitle": "实习医生风云第十一季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_gilded_age_s4",
+      "imitationPrompt": {
+        "pattern": "There's so much to be done, isn't there? Whatever it takes, we are up to the challenge.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "There's so much to be done, isn't there? Whatever it takes, we are up to the challenge."
+      },
+      "level": "c1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "There's so much to be done, isn't there? Whatever it takes, we are up to the challenge.",
+          "id": "ws_2026_gilded_age_s4_l1",
+          "zh": "还有很多事情要做，不是吗？无论需要付出什么，我们都将迎接挑战。",
+          "endMs": 5210,
+          "startMs": 210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "challenge"
+        },
+        {
+          "en": "Allow me to show you the area that I thought would suit the President's private audience.",
+          "id": "ws_2026_gilded_age_s4_l2",
+          "zh": "请允许我带您参观一下我认为适合总统私人会见的区域。",
+          "endMs": 10210,
+          "startMs": 5210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "President's"
+        },
+        {
+          "en": "Wonderful! You can take that if you're done.",
+          "id": "ws_2026_gilded_age_s4_l3",
+          "zh": "太棒了！如果你用完了，可以拿走。",
+          "endMs": 13210,
+          "startMs": 10210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Wonderful"
+        },
+        {
+          "en": "Or if you're not, that's fine, I can come back later.",
+          "id": "ws_2026_gilded_age_s4_l4",
+          "zh": "或者，如果您不方便，也没关系，我可以晚点再来。",
+          "endMs": 16210,
+          "startMs": 13210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "you're"
+        },
+        {
+          "en": "Oh, that looks good.",
+          "id": "ws_2026_gilded_age_s4_l5",
+          "zh": "哦，看起来不错。",
+          "endMs": 17210,
+          "startMs": 16210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "looks"
+        },
+        {
+          "en": "Clearing glasses is silent, task, these are not.",
+          "id": "ws_2026_gilded_age_s4_l6",
+          "zh": "清理玻璃杯是一项安静的任务，而这些则不是。",
+          "endMs": 21710,
+          "startMs": 17210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Clearing"
+        },
+        {
+          "en": "Yes, sorry, Mr. Banister.",
+          "id": "ws_2026_gilded_age_s4_l7",
+          "zh": "是的，抱歉，班尼斯特先生。",
+          "endMs": 24710,
+          "startMs": 21710,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Banister"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 3034408,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_gilded_age_s4.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_gilded_age_s4.mp4",
+      "sceneTitle": "2026 HBO 时代大剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 HBO 热门剧集《镀金时代》优雅考究的英美上流社会交谈，掌握高级正式措辞与社交辞令。",
+      "titleEn": "The Gilded Age S4 (2026)",
+      "titleZh": "镀金时代 S4 · 纽约上流交锋",
+      "vocabCards": [
+        {
+          "id": "ws_2026_gilded_age_s4_v1",
+          "ipa": "/whatever/",
+          "pos": "高频词",
+          "term": "Whatever",
+          "clipId": "ws_2026_gilded_age_s4",
+          "exampleEn": "There's so much to be done, isn't there? Whatever it takes, we are up to the challenge.",
+          "exampleZh": "还有很多事情要做，不是吗？无论需要付出什么，我们都将迎接挑战。",
+          "meaningZh": "无论什么",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_gilded_age_s4_v2",
+          "ipa": "/takes/",
+          "pos": "高频词",
+          "term": "takes",
+          "clipId": "ws_2026_gilded_age_s4",
+          "exampleEn": "There's so much to be done, isn't there? Whatever it takes, we are up to the challenge.",
+          "exampleZh": "还有很多事情要做，不是吗？无论需要付出什么，我们都将迎接挑战。",
+          "meaningZh": "吃",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_gilded_age_s4_v3",
+          "ipa": "/challenge/",
+          "pos": "高频词",
+          "term": "challenge",
+          "clipId": "ws_2026_gilded_age_s4",
+          "exampleEn": "There's so much to be done, isn't there? Whatever it takes, we are up to the challenge.",
+          "exampleZh": "还有很多事情要做，不是吗？无论需要付出什么，我们都将迎接挑战。",
+          "meaningZh": "数学挑战",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_gilded_age_s4_v4",
+          "ipa": "/allow/",
+          "pos": "高频词",
+          "term": "Allow",
+          "clipId": "ws_2026_gilded_age_s4",
+          "exampleEn": "Allow me to show you the area that I thought would suit the President's private audience.",
+          "exampleZh": "请允许我带您参观一下我认为适合总统私人会见的区域。",
+          "meaningZh": "允许",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-1a158e8e9dca10",
+      "watchishStartSec": 340,
+      "watchishTitle": "镀金时代第四季"
     }
   ]
 }
