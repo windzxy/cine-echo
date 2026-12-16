@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -2282,6 +2282,678 @@
       "watchishMediaId": "VOD-025c0b8093d6d3",
       "watchishStartSec": 360,
       "watchishTitle": "守护星"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026英剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_dark_care",
+      "imitationPrompt": {
+        "pattern": "You just give me a bag full of drugs, son.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "You just give me a bag full of drugs, son."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "You just give me a bag full of drugs, son.",
+          "id": "ws_2026_dark_care_l1",
+          "zh": "你刚刚给了我一包毒品，小子。",
+          "endMs": 6350,
+          "startMs": 2510,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "drugs"
+        },
+        {
+          "en": "Did you?",
+          "id": "ws_2026_dark_care_l2",
+          "zh": "是吗！？",
+          "endMs": 8150,
+          "startMs": 6350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Did"
+        },
+        {
+          "en": "Mm, a job interview.",
+          "id": "ws_2026_dark_care_l3",
+          "zh": "求职面试",
+          "endMs": 9830,
+          "startMs": 8150,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "interview"
+        },
+        {
+          "en": "Well, okay, just don't do until the agency.",
+          "id": "ws_2026_dark_care_l4",
+          "zh": "好吧，好吧，别在到达中介公司之前做。",
+          "endMs": 14810,
+          "startMs": 9830,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "agency"
+        },
+        {
+          "en": "I'm gonna be sorry about that.",
+          "id": "ws_2026_dark_care_l5",
+          "zh": "我会为此感到抱歉。",
+          "endMs": 15970,
+          "startMs": 14810,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "gonna"
+        },
+        {
+          "en": "How long did they last?",
+          "id": "ws_2026_dark_care_l6",
+          "zh": "它们持续了多长时间？",
+          "endMs": 17610,
+          "startMs": 15970,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "long"
+        },
+        {
+          "en": "Um, three, maybe four hours.",
+          "id": "ws_2026_dark_care_l7",
+          "zh": "嗯，三小时，也许四小时。",
+          "endMs": 21050,
+          "startMs": 17610,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "three"
+        },
+        {
+          "en": "Give or take?",
+          "id": "ws_2026_dark_care_l8",
+          "zh": "是给还是拿？",
+          "endMs": 22450,
+          "startMs": 21050,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Give"
+        },
+        {
+          "en": "Okay.",
+          "id": "ws_2026_dark_care_l9",
+          "zh": "那好吧～",
+          "endMs": 26080,
+          "startMs": 22450,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Okay"
+        },
+        {
+          "en": "I think we're done.",
+          "id": "ws_2026_dark_care_l10",
+          "zh": "我想我们已经完成了。",
+          "endMs": 27520,
+          "startMs": 26080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "think"
+        },
+        {
+          "en": "How'd you go?",
+          "id": "ws_2026_dark_care_l11",
+          "zh": "你怎么样？",
+          "endMs": 32299,
+          "startMs": 27520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "How'd"
+        },
+        {
+          "en": "Can they buy it?",
+          "id": "ws_2026_dark_care_l12",
+          "zh": "他们能买吗？",
+          "endMs": 33500,
+          "startMs": 32299,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "they"
+        },
+        {
+          "en": "The whole story?",
+          "id": "ws_2026_dark_care_l13",
+          "zh": "阅读完整报道",
+          "endMs": 34900,
+          "startMs": 33500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "whole"
+        }
+      ],
+      "palette": "indigoDream",
+      "remoteSizeBytes": 2872110,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_dark_care.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_dark_care.mp4",
+      "sceneTitle": "2026 Channel 4 英剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 英国原声悬疑剧对白，地道英式生活与心理试探措辞，非常适合 B2 英音精听与连读训练。",
+      "titleEn": "Dangerous Care (2026)",
+      "titleZh": "危险看护 · 2026 英伦悬疑对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_dark_care_v1",
+          "ipa": "/drugs/",
+          "pos": "高频词",
+          "term": "drugs",
+          "clipId": "ws_2026_dark_care",
+          "exampleEn": "You just give me a bag full of drugs, son.",
+          "exampleZh": "你刚刚给了我一包毒品，小子。",
+          "meaningZh": "药物",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dark_care_v2",
+          "ipa": "/interview/",
+          "pos": "高频词",
+          "term": "interview",
+          "clipId": "ws_2026_dark_care",
+          "exampleEn": "Mm, a job interview.",
+          "exampleZh": "求职面试",
+          "meaningZh": "采访",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dark_care_v3",
+          "ipa": "/until/",
+          "pos": "高频词",
+          "term": "until",
+          "clipId": "ws_2026_dark_care",
+          "exampleEn": "Well, okay, just don't do until the agency.",
+          "exampleZh": "好吧，好吧，别在到达中介公司之前做。",
+          "meaningZh": "直到",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dark_care_v4",
+          "ipa": "/agency/",
+          "pos": "高频词",
+          "term": "agency",
+          "clipId": "ws_2026_dark_care",
+          "exampleEn": "Well, okay, just don't do until the agency.",
+          "exampleZh": "好吧，好吧，别在到达中介公司之前做。",
+          "meaningZh": "开发商",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-0aeff9ebfd9fa9",
+      "watchishStartSec": 260,
+      "watchishTitle": "危险看护"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_cia_s2",
+      "imitationPrompt": {
+        "pattern": "Believe it or not, it doesn't get funnier than more you're doing.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Believe it or not, it doesn't get funnier than more you're doing."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Believe it or not, it doesn't get funnier than more you're doing.",
+          "id": "ws_2026_cia_s2_l1",
+          "zh": "信不信由你，你做得越多，越不会觉得好笑。",
+          "endMs": 1840,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Believe"
+        },
+        {
+          "en": "Oh, my strenuously disagree.",
+          "id": "ws_2026_cia_s2_l2",
+          "zh": "哦，我强烈反对。",
+          "endMs": 4040,
+          "startMs": 1840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "strenuously"
+        },
+        {
+          "en": "How did you even...",
+          "id": "ws_2026_cia_s2_l3",
+          "zh": "你怎么…",
+          "endMs": 4940,
+          "startMs": 4040,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "even"
+        },
+        {
+          "en": "Yeah, it doesn't matter.",
+          "id": "ws_2026_cia_s2_l4",
+          "zh": "不重要",
+          "endMs": 5800,
+          "startMs": 4880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "doesn't"
+        },
+        {
+          "en": "It's okay.",
+          "id": "ws_2026_cia_s2_l5",
+          "zh": "没关系。",
+          "endMs": 6700,
+          "startMs": 5800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "It's"
+        },
+        {
+          "en": "You can admit it. You missed me.",
+          "id": "ws_2026_cia_s2_l6",
+          "zh": "你可以承认。你很想我。",
+          "endMs": 8840,
+          "startMs": 6640,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "missed"
+        },
+        {
+          "en": "That's your takeaway here.",
+          "id": "ws_2026_cia_s2_l7",
+          "zh": "这就是您在这里的收获。",
+          "endMs": 10040,
+          "startMs": 8840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "takeaway"
+        },
+        {
+          "en": "No, my takeaway is you don't cool.",
+          "id": "ws_2026_cia_s2_l8",
+          "zh": "不，我的体会是你一点都不酷。",
+          "endMs": 12040,
+          "startMs": 10040,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "takeaway"
+        },
+        {
+          "en": "You don't write.",
+          "id": "ws_2026_cia_s2_l9",
+          "zh": "你没写。",
+          "endMs": 12940,
+          "startMs": 12040,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "Your dad passed away a month ago.",
+          "id": "ws_2026_cia_s2_l10",
+          "zh": "你爸爸一个月前去世了。",
+          "endMs": 14400,
+          "startMs": 12840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "passed"
+        },
+        {
+          "en": "I'm an actual friend.",
+          "id": "ws_2026_cia_s2_l11",
+          "zh": "我是个真正的朋友。",
+          "endMs": 15600,
+          "startMs": 14400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "actual"
+        },
+        {
+          "en": "I would have liked to have been there for you.",
+          "id": "ws_2026_cia_s2_l12",
+          "zh": "我很想陪在你身边。",
+          "endMs": 17800,
+          "startMs": 15600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "would"
+        },
+        {
+          "en": "Oh, you're here now.",
+          "id": "ws_2026_cia_s2_l13",
+          "zh": "哦，你现在来了。",
+          "endMs": 18880,
+          "startMs": 17800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "you're"
+        },
+        {
+          "en": "Yes, I am.",
+          "id": "ws_2026_cia_s2_l14",
+          "zh": "是的。",
+          "endMs": 20240,
+          "startMs": 18880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yes"
+        },
+        {
+          "en": "So, um, do you want to talk about it?",
+          "id": "ws_2026_cia_s2_l15",
+          "zh": "你想跟我聊聊么？",
+          "endMs": 22520,
+          "startMs": 20240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "about"
+        },
+        {
+          "en": "Your dad?",
+          "id": "ws_2026_cia_s2_l16",
+          "zh": "寻找你爸爸？",
+          "endMs": 23560,
+          "startMs": 22520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Your"
+        },
+        {
+          "en": "Some other dad.",
+          "id": "ws_2026_cia_s2_l17",
+          "zh": "别的爸爸。",
+          "endMs": 24960,
+          "startMs": 23560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "other"
+        },
+        {
+          "en": "Good.",
+          "id": "ws_2026_cia_s2_l18",
+          "zh": "很好",
+          "endMs": 25860,
+          "startMs": 24960,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Good"
+        },
+        {
+          "en": "Because we got a lie.",
+          "id": "ws_2026_cia_s2_l19",
+          "zh": "因为我们被骗了。",
+          "endMs": 26700,
+          "startMs": 25800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Because"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 1574152,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_cia_s2.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_cia_s2.mp4",
+      "sceneTitle": "2026 美国谍战热剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美式情报剧紧凑职场对话，高频快节奏美音与决策沟通短语，极佳的 B2/C1 盲听进阶。",
+      "titleEn": "CIA S2 (2026)",
+      "titleZh": "中央情报局 S2 · 情报职场交锋",
+      "vocabCards": [
+        {
+          "id": "ws_2026_cia_s2_v1",
+          "ipa": "/believe/",
+          "pos": "高频词",
+          "term": "Believe",
+          "clipId": "ws_2026_cia_s2",
+          "exampleEn": "Believe it or not, it doesn't get funnier than more you're doing.",
+          "exampleZh": "信不信由你，你做得越多，越不会觉得好笑。",
+          "meaningZh": "相信",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_cia_s2_v2",
+          "ipa": "/doesn/",
+          "pos": "高频词",
+          "term": "doesn",
+          "clipId": "ws_2026_cia_s2",
+          "exampleEn": "Believe it or not, it doesn't get funnier than more you're doing.",
+          "exampleZh": "信不信由你，你做得越多，越不会觉得好笑。",
+          "meaningZh": "不",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_cia_s2_v3",
+          "ipa": "/funnier/",
+          "pos": "高频词",
+          "term": "funnier",
+          "clipId": "ws_2026_cia_s2",
+          "exampleEn": "Believe it or not, it doesn't get funnier than more you're doing.",
+          "exampleZh": "信不信由你，你做得越多，越不会觉得好笑。",
+          "meaningZh": "更搞笑",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_cia_s2_v4",
+          "ipa": "/strenuously/",
+          "pos": "高频词",
+          "term": "strenuously",
+          "clipId": "ws_2026_cia_s2",
+          "exampleEn": "Oh, my strenuously disagree.",
+          "exampleZh": "哦，我强烈反对。",
+          "meaningZh": "吃力地",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-166390bdbc76f0",
+      "watchishStartSec": 300,
+      "watchishTitle": "中央情报局第二季"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_another_mom",
+      "imitationPrompt": {
+        "pattern": "Story.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Story."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Story.",
+          "id": "ws_2026_another_mom_l1",
+          "zh": "故事。",
+          "endMs": 900,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Story"
+        },
+        {
+          "en": "What's the difference?",
+          "id": "ws_2026_another_mom_l2",
+          "zh": "有什么不同？",
+          "endMs": 2040,
+          "startMs": 840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "difference"
+        },
+        {
+          "en": "Balance just doesn't make mommy and dad",
+          "id": "ws_2026_another_mom_l3",
+          "zh": "平衡根本不能让妈妈和爸爸",
+          "endMs": 4040,
+          "startMs": 2040,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Balance"
+        },
+        {
+          "en": "I look like good parents.",
+          "id": "ws_2026_another_mom_l4",
+          "zh": "我看起来像个好父母。",
+          "endMs": 6080,
+          "startMs": 4040,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "parents"
+        },
+        {
+          "en": "Do you want me to spend time with me?",
+          "id": "ws_2026_another_mom_l5",
+          "zh": "你希望我陪你吗？",
+          "endMs": 9280,
+          "startMs": 6080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "spend"
+        },
+        {
+          "en": "I'm going to be home late again.",
+          "id": "ws_2026_another_mom_l6",
+          "zh": "我又要晚回家了。",
+          "endMs": 11680,
+          "startMs": 9280,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "going"
+        },
+        {
+          "en": "Is that all right?",
+          "id": "ws_2026_another_mom_l7",
+          "zh": "可以吗？",
+          "endMs": 13160,
+          "startMs": 11680,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "Oh, kind of has to be, doesn't it?",
+          "id": "ws_2026_another_mom_l8",
+          "zh": "哦，好像非得这样，不是吗？",
+          "endMs": 15640,
+          "startMs": 13160,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "doesn't"
+        },
+        {
+          "en": "Doesn't.",
+          "id": "ws_2026_another_mom_l9",
+          "zh": "不会。",
+          "endMs": 16540,
+          "startMs": 15640,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Doesn't"
+        },
+        {
+          "en": "That's what I'm asking.",
+          "id": "ws_2026_another_mom_l10",
+          "zh": "這 就是 我 所 呼籲 的",
+          "endMs": 18800,
+          "startMs": 16160,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "Yeah, of course.",
+          "id": "ws_2026_another_mom_l11",
+          "zh": "是的，当然。",
+          "endMs": 20400,
+          "startMs": 18800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "course"
+        },
+        {
+          "en": "Same team.",
+          "id": "ws_2026_another_mom_l12",
+          "zh": "我们是同一队的。",
+          "endMs": 21400,
+          "startMs": 20400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Same"
+        },
+        {
+          "en": "OK, same team.",
+          "id": "ws_2026_another_mom_l13",
+          "zh": "好的，我们是一队的。",
+          "endMs": 22320,
+          "startMs": 21400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "same"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_another_mom_l14",
+          "zh": "没错没错。",
+          "endMs": 23280,
+          "startMs": 22320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "Love you.",
+          "id": "ws_2026_another_mom_l15",
+          "zh": "爱你",
+          "endMs": 24180,
+          "startMs": 23280,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Love"
+        },
+        {
+          "en": "Love you.",
+          "id": "ws_2026_another_mom_l16",
+          "zh": "爱你",
+          "endMs": 25200,
+          "startMs": 23760,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Love"
+        },
+        {
+          "en": "I got a ton of work I should do anyways.",
+          "id": "ws_2026_another_mom_l17",
+          "zh": "反正我还有一大堆工作要做。",
+          "endMs": 26800,
+          "startMs": 25200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "anyways"
+        },
+        {
+          "en": "So.",
+          "id": "ws_2026_another_mom_l18",
+          "zh": "那么...",
+          "endMs": 27800,
+          "startMs": 26800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "So"
+        }
+      ],
+      "palette": "centralPerk",
+      "remoteSizeBytes": 2942504,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_another_mom.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_another_mom.mp4",
+      "sceneTitle": "2026 美国剧情电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国电影原声生活对白，语速适中且情感饱满，适合 B1 日常口语精听与模仿。",
+      "titleEn": "Another Mother (2026)",
+      "titleZh": "另一个妈妈 · 2026 家庭情感对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_another_mom_v1",
+          "ipa": "/story/",
+          "pos": "高频词",
+          "term": "Story",
+          "clipId": "ws_2026_another_mom",
+          "exampleEn": "Story.",
+          "exampleZh": "故事。",
+          "meaningZh": "報導",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_another_mom_v2",
+          "ipa": "/difference/",
+          "pos": "高频词",
+          "term": "difference",
+          "clipId": "ws_2026_another_mom",
+          "exampleEn": "What's the difference?",
+          "exampleZh": "有什么不同？",
+          "meaningZh": "差异",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_another_mom_v3",
+          "ipa": "/balance/",
+          "pos": "高频词",
+          "term": "Balance",
+          "clipId": "ws_2026_another_mom",
+          "exampleEn": "Balance just doesn't make mommy and dad",
+          "exampleZh": "平衡根本不能让妈妈和爸爸",
+          "meaningZh": "余额",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_another_mom_v4",
+          "ipa": "/doesn/",
+          "pos": "高频词",
+          "term": "doesn",
+          "clipId": "ws_2026_another_mom",
+          "exampleEn": "Balance just doesn't make mommy and dad",
+          "exampleZh": "平衡根本不能让妈妈和爸爸",
+          "meaningZh": "不",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-0e89aa38b96ca7",
+      "watchishStartSec": 340,
+      "watchishTitle": "另一个妈妈"
     }
   ]
 }
