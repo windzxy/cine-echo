@@ -1,27 +1,27 @@
 {
-  "version": "3.5.0",
-  "buildNumber": 33,
+  "version": "3.6.0",
+  "buildNumber": 34,
   "releasedAt": "2026-12-16",
-  "title": "影院首页「今日影语」每日电影金句卡、DIY 自建片单管理与影子跟读原声时长节拍提示",
+  "title": "本片台词句内快搜、整片连读/弱读语音密度诊断与个人近 7 天学习势能对比",
   "notes": [
-    "影院首页新增「今日影语」每日电影金句仪式卡，优先按日轮换展示个人收藏金句，支持一键听音、一键收藏与直达原片精听。",
-    "DIY 本地导入剧集片单新增「自建」专属筛选芯片（有导入时自动呈现）与二次确认删除管理入口。",
-    "影子跟读实验室新增单句原声时长节奏标注（如 3.4s）辅助控速，全句跟读完成即刻呈现「🎉 全部跟读通关」庆祝提示。"
+    "台词精解面板新增可折叠「搜索本片台词」快搜栏，支持按英文词组、中文或角色名实时筛选并一键跳播对应句。",
+    "新增整片「连读/弱读密度」语音诊断芯片（如连读密集 / 自然语流 / 咬字清晰），在 WPM 语速之外进一步量化真实连读听感难度。",
+    "个人档案学习统计新增「近 7 天滚动势能对比」（较上周增幅），直观呈现持续进步趋势。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "1F3F4F01B5120B8A656AD6E7F924E9FE23705C7D5ABA2846D2E37B67CFEE9622",
+      "sha256": "F9CECD1B34D3924674C5DF96848420F29676F1EEB96A6F2D875FD6B9AAD0E8E0",
       "sizeBytes": 22926622
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "A0EA530CE0099A4BEC75C5338F323667B67C3BDF450BB2469D3D5839F860FFCF",
-      "sizeBytes": 20652360
+      "sha256": "787FCC69872B77CD25CFDE92B8E133F6790553E10E3E0F1F91AB36FAB19EB4EC",
+      "sizeBytes": 20668744
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "CA1656C9231763D4AEB68ECE83830FF0C7A76A35A01997E523D821C29B48225F",
+      "sha256": "57712F5E12C199A7F7CC1CDD030261240F9AE345A25EE2D81708D0BB1520B880",
       "sizeBytes": 24359773
     }
   }
