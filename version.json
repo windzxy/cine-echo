@@ -1,27 +1,27 @@
 {
-  "version": "7.2.0",
-  "buildNumber": 70,
+  "version": "7.3.0",
+  "buildNumber": 71,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 7.2：金句连听实时曲目进度、仿写句单条复制与台词精解栏一键复制 SRT",
+  "title": "CineEcho 7.3：仿写句 0.75x 慢速朗读与创作日期、热力图峰值日勋标及 46/46 全绿单测",
   "notes": [
-    "金句收藏「连听金句」播放时按钮实时显示当前曲目进度（如「停止 (2/6)」），通勤磨耳心中有数。",
-    "「我的仿写句库」每条造句新增一键复制按钮（自动附带原片片名与关联句型），方便分享复盘。",
-    "影院「听 · 台词精解」顶栏新增「复制本课 SRT」快捷图标，学习中无需跳页即可导出双语时间码字幕；全工作区单测增至 45/45 全绿。"
+    "「我的仿写句库」每条个人造句新增 0.75x 慢速朗读按钮并展示创作日期，听清自己造句的语音停顿与成长时间线。",
+    "学习统计 56 天热力图点击个人历史单日最高记录格子时点亮「🏆 历史单日峰值」专属标记。",
+    "新增金句解析健壮性单测，全工作区自动化测试增至 46/46 全绿，云端 84 部无硬字幕片库健康在线。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "211606D7A42FE3F52C4052F7BFFEC1F916EAB556FC7951235FEE02A5FCDC871B",
+      "sha256": "24FFF1420AB7FC1B4EADB4E11050D338533D96274F26938100059A51001568E0",
       "sizeBytes": 23060358
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "E3D08DFDEEA166238586BFD5D5A83B6EA2F95D288FBDD91AA9F42A264F68B9A3",
+      "sha256": "C9B69BA573422A5F5805ED8FE7FA1AC7F4D03D1586EB6A284763A52597FF1CD5",
       "sizeBytes": 20835248
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "F42D14A2CFC51AAEED69927FB463AD66FF95711740EE257AD22F1EEF6DA1627C",
+      "sha256": "584C7039CE8F9804B865EA00255314258CF5464AF718813FCF19BF253D6EE6F2",
       "sizeBytes": 24493509
     }
   }
