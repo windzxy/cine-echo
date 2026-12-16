@@ -1,27 +1,27 @@
 {
-  "version": "8.4.0",
-  "buildNumber": 82,
+  "version": "8.5.0",
+  "buildNumber": 83,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 8.4：今日影语角色名与长按慢读、盲听快测无障碍对错图标与震动、单词拼图满词翡翠高亮",
+  "title": "CineEcho 8.5：测速最快节点一键套用、Watchish 搜片接力联调测试与每日达标翡翠庆祝环",
   "notes": [
-    "影院首页「今日影语」卡片新增剧本式角色名前缀展示（如 CELIA · “...”），朗读图标支持长按 0.72x 慢速拆音跟听。",
-    "第一遍盲听快测选项新增对/错双通道状态图标（✓ / ✕）与差异化触感反馈，无障碍可读性与答题节奏感全面提升。",
-    "单词拼图听写补齐词块点选/长按慢读触感反馈，拼满全部词块时核对按钮自动亮起翡翠绿「立即核对」；新增片段精通度加权计算单测（56/56 全绿）。"
+    "网络加速测速完成后，新增「一键套用」最快节点按钮，且点击任意可达测速节点徽章即可秒切对应加速线路。",
+    "设置页「Watchish 联动诊断」新增「测试搜片接力」按钮，一键演练跨 App 深链搜片与包名兜底+剪贴板自动接力。",
+    "首页每日习惯进度环达标后自动亮起翡翠绿描边与对勾徽章；新增连续打卡天数计算单测（含昨日宽限日与断签归零，57/57 全绿）。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "63298C77B59BC01F1A8736A247B8E95A9F930A83EC93B6D097188208C70F5181",
-      "sizeBytes": 23126118
+      "sha256": "61C1F8BB4CB76936A8E0A567676C2068A773A355F622A884A11FADF8E16D6C5D",
+      "sizeBytes": 23126114
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "AF6324800F4BCD5120275C3207CEEE565EC181B0C784C4A8C99A1B604B0D1F6E",
+      "sha256": "90BA5048296EDFC028C5D70BEAE7AC6AD058A49BE5B5ACC4056B777268400763",
       "sizeBytes": 20851860
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "6E3C4C2C5A48407E50F3E3AD40E04ECA909C35FDEFA978AEF082A23D19C23179",
+      "sha256": "06BD8582B9522BC0DFABC5ACCD0CCF74B72F92B4801FA1ECBCE17B90AF025BF9",
       "sizeBytes": 24559269
     }
   }
