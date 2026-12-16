@@ -1,28 +1,28 @@
 {
-  "version": "2.8.0",
-  "buildNumber": 26,
+  "version": "2.9.0",
+  "buildNumber": 27,
   "releasedAt": "2026-12-16",
-  "title": "默认盲听防剧透遮罩持久化、精听学习战报一键复制分享与语料闪卡双语例句一键复制",
+  "title": "长按银幕 2.0x 影院快进手势、语料难词星标重点攻克与一键导出 Markdown 精听笔记",
   "notes": [
-    "新增「默认开启盲听防剧透遮罩」持久化偏好（设置页与工坊双向同步并纳入云端/JSON 备份），每部新片自动延续你的盲听无剧透体验。",
-    "「我的」档案英雄卡新增一键复制「精听学习战报」，自动汇总段位、XP、连续精听天数、跟读听写与收词成果。",
-    "语料中心翻牌闪卡新增一键复制双语电影例句按钮，随时贴入笔记或复习卡片。"
+    "影院舞台与真全屏模式均支持「长按 2.0x 快进、松手恢复原速」手势，并浮现金色 ⏩ 2.0x 快进中提示。",
+    "语料中心新增「星标难词（重点攻克）」标记与专属筛选芯片，支持纳入云端/JSON 备份长期沉淀。",
+    "语料中心顶栏新增「导出 Markdown 语料笔记」按钮，一键将星标难词与个人收词整理为结构化笔记复制至剪贴板。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "68DD8BBA3241F95836754ED4C374CEB03841FD2E94AD11D3C2C30BA404A16EF9",
-      "sizeBytes": 22860542
+      "sha256": "8535D2EBB9DFB0F21788CC1095293D3764354C1C9CCDD3B8D3821C1D1E7A85EF",
+      "sizeBytes": 22860726
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "C6323334F22DA6657B14F07611F27D204BC5BB8A8B93F76FEC2B32E866AF4B2C",
-      "sizeBytes": 20569900
+      "sha256": "120DFFA239812120ED54DB0915323D29879B323D075EA2AAEDBA4B9006B70C52",
+      "sizeBytes": 20586464
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "22086925D6AAEC562B95147227F6D31DE7C77B5EAD9A0F8D97F4F65110F28166",
-      "sizeBytes": 24293697
+      "sha256": "00EDC528222502B39BEB93EDCBC15B168D23D4035EDAD93E03CBF7B06C761492",
+      "sizeBytes": 24293877
     }
   }
 }
