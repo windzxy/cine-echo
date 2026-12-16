@@ -1,28 +1,28 @@
 {
-  "version": "4.4.0",
-  "buildNumber": 42,
+  "version": "4.5.0",
+  "buildNumber": 43,
   "releasedAt": "2026-12-16",
-  "title": "金句自动连听模式、第一遍盲听自测积分自动打卡与影院题材实时片量统计",
+  "title": "字幕台「下一句提词预告」、语料掌握度状态筛选与本机 SRT 导入实时诊断",
   "notes": [
-    "金句本新增「连听金句」免手操作播放模式，按序自动朗读已收藏电影金句并以金边高亮当前正在播报的台词。",
-    "第一遍盲听自测卡片新增本片实时命中计分（命中 N 句），连续答对 3 句（或全片达标）自动触发第一遍精听打卡通关。",
-    "影院片库 10 大题材芯片新增实时片量徽标，一眼掌握各类型可学片段数量。"
+    "第二/三遍精听字幕台新增「下一句提词预告」，以柔和暗金单行提示即将到来的台词节奏；第一遍盲听模式严格隐藏，绝不剧透。",
+    "语料中心「全部表达」新增「待掌握 / 已掌握」状态筛选与实时计数，支持与星标难词、个人收词和三向排序自由组合。",
+    "本机导入剧集/字幕对话框新增实时 SRT 解析预览条，即时显示已识别句数、精准时长、预估语速（WPM）与中英双语检测状态。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "49B479C9F5D04F7EE489319ACA7D556DDE6D0971509B0160C6F469592D9408BB",
-      "sizeBytes": 22927158
+      "sha256": "7ED76385CEEF157A9162CE686864BC5263655C357B1C0B1F1EE520B2FC5B58A7",
+      "sizeBytes": 22992982
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "E1BA04BB276091F18C24F9ADA45F535AC3BB02331C06C98978B7B26BA6A67DFB",
-      "sizeBytes": 20718432
+      "sha256": "2CDE351D0823829CACAE7B0BE2D90BC60DEBC36CE5C2AF28A3EC5DA51C7C94E5",
+      "sizeBytes": 20718720
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "82B0F07347C886F625CD80A30A9AB04EB1CF06BD3F11DB974CACBF1B8FB9885B",
-      "sizeBytes": 24360309
+      "sha256": "D17921FEADFD4E64E21A2A1E74215957CB1176B10C9BBF911AAD1E7F963E8E7B",
+      "sizeBytes": 24360597
     }
   }
 }
