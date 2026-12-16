@@ -1,28 +1,28 @@
 {
-  "version": "8.0.0",
-  "buildNumber": 78,
+  "version": "8.1.0",
+  "buildNumber": 79,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 8.0 里程碑：剧本式金色角色名标牌、盲听严格防剧透与 52/52 全绿单测",
+  "title": "CineEcho 8.1：剧本时间轴长按复制、单篇地道表达 Markdown 批量导出与学习战报一键分享",
   "notes": [
-    "第二遍（英文）与第三遍（双语）影院字幕台新增剧本式大写金色角色名标牌（如 CELIA），多人对话归属一眼辨明。",
-    "第一遍盲听模式严格隐藏角色名标牌，防止人物信息提前剧透，确保沉浸式纯盲听训练。",
-    "新增 CinemaSubtitleDock 角色标牌显示与盲听隐藏控件测试，全工作区自动化测试增至 52/52 全绿。"
+    "影院字幕台「复制本句」新增轻触震动与长按「剧本时间轴格式」复制（含 [MM:SS] 角色名与双语台词），方便影迷整理笔记。",
+    "剧场预览页「核心地道表达」新增「复制全部」一键批量导出 Markdown 词汇清单，轻松粘贴至 Notion/Anki/Obsidian。",
+    "「学习统计」卡片顶部新增「复制学习战报」一键分享按钮（含段位、连胜、周势能与历史单日峰值），并新增周势能计算单测（53/53 全绿）。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "B7CC440F11DE023CE60240A5CCEB6925A7AC2BDD31AE192006748F79E46AC5C7",
-      "sizeBytes": 23060462
+      "sha256": "E5DDBE736BEBD8A8D39635B6C1EE21F629DBD6B7B64DCAB9A20ADF92F377AB14",
+      "sizeBytes": 23125998
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "CAFFFEC26C1A4DF1900D48F602FD95512C9DBFB898E0FAA3A351DD3EA2D28E76",
+      "sha256": "1C552C842B23CE1FC0498F7A22F7350135349111F91F2D33213C6A44D5F8F00C",
       "sizeBytes": 20835356
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "7D3F4AC08350D0F0FD0C59A0687F387DE9F0BF2713E609B7734FB5A74E214BA2",
-      "sizeBytes": 24559149
+      "sha256": "3DC2D7885B08DC4405F8312E641979188319E5669678A6DC472F8801CB07777A",
+      "sizeBytes": 24559153
     }
   }
 }
