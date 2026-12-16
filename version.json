@@ -1,28 +1,28 @@
 {
-  "version": "3.1.0",
-  "buildNumber": 29,
+  "version": "3.2.0",
+  "buildNumber": 30,
   "releasedAt": "2026-12-16",
-  "title": "电影金句一键收藏夹、影院片库多维排序与自定义每日精听目标",
+  "title": "第一遍盲听大意快测、高对比度影院字幕与电影金句直达 Watchish 原片秒数",
   "notes": [
-    "台词精解面板每句新增「收藏为电影金句」书签按钮，并在「语料 → 句库」沉淀电影金句本，支持常速/0.75x 慢听、双语一键复制、直达原片该句与云端/JSON 备份。",
-    "影院片库新增多维排序（默认排序 / 语速慢优先 / 待攻克优先 / 短片优先），片库卡片同步标注原声语速 WPM。",
-    "「学习与外观」设置页新增自定义每日精听目标（轻松 5分 / 标准 10分 / 进阶 15分 / 冲刺 20分），实时联动微习惯环与学习统计。"
+    "第一遍盲听模式新增「盲听大意快测」互动三选一检验，不露英文字幕即可验收是否真正听懂，支持 0.75x 再听与答对直通下一句。",
+    "新增「高对比度影院字幕」无障碍开关（纯黑高反差字幕底板 + 高亮影院黄字），在普通舞台与真全屏同步生效并纳入云端/JSON 备份。",
+    "「语料 → 金句与仿写」中的 Watchish 联动金句新增一键直达按钮，可直接唤醒 Watchish 并精准定位到该句原片秒数。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "5EC734CD719716BDE5C15A7B221D90B0A44364CAF33435C47B2D4BCD850BFE69",
+      "sha256": "5F9411E8DAFF788C66228F37A385EEFD496EA55A54B04BAAAD7ADBB08EAD7796",
       "sizeBytes": 22860930
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "6418448F3F35942820F173B845495C58B3BEDC7352F27FE912F18C1017563AFB",
+      "sha256": "5303A2A29AB18F50A246E80CCA7473B0FAA1BA3460C742087C89433EB4D9310F",
       "sizeBytes": 20619436
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "127F19A2E9A6FB21272BEE0F2FE3F877D99418E9DB85F343A49B3ECEC49EC21D",
-      "sizeBytes": 24294081
+      "sha256": "584C4180059B0C9998AB7FEE6FDC239CED3A18A2FEE931785E832EEB92E24213",
+      "sizeBytes": 24359617
     }
   }
 }
