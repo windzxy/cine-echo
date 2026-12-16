@@ -1,28 +1,28 @@
 {
-  "version": "7.6.0",
-  "buildNumber": 74,
+  "version": "7.7.0",
+  "buildNumber": 75,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 7.6：修复手机智能键盘弯撇号听写误判、仿写输入一键清空与跟读自检一键全选",
+  "title": "CineEcho 7.7 紧急修复：同机已装 Watchish 无法联动唤起（支持包名兜底直启 + 自动复制片名 + TV/手机双包名识别）",
   "notes": [
-    "修复真实教学缺陷：DictationGrader 词法切分原生兼容手机智能输入法与电影字幕中的弯撇号（’），输入 I’m / don’t 与原句 I'm / don't 100% 精准判对（新增回归单测）。",
-    "地道句型仿写输入框新增一键清空按钮，重新打草稿更利落。",
-    "影子跟读「语音三要素自检条」新增「一键全选」快捷按钮，流利复述后一步完成本句打卡；全仓单测达 49/49 全绿。"
+    "彻底修复「同设备已安装 Watchish 却提示未检测到 / 无法联动」真机缺陷：Android 原生桥接升级为三阶唤起（优先 watchish:// 深链直达 → 兼容国产 ROM 绕过 resolveActivity 误拦 → 若当前 Watchish 尚未声明 watchish:// IntentFilter 则自动按包名 com.wind.watchish / com.wind.watchish_tv 直启并透传深链参数）。",
+    "包名兜底直启 Watchish 时自动将对应电影片名或搜索词复制到剪贴板并给出清晰提示，切入 Watchish 后可直接一键粘贴搜片。",
+    "清理金句收藏卡片重复的 Watchish 按钮并抽离独立 watchish_launcher.dart 模块，保持 ARCH001–ARCH006 零违规与 49/49 全绿验证。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "F387E7D6B1F65F16528E1E2683BD27E26BD8525766FD501998BFFE1684112973",
-      "sizeBytes": 23060358
+      "sha256": "4649A030207C9B6D790A33C00695A77EADB2DBE38D0856ED47114E39E1C9E849",
+      "sizeBytes": 23060418
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "765F315F3799BC8443402DDD7F4C3942AB44C6DB49B44FAB60F0F2DE0715CE29",
-      "sizeBytes": 20835252
+      "sha256": "58E2E8766A38ECCCE7E9EF7AFCAC45049603CB7039CF39CC1E1F6E8AFAF4E932",
+      "sizeBytes": 20835316
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "0D1A8691B91C9EEEB3237BC9A8AC6EDCE7CC9FB0FE52BF72ECA9CC47C759411A",
-      "sizeBytes": 24559045
+      "sha256": "A756C8CE40F695FF457270A53A2EB16DE712B66977A2B4B7A89427CE19637246",
+      "sizeBytes": 24559109
     }
   }
 }
