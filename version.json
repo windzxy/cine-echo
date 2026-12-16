@@ -1,28 +1,28 @@
 {
-  "version": "2.7.0",
-  "buildNumber": 25,
+  "version": "2.8.0",
+  "buildNumber": 26,
   "releasedAt": "2026-12-16",
-  "title": "睡前/通勤精听定时器、听写与跟读本片实时进度条、Watchish 一键选片入口与 cineecho://lexicon 深链",
+  "title": "默认盲听防剧透遮罩持久化、精听学习战报一键复制分享与语料闪卡双语例句一键复制",
   "notes": [
-    "影院工坊新增「定时停止」（5 / 10 / 15 / 30 分钟），到点自动温柔暂停原声与朗读，通勤与睡前盲听无忧。",
-    "「影子跟读」与「精听听写」实验室顶部新增本片实时进度条，直观展示当前片段已完成的跟读与听写句数。",
-    "影院首页顶栏新增一键前往 Watchish 选片入口（watchish://home），同时扩展 cineecho://lexicon 深链直达每日艾宾浩斯闪卡。"
+    "新增「默认开启盲听防剧透遮罩」持久化偏好（设置页与工坊双向同步并纳入云端/JSON 备份），每部新片自动延续你的盲听无剧透体验。",
+    "「我的」档案英雄卡新增一键复制「精听学习战报」，自动汇总段位、XP、连续精听天数、跟读听写与收词成果。",
+    "语料中心翻牌闪卡新增一键复制双语电影例句按钮，随时贴入笔记或复习卡片。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "38E0E6E08EE384E870087343359FC1FA6B024448F36B05509E3599C96445437B",
-      "sizeBytes": 22860382
+      "sha256": "68DD8BBA3241F95836754ED4C374CEB03841FD2E94AD11D3C2C30BA404A16EF9",
+      "sizeBytes": 22860542
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "00660BFD2275E3ECE4449D4E562C27D91C6E3E55E8C0816141018B43F37D3998",
-      "sizeBytes": 20569736
+      "sha256": "C6323334F22DA6657B14F07611F27D204BC5BB8A8B93F76FEC2B32E866AF4B2C",
+      "sizeBytes": 20569900
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "B8F22126F5018F7871CA7711B30F7B98710ABFD8EB54C734200601873CAD0B45",
-      "sizeBytes": 24293537
+      "sha256": "22086925D6AAEC562B95147227F6D31DE7C77B5EAD9A0F8D97F4F65110F28166",
+      "sizeBytes": 24293697
     }
   }
 }
