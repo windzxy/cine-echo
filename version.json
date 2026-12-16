@@ -1,27 +1,27 @@
 {
-  "version": "6.8.0",
-  "buildNumber": 66,
+  "version": "6.9.0",
+  "buildNumber": 67,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 6.8：网络加速最快节点金标优选、查词底窗整句例句朗读与存储占比可视化条",
+  "title": "CineEcho 6.9：影院全文台词跨片搜索、云同步密码显隐切换与微习惯详情盲盒直达",
   "notes": [
-    "网络加速测速新增「⚡ 当前最快节点」智能标亮与分级延迟色标（≤250ms 翡翠绿 / >250ms 琥珀黄），最快镜像线路一眼锁定。",
-    "点击字幕查词底窗新增原句/例句「整句朗读」按钮，不仅能对比单词英美音，还能当场听整句语境语调。",
-    "存储缓存中心新增影片缓存 / 跟读录音 / 安装包三色占比可视化条，本机空间构成一目了然。"
+    "影院搜索栏全面升级为「片名 + 核心词组 + 全片中英台词」全文检索，记住一句经典电影台词即可秒搜原片精听。",
+    "云端同步登录/注册弹窗新增密码显隐眼睛按钮与输入法下一步联动，移动端输密码更从容。",
+    "每日微习惯进度详情底窗新增「盲盒随机精听一课」快捷入口，达标打卡一步直达。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "B9C932EED1193BDA9844786B4A7C5A1B30E7F18FE7D33BB812311AAFAEAE7B79",
+      "sha256": "74FC7F4A7B4831DB2E9929BC75B464598F8611418D180CA0EF700FC181DFA453",
       "sizeBytes": 23060358
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "AB87B4C814D7790EB6CC11811D120B176C59A2E7DE9B057FC1C21C204E55382A",
+      "sha256": "2769339AFCFF3D493EC48D78E946FB33877543628989FD5F0B331E3BD6CA86AA",
       "sizeBytes": 20835248
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "88B1FA094FCAB121579E5BA94F858E56E3E7BDBCF173284AC8802A42E6716AD1",
+      "sha256": "27D3BCE94D3DAC391B81D0CA2BB57142DA209491F5CAB678A15D3E74749A5FB3",
       "sizeBytes": 24493509
     }
   }
