@@ -1,27 +1,27 @@
 {
-  "version": "4.9.0",
-  "buildNumber": 47,
+  "version": "5.0.0",
+  "buildNumber": 48,
   "releasedAt": "2026-12-16",
-  "title": "听写错词一键点查收词闭环、今日影语一键复制与服务端 Watchish 片源发现降级回退",
+  "title": "CineEcho 5.0 里程碑：字幕台与真全屏一键「存金句」、语料顶栏听音盲测快刷与服务端英文原声过滤引擎",
   "notes": [
-    "听写批改结果的所有单词块支持点击直达电影词典弹窗，一键对比英美口音、0.72x 重听原句并收入个人生词本，彻底打通「听写错词 → 艾宾浩斯闪卡」闭环。",
-    "影院首页「今日影语」金句卡片新增一键复制图标，方便将中英电影金句与出处分享至笔记与社交动态。",
-    "服务端 Watchish 片源发现引擎修复空隔离视图回退逻辑，确保稳定发现 132+ 部最新 2026 影视片单并接受 OCR 硬字幕闸门把关。"
+    "电影级双语字幕台在常规舞台与真全屏影院同步新增「存金句 / 已存金句」一键收藏胶囊，听见好台词无需退出全屏即可秒存入电影金句本。",
+    "语料中心顶栏新增「听音盲测快刷」快捷入口，一键直达纯听音艾宾浩斯闪卡并立即自动播报首张待复习词卡。",
+    "个人中心版本号徽标支持轻点直达版本更新与架构检验页；服务端新增 IsEnglishStudyCandidate 英文原声过滤引擎，彻底隔离普通话配音与非英语剧集。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "6777E7D8750871CD31022617D16695AFD3D95CFE4C41422EB9B65AC07E95BB8D",
+      "sha256": "8FDEF902F2DECFCA435CDCB6FBED149EC8BA9AD9F4697207A03E5F51144F82BE",
       "sizeBytes": 23059462
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "EA76FAC31076ED546F551320A153B64BFE565DE86E8501C9D54812A45C5CA3BF",
-      "sizeBytes": 20752432
+      "sha256": "A67A64363FC963E067EA8C01AABBB6908CA3EABDAD346D34C745371BCBEE9382",
+      "sizeBytes": 20768816
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "513B3A1892A63ABE38952423DA47F01028C77573115CDAE204D5C4DC6646C441",
+      "sha256": "6E7769A02EE0875BA79FD95A679A71C7B14253D94C5F8CC0F57767FDA652D275",
       "sizeBytes": 24492613
     }
   }
