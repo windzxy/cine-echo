@@ -1,27 +1,27 @@
 {
-  "version": "4.2.0",
-  "buildNumber": 40,
+  "version": "4.3.0",
+  "buildNumber": 41,
   "releasedAt": "2026-12-16",
-  "title": "听写未过关「0.72x 重听 + 原句核对」闭环、语料全部表达三维护排序与影院热门标签一键快搜",
+  "title": "本片精听打卡分享卡（附 Watchish 直达链接）、片库离线就绪计数与全路径外部深链扩展",
   "notes": [
-    "精听听写批改未达标时，批改卡片新增「0.72x 重听」与可收合「查看原句」核对按钮，打造完整听写纠错闭环。",
-    "语料中心「全部表达」新增三向快排芯片（默认排序 / 待掌握优先 / A–Z 字母），海量词组整理更顺手。",
-    "影院片库搜索框新增热门高频一键快搜标签，展开搜索后免打字点选热门片名即时过滤。"
+    "本片掌握度诊断弹窗新增「分享打卡卡」按钮，一键复制含掌握度、跟读/听写进度、无硬字幕认证与 Watchish 原片直达链接的打卡卡片。",
+    "影院片库「离线」筛选芯片新增实时就绪数量徽标（如「离线 (12)」），登机与通勤前一眼确认本地可播片单。",
+    "外部深链路由新增 cineecho://profile 与 cineecho://theater?filter=watchish 支持，进一步打通跨应用联动体验。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "1FA09F25B0F941A8CC8AE199132D18E059DE854EE18F6207B6BC907689A6F862",
+      "sha256": "0B7EF468F4995ED7024BE5E92FF884CAC8DDA9A7A93E0517BE196B36507A6CD2",
       "sizeBytes": 22927046
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "921ADA9D96281BCBE133FA648A0E34B896BB70B84AE0AE2C453A59C2FCA270FD",
+      "sha256": "1C97F2858048C92CF31539CCE8AAA5A66E36CD1FF3F01F5B7FC254488C672EEA",
       "sizeBytes": 20701936
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "612C307FD9980E72DF3EDD043A8609CD67123737A2ECDDB67D1132891B6A5C63",
+      "sha256": "1642F4F15C1D76BDEC23FD36F4D589FDDC00C18A06F39EECE71AE477CAD67466",
       "sizeBytes": 24360197
     }
   }
