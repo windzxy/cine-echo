@@ -1,28 +1,28 @@
 {
-  "version": "2.9.0",
-  "buildNumber": 27,
+  "version": "3.0.0",
+  "buildNumber": 28,
   "releasedAt": "2026-12-16",
-  "title": "长按银幕 2.0x 影院快进手势、语料难词星标重点攻克与一键导出 Markdown 精听笔记",
+  "title": "今日 3 分钟精听路线、原声 WPM 语速诊断、台词逐句 0.75x 慢听与闪卡听音自动连播",
   "notes": [
-    "影院舞台与真全屏模式均支持「长按 2.0x 快进、松手恢复原速」手势，并浮现金色 ⏩ 2.0x 快进中提示。",
-    "语料中心新增「星标难词（重点攻克）」标记与专属筛选芯片，支持纳入云端/JSON 备份长期沉淀。",
-    "语料中心顶栏新增「导出 Markdown 语料笔记」按钮，一键将星标难词与个人收词整理为结构化笔记复制至剪贴板。"
+    "影院首页全新推出「今日 3 分钟精听路线」三站式精听导航（盲听热身 → 核心进阶 → Watchish 联动/实战冲刺），实时标注每片原声语速 WPM。",
+    "新增 CinemaClip 实时 WPM 语速诊断（慢速清晰 / 电影常速 / 原声疾速），帮助学习者科学挑选匹配当前听力的原声片段。",
+    "台词精解面板支持每句独立 0.75x 慢速重听与列表内任意英文单词点查；语料闪卡新增顶栏一键星标与「听音盲测」自动连播下一张。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "8535D2EBB9DFB0F21788CC1095293D3764354C1C9CCDD3B8D3821C1D1E7A85EF",
-      "sizeBytes": 22860726
+      "sha256": "CDDFF190CF763E1DA888194CD5DAECD9EB6D94B09DA78287B6C73DAD8FF57C28",
+      "sizeBytes": 22860806
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "120DFFA239812120ED54DB0915323D29879B323D075EA2AAEDBA4B9006B70C52",
-      "sizeBytes": 20586464
+      "sha256": "B191A945022D73975113D2A77B8C7C657E1056725618916387BE400AFD698243",
+      "sizeBytes": 20586544
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "00EDC528222502B39BEB93EDCBC15B168D23D4035EDAD93E03CBF7B06C761492",
-      "sizeBytes": 24293877
+      "sha256": "88745AEC908737D3D6F45FCB03B1C867F6673F5DFCBBFBF0FB27234CDC63FCE0",
+      "sizeBytes": 24293957
     }
   }
 }
