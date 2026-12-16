@@ -1,28 +1,28 @@
 {
-  "version": "4.6.0",
-  "buildNumber": 44,
+  "version": "4.7.0",
+  "buildNumber": 45,
   "releasedAt": "2026-12-16",
-  "title": "影子跟读口语三要素自检、8 周学习热力图点击查明细与 Watchish 联动就绪横幅",
+  "title": "时间轴剩余时长一键切换、每日微习惯进度详情弹窗与语料卡片单击复制",
   "notes": [
-    "影子跟读实验室新增「口语三要素自检条」（连读自然 / 语速同步 / 重音到位），三项全勾自动打卡本句跟读通关。",
-    "个人中心 8 周学习热力图支持点击任意日期方块，手机端直接展开当日精听/跟读互动次数明细。",
-    "影院详情预览新增 Watchish 双向联动就绪横幅，清晰展示秒级原片直达状态并支持一键复制 Watchish 深链。"
+    "影院精听时间轴右侧总时长支持轻点切换为「剩余倒计时（-00:18）」，节奏掌控更直观。",
+    "影院首页「每日精听微习惯」环状条支持点击展开详情弹窗，清晰展示今日已完成互动、距离目标差额与一键快刷入口。",
+    "语料中心「全部表达」支持轻点任意表达卡片一键复制地道词组、音标与中文释义，方便整理到个人笔记。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "C09D823C7EEF7D16E42829B34AF1EAA77FE0B51FC2A9EE02AFB4DD46930E1281",
-      "sizeBytes": 22993206
+      "sha256": "18838289A33CEF54032AC835D16C7C3FE31466AA1D2183101DAC53452666A2F5",
+      "sizeBytes": 23059166
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "38F5042DDE30327EB00309C3A542517D1D280E79F1D61EDF88526295F1A81B7D",
-      "sizeBytes": 20735328
+      "sha256": "CB659EF305FA5E85362B5BA6D6FE96F1BFB434BC6FB5574BD43AC7B56F960A55",
+      "sizeBytes": 20735752
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "C3779DA342CCEE6DC72ABEF3F83A1F1BB12558B76759E94BC5F9DD7EB6A22E8D",
-      "sizeBytes": 24426357
+      "sha256": "36DAE57C72E18A15DE40A3F00B43C465F0B525E01AD6E08C443145D08C62840F",
+      "sizeBytes": 24426781
     }
   }
 }
