@@ -1,27 +1,27 @@
 {
-  "version": "5.2.0",
-  "buildNumber": 50,
+  "version": "5.3.0",
+  "buildNumber": 51,
   "releasedAt": "2026-12-16",
-  "title": "金句与仿写句库实时搜索、词典弹窗一键复制词卡与设置页所见即所得字幕实时预览",
+  "title": "影院片单句数密度徽标、盲听自测错题「重听再选」闭环与核心教研引擎回归单测扩容",
   "notes": [
-    "电影金句与仿写句库新增实时关键词搜索栏，支持按中英文台词、片名或句型极速检索，清空搜索自动复位。",
-    "影院词典点查弹窗新增「复制词卡」按钮，一键复制词组、音标、中文释义与原片双语例句。",
-    "学习偏好设置页新增所见即所得影院双语字幕实时预览窗，切换「连读弱读标注」与「高对比度影院字幕」立即呈现真实观感。"
+    "影院片单卡片新增精准台词句数徽标（如「7 句」），选片前一眼把握对话体量与碎片时间匹配度。",
+    "第一遍盲听大意快测答错时新增一键「重听再选」按钮，自动清空错选并以 0.75x 慢速重播原句；累计达标即时展示自动打卡通关庆祝。",
+    "补充语速估算、时长计算与双语精听讲义导出核心单元测试，全工作区自动化校验提升至 40/40 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "A3EEDA84347C777BA99DA83C27CD398F9E1920C0727BE8388040B5B9737F4234",
+      "sha256": "1D3DAF38BBE344C6494E4F0F8DF22FB0CF3F7B5CE8D1C57D875AE453189460E7",
       "sizeBytes": 23059534
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "6B05DBACE19D76D902F5A3BB1BE797549C6A9B4C2B733A0C1BC2ABCC4F6D636C",
-      "sizeBytes": 20768888
+      "sha256": "A91D73D852C2D1719C33C8883EE3DD5BB0EE5CFC4DC0617E2592274F276B72B4",
+      "sizeBytes": 20785272
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "BF5F740A17818693E391E7C3239AB108A20351A9930AB6E1AC1591402BE20469",
+      "sha256": "49B31C172E0260EBD2B6DA1A16810B5A4ED6D319E0B70D8DE758928188FBE532",
       "sizeBytes": 24492685
     }
   }
