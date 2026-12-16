@@ -1,28 +1,28 @@
 {
-  "version": "4.1.0",
-  "buildNumber": 39,
+  "version": "4.2.0",
+  "buildNumber": 40,
   "releasedAt": "2026-12-16",
-  "title": "字幕台一键复制本句（舞台+真全屏）、闪卡顶栏英美口音即时对比与片库「已通关」荣誉视图",
+  "title": "听写未过关「0.72x 重听 + 原句核对」闭环、语料全部表达三维护排序与影院热门标签一键快搜",
   "notes": [
-    "双语字幕台在第二/三遍模式下新增轻量「复制本句」胶囊，常规舞台与真全屏影院均可一键复制当前电影台词。",
-    "语料闪卡顶栏新增「对比英音 / 对比美音」快捷朗读按钮，刷词时一秒辨析英美口音差异。",
-    "影院片库新增「已通关」荣誉筛选视图，100% 掌握的电影卡片自动点亮 🏆 皇冠徽记。"
+    "精听听写批改未达标时，批改卡片新增「0.72x 重听」与可收合「查看原句」核对按钮，打造完整听写纠错闭环。",
+    "语料中心「全部表达」新增三向快排芯片（默认排序 / 待掌握优先 / A–Z 字母），海量词组整理更顺手。",
+    "影院片库搜索框新增热门高频一键快搜标签，展开搜索后免打字点选热门片名即时过滤。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "59548B9F5B1D4EF5C233DEB07500850486410B985BCB5A0E13222611A2607B39",
-      "sizeBytes": 22926998
+      "sha256": "1FA09F25B0F941A8CC8AE199132D18E059DE854EE18F6207B6BC907689A6F862",
+      "sizeBytes": 22927046
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "11CECB88D15834BACD38F5E5A74CA7E4868F76B009D29EA24BB8C31742655141",
-      "sizeBytes": 20685504
+      "sha256": "921ADA9D96281BCBE133FA648A0E34B896BB70B84AE0AE2C453A59C2FCA270FD",
+      "sizeBytes": 20701936
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "AEF2FBF2092E3FC7BD7F2BC10C22E413E4B701D873B2337D6100B9C1BAEE9A56",
-      "sizeBytes": 24360149
+      "sha256": "612C307FD9980E72DF3EDD043A8609CD67123737A2ECDDB67D1132891B6A5C63",
+      "sizeBytes": 24360197
     }
   }
 }
