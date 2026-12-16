@@ -1,28 +1,28 @@
 {
-  "version": "5.6.0",
-  "buildNumber": 54,
+  "version": "5.7.0",
+  "buildNumber": 55,
   "releasedAt": "2026-12-16",
-  "title": "影院播控 7 档精细语速（0.65x 逐词辨音至 1.25x 母语极速）、Watchish 联动专场横幅与近 7 天日均精听频率",
+  "title": "真全屏影院同步 7 档精细语速、掌握度诊断页一键复制 Watchish 深链与公开仓 README 自动同步",
   "notes": [
-    "影院精听播控条倍速菜单扩容至 7 档（0.65x 逐词辨音 / 0.72x / 0.85x / 0.95x / 1.00x / 1.15x / 1.25x 母语极速），适配从零基础听写到母语冲刺全阶段。",
-    "影院片库切换至「Watchish」筛选时新增金色联动专场说明条，直观呈现无硬字幕 OCR 认证切片数与秒级回跳完整原片能力。",
-    "个人中心「学习统计」新增近 7 天日均精听互动频率指标，日常学习节奏一目了然。"
+    "真全屏影院倍速菜单同步升级至 7 档（0.65x / 0.72x / 0.85x / 0.95x / 1.00x / 1.15x / 1.25x），横屏沉浸精听与常规舞台无缝一致。",
+    "影院工坊掌握度诊断弹窗新增「复制 Watchish 链接」快捷入口，一键分享秒级原片直达深链。",
+    "发布管线升级支持自动同步公开仓 README.md 版本号、MB 体积、精确字节数与三架构 SHA-256 校验值。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "D9B7D809F6B0E4D6D398AF7480D1AFADAB56FA9EAACB5D3BA8F5915479CBD222",
+      "sha256": "B56A7CA3DAA1192FC5F8CA951B4D0AECD619D950A530562345716822B3060FF8",
       "sizeBytes": 23060126
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "CAD7851A1FAC416E94365D1D6E610CB1A74CE9FCC86BDAC083DF5CF5A6570621",
-      "sizeBytes": 20785868
+      "sha256": "25F1DB9407A5FDC08DDAF5682F304FED5B01128C3995404C22930D7ED2AF3A81",
+      "sizeBytes": 20785864
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "50C2A9BA681BE14D8B7ADA0A8863E52B8EDEF9F2A96539587E6781988EA51C4F",
-      "sizeBytes": 24493281
+      "sha256": "46081B79409963AE4FDB605295CC44106CBC2CD5268AEF205B2F1932FC706E4C",
+      "sizeBytes": 24493277
     }
   }
 }
