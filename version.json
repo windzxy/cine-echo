@@ -1,27 +1,27 @@
 {
-  "version": "5.9.0",
-  "buildNumber": 57,
+  "version": "6.0.0",
+  "buildNumber": 58,
   "releasedAt": "2026-12-16",
-  "title": "三遍精听通关庆祝弹窗（直达 Watchish 看全片 + 分享战报）、设置页 6 档默认语速与发布脚本 TLS 1.2 加固",
+  "title": "CineEcho 6.0 里程碑：台词逐句时间码与跟读/听写微徽章、详情页学习投入概览与发布脚本代理穿透核验",
   "notes": [
-    "三遍精听通关庆祝升级为柔和底部弹窗，清晰呈现本片句数与语速战果，支持一键直达 Watchish 看完整原片或复制通关战报。",
-    "学习偏好「默认语速」新增 0.65x 逐词辨音与 1.15x 进阶挑战档位，与影院精听工坊无缝对齐。",
-    "自动化发布管线强制启用 TLS 1.2，确保 jsDelivr 边缘缓存刷新与 GitHub Range 206 核验零误报通过。"
+    "台词精解面板每句卡片新增精准时间码（如 00:12）以及已跟读（翡翠麦克风）、已听写（影院金笔）微徽章，「听 / 说 / 写」逐句掌控状态一目了然。",
+    "影院详情预览新增本片学习投入摘要晶片（总句数 · 预估秒数 · 核心表达数），开启精听前精准规划碎片时间。",
+    "自动化发布管线原生支持代理穿透刷新 jsDelivr CDN 并执行 Range 206 远端校验，确保双通道发布零告警。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "297B020A1EA5881619DA93F6F8EE680EFEDD490F4438BABA23D640D60B951E45",
+      "sha256": "07297B35129A9DAAB7C33DA09FBDA0D12CA413E50459AF838A7E80F13FAADE4D",
       "sizeBytes": 23060126
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "50EA2297E0763A8696F835BAB25E3BD430A9C68C2A2E3AFF585CF68B92E4C5DC",
-      "sizeBytes": 20785868
+      "sha256": "DBAFE607E87941A1EB94F3907BC74B99C76D09E45EFD38323C53595355AD4BBE",
+      "sizeBytes": 20785864
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "3E9E8D7FD7D6E585F9B10C4A39F6B2AEA3EB81C99CD7E95CBA627508A2CF9C46",
+      "sha256": "DF8AFB4D7444494F61D70335BC7B79A70BDBB0CB2485BBABFF45FD9A78818534",
       "sizeBytes": 24493277
     }
   }
