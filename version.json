@@ -1,28 +1,28 @@
 {
-  "version": "8.1.0",
-  "buildNumber": 79,
+  "version": "8.2.0",
+  "buildNumber": 80,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 8.1：剧本时间轴长按复制、单篇地道表达 Markdown 批量导出与学习战报一键分享",
+  "title": "CineEcho 8.2：听写实时词数校验与一键清空、精听路线离线/联动角标与进度条、54/54 全绿单测",
   "notes": [
-    "影院字幕台「复制本句」新增轻触震动与长按「剧本时间轴格式」复制（含 [MM:SS] 角色名与双语台词），方便影迷整理笔记。",
-    "剧场预览页「核心地道表达」新增「复制全部」一键批量导出 Markdown 词汇清单，轻松粘贴至 Notion/Anki/Obsidian。",
-    "「学习统计」卡片顶部新增「复制学习战报」一键分享按钮（含段位、连胜、周势能与历史单日峰值），并新增周势能计算单测（53/53 全绿）。"
+    "听写工坊输入框新增「一键清空」按钮与实时「已输 N / M 词」翠绿达标提示，防止漏写虚词，并抽离 DictationReportView 优化模块规模。",
+    "影院首页「今日精听路线」卡片新增 Watchish 联动 / 本地离线徽章及底部 2.5px 精通度进度条，通勤与联动学习一目了然。",
+    "新增 recommendCefrStudyLevel 自适应 CEFR 推荐梯度单测，全工作区自动化测试增至 54/54 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "E5DDBE736BEBD8A8D39635B6C1EE21F629DBD6B7B64DCAB9A20ADF92F377AB14",
-      "sizeBytes": 23125998
+      "sha256": "8CFAFCB710C629A724203B200766E10D3ADC49DF4256240F8FC6D006C7DD16B6",
+      "sizeBytes": 23126066
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "1C552C842B23CE1FC0498F7A22F7350135349111F91F2D33213C6A44D5F8F00C",
-      "sizeBytes": 20835356
+      "sha256": "B83F149ED5812B21D3FAE4569D3CBCC2F04564EA266149CAF4885B7CE1C4DB7B",
+      "sizeBytes": 20851808
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "3DC2D7885B08DC4405F8312E641979188319E5669678A6DC472F8801CB07777A",
-      "sizeBytes": 24559153
+      "sha256": "ED582F8A3FE66CD4200CE7B1DA03439A7526F1A2A4B2F68FB451C76F3DCA521E",
+      "sizeBytes": 24559221
     }
   }
 }
