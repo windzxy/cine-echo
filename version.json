@@ -1,27 +1,27 @@
 {
-  "version": "6.9.0",
-  "buildNumber": 67,
+  "version": "7.0.0",
+  "buildNumber": 68,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 6.9：影院全文台词跨片搜索、云同步密码显隐切换与微习惯详情盲盒直达",
+  "title": "CineEcho 7.0 里程碑：第二遍纯英字幕「偷看中译 2.5 秒」、Watchish 第 10 部无硬字幕联切达阵与 43/43 全绿验证",
   "notes": [
-    "影院搜索栏全面升级为「片名 + 核心词组 + 全片中英台词」全文检索，记住一句经典电影台词即可秒搜原片精听。",
-    "云端同步登录/注册弹窗新增密码显隐眼睛按钮与输入法下一步联动，移动端输密码更从容。",
-    "每日微习惯进度详情底窗新增「盲盒随机精听一课」快捷入口，达标打卡一步直达。"
+    "电影级字幕台在第二遍（纯英沉浸）新增「偷看中译」微交互：遇生难句轻点即展示中文译文并附金色 2.5 秒倒数进度条，超时或切句自动重隐，零摩擦守住纯英精听心流（工坊舞台与真全屏影院双端生效）。",
+    "Watchish 无硬字幕联动切片突破双位数里程碑：新增第 10 部通过实时 OCR 闸门与 3/3 帧视觉抽检的干净原片切片《钢铁之泪 · 记忆回溯之谜》，云端片库达 84 部 100% 无硬字幕原声课。",
+    "新增 core_ui 字幕台第二遍偷看中译自动化组件测试，全工作区测试跃升至 43/43 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "74FC7F4A7B4831DB2E9929BC75B464598F8611418D180CA0EF700FC181DFA453",
+      "sha256": "FF18E7B751F07DBD46A351D3FE7C600F8EC4B6B1E723955567E0A11BD4DDBC44",
       "sizeBytes": 23060358
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "2769339AFCFF3D493EC48D78E946FB33877543628989FD5F0B331E3BD6CA86AA",
+      "sha256": "5C1F80345E4E9F1B820D9ECF7CCB6896D3137538E4FA17AE1FCBB044097AD467",
       "sizeBytes": 20835248
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "27D3BCE94D3DAC391B81D0CA2BB57142DA209491F5CAB678A15D3E74749A5FB3",
+      "sha256": "EB076469EAF0E0D5F3F6348C2CA78C2CA61AD200C8BDAAFFEACB42A9B2133AB6",
       "sizeBytes": 24493509
     }
   }
