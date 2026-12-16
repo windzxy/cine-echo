@@ -1,29 +1,29 @@
 {
-  "version": "2.5.0",
-  "buildNumber": 23,
+  "version": "2.6.0",
+  "buildNumber": 24,
   "releasedAt": "2026-12-16",
-  "title": "多句 A–B 自由区间循环、个人收词专属管理、听写过关直通下一句与通关 Watchish 联动引导",
+  "title": "语料闪卡精准直跳原片该句、影院精听段位与 XP 成长条、片库「待通关」筛选与深链词句定位",
   "notes": [
-    "影院工坊新增「A–B 区间」多句自由循环：点选起始 A 句与终止 B 句，即可反复精听整段电影对手戏，支持叠加「跟读留白」回声停顿。",
-    "语料中心「全部表达」新增「仅看我的收词」专属筛选芯片与移出操作，集中管理在电影字幕中点选收藏的个人生词卡。",
-    "听写与单词拼图过关后，批改报告内直接提供「下一句挑战」拇指快捷按钮，保持心流不断档。",
-    "完成三遍精听通关后弹出柔和庆祝横幅，并一键引导前往 Watchish 观看完整原片。"
+    "在语料中心（闪卡或全部表达）点击任意词卡的「回原片重听」，自动精准定位并跳转至该词在原片中出现的那一句台词，不再从头翻找。",
+    "「我的」档案英雄卡升级动态精听段位系统（Lv.1 影院新星 → Lv.5 影语大师）与 XP 进阶进度条。",
+    "影院片库筛选条新增「待通关」芯片，一键隐藏已 100% 掌握的片段，专注未通关新鲜语料。",
+    "cineecho://clip 深链新增 ?q= 与 ?line= 精准定位参数透传，支持外部与 Watchish 联动直达目标台词。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "664112D4C73B3416F2E69ECE8E0A917167E04E567CBA486523B27A6333D085EF",
+      "sha256": "054FB29A5357FAFB114CD8CCB4397A9F7694C12DF4F5831756F7C48F8A024B9B",
       "sizeBytes": 22860294
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "9BB675715114DA29AEDEE4ADE91A22FE241A6B02CA98FEBDC62A8E79562B293D",
-      "sizeBytes": 20536884
+      "sha256": "266D627EF29F38C9861F0B479710BB05FB2E9E54F7A8D3AB3F9E2A7F99F97CB6",
+      "sizeBytes": 20536880
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "19D3D5D76174E70DC03A1E2CAC04B90B67F2E165E3E0767E2D15235881DD7C3E",
-      "sizeBytes": 24293445
+      "sha256": "2CCDCC236E44CA78CBFED9BBCCF7BDBE22735583857CA1D61AABD7BCD8312A85",
+      "sizeBytes": 24293449
     }
   }
 }
