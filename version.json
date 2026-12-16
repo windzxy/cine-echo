@@ -1,28 +1,28 @@
 {
-  "version": "3.9.0",
-  "buildNumber": 37,
+  "version": "4.0.0",
+  "buildNumber": 38,
   "releasedAt": "2026-12-16",
-  "title": "精听听写一键跳至下一未过关句、任意单词英美口音即时对比与首页 Watchish 联动直达入口",
+  "title": "CineEcho 4.0 大师版：语料闪卡「自动磨耳」免手持轮播、CEFR 听力定级指南与安全重置进度",
   "notes": [
-    "精听听写批改区在当前句过关后自动浮现「跳至第 N 句」未听写捷径，全句达标呈现「🎉 全部听写通关」庆祝提示。",
-    "点查字幕任意单词弹窗新增「对比英音 / 对比美音」一键切换朗读芯片，1 秒听辨英美发音差异。",
-    "影院首页「今日 3 分钟精听路线」顶栏新增「Watchish N 片 →」直达筛选入口，一键聚焦全部双向联动原声切片。"
+    "语料闪卡全新推出「自动磨耳」通勤免手持语音轮播，自动朗读词组与电影原片例句并定时切换下一张，走路乘车免触屏高效磨耳朵。",
+    "个人档案学习统计新增「CEFR 听力定级指南」，根据 A2 → B1 → B2 → C1 各梯度掌握度自动推荐下一阶段主攻等级。",
+    "进度备份对话框新增双确认「重置学习记录」安全护栏，仅清空打卡/跟读/听写进度，完整保留主题外观、网络线路、每日目标与自建导入剧集。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "CBACE1948CA27BFFA79B72C3ED16C39D71668555BC681D114B0C4A50995D2BA6",
-      "sizeBytes": 22926938
+      "sha256": "856B94C6DFA4AA9ADF649205325F2F6ADA6822075D164BC2C381F5B6A85F99A1",
+      "sizeBytes": 22926998
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "D674037DE32302996D3D78253D978AC4BDDEA10566709FEE0C069CA734B6F1CA",
-      "sizeBytes": 20685444
+      "sha256": "9A875EB06F574D71C1068C74F84D87F24049B6FBA9039C62DA95EFE5FB6E4507",
+      "sizeBytes": 20685504
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "4203366B251659C64E19751D44F23AAF619CB1FAD24B66DC2E51AA42C4C35D6C",
-      "sizeBytes": 24360089
+      "sha256": "86602DB68BF55D47B9150B022D77CD6C5EC1B9FCB289D3A4B922F9B8F6D9432F",
+      "sizeBytes": 24360149
     }
   }
 }
