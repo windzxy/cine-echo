@@ -1,27 +1,27 @@
 {
-  "version": "4.0.0",
-  "buildNumber": 38,
+  "version": "4.1.0",
+  "buildNumber": 39,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 4.0 大师版：语料闪卡「自动磨耳」免手持轮播、CEFR 听力定级指南与安全重置进度",
+  "title": "字幕台一键复制本句（舞台+真全屏）、闪卡顶栏英美口音即时对比与片库「已通关」荣誉视图",
   "notes": [
-    "语料闪卡全新推出「自动磨耳」通勤免手持语音轮播，自动朗读词组与电影原片例句并定时切换下一张，走路乘车免触屏高效磨耳朵。",
-    "个人档案学习统计新增「CEFR 听力定级指南」，根据 A2 → B1 → B2 → C1 各梯度掌握度自动推荐下一阶段主攻等级。",
-    "进度备份对话框新增双确认「重置学习记录」安全护栏，仅清空打卡/跟读/听写进度，完整保留主题外观、网络线路、每日目标与自建导入剧集。"
+    "双语字幕台在第二/三遍模式下新增轻量「复制本句」胶囊，常规舞台与真全屏影院均可一键复制当前电影台词。",
+    "语料闪卡顶栏新增「对比英音 / 对比美音」快捷朗读按钮，刷词时一秒辨析英美口音差异。",
+    "影院片库新增「已通关」荣誉筛选视图，100% 掌握的电影卡片自动点亮 🏆 皇冠徽记。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "856B94C6DFA4AA9ADF649205325F2F6ADA6822075D164BC2C381F5B6A85F99A1",
+      "sha256": "59548B9F5B1D4EF5C233DEB07500850486410B985BCB5A0E13222611A2607B39",
       "sizeBytes": 22926998
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "9A875EB06F574D71C1068C74F84D87F24049B6FBA9039C62DA95EFE5FB6E4507",
+      "sha256": "11CECB88D15834BACD38F5E5A74CA7E4868F76B009D29EA24BB8C31742655141",
       "sizeBytes": 20685504
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "86602DB68BF55D47B9150B022D77CD6C5EC1B9FCB289D3A4B922F9B8F6D9432F",
+      "sha256": "AEF2FBF2092E3FC7BD7F2BC10C22E413E4B701D873B2337D6100B9C1BAEE9A56",
       "sizeBytes": 24360149
     }
   }
