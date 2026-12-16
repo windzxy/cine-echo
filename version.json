@@ -1,27 +1,27 @@
 {
-  "version": "8.5.0",
-  "buildNumber": 83,
+  "version": "8.6.0",
+  "buildNumber": 84,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 8.5：测速最快节点一键套用、Watchish 搜片接力联调测试与每日达标翡翠庆祝环",
+  "title": "CineEcho 8.6：字幕导入 BOM/WebVTT/ASS 清洗、存储色点图例、云端恢复防误覆保护与 58/58 全绿单测",
   "notes": [
-    "网络加速测速完成后，新增「一键套用」最快节点按钮，且点击任意可达测速节点徽章即可秒切对应加速线路。",
-    "设置页「Watchish 联动诊断」新增「测试搜片接力」按钮，一键演练跨 App 深链搜片与包名兜底+剪贴板自动接力。",
-    "首页每日习惯进度环达标后自动亮起翡翠绿描边与对勾徽章；新增连续打卡天数计算单测（含昨日宽限日与断签归零，57/57 全绿）。"
+    "SrtParser 全面升级：支持自动剔除 UTF-8 BOM、WebVTT 文件头及 ASS/SSA 样式标签（如 {\\an8}、{\\fn...}），真实外挂字幕导入零乱码。",
+    "存储缓存卡片三项列表新增与顶部三色占比条一一对应的圆点图例（蓝=影片 / 金=录音 / 绿=安装包），空间占比更直观。",
+    "云端同步「云端恢复」新增二次确认防误覆盖弹窗，保护本机学习进度；新增 WebVTT/ASS 清洗单测（58/58 全绿）。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "61C1F8BB4CB76936A8E0A567676C2068A773A355F622A884A11FADF8E16D6C5D",
+      "sha256": "11D085D673F46C42B3968A1AEC23171BEC77779F3DB6A29BC0376B893F9D949C",
       "sizeBytes": 23126114
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "90BA5048296EDFC028C5D70BEAE7AC6AD058A49BE5B5ACC4056B777268400763",
+      "sha256": "6712F9384C95426D71822616FA675B3C8E6C2C2C6BF1F71E25BEAA7DF485028C",
       "sizeBytes": 20851860
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "06BD8582B9522BC0DFABC5ACCD0CCF74B72F92B4801FA1ECBCE17B90AF025BF9",
+      "sha256": "DD2FFFA58E8D1B70B8F610F122CCFAD7C31AB21A10BF24BABA3D015AB2948A56",
       "sizeBytes": 24559269
     }
   }
