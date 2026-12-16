@@ -1,28 +1,28 @@
 {
-  "version": "3.3.0",
-  "buildNumber": 31,
+  "version": "3.4.0",
+  "buildNumber": 32,
   "releasedAt": "2026-12-16",
-  "title": "单词拼图提示下一词、完整 Markdown 精听手册导出、精听勋章墙与闪卡键盘快捷键",
+  "title": "搜索空态直连 Watchish 搜片、语料闪卡星标难词专场与单课双语精听讲义一键复制",
   "notes": [
-    "单词拼图听写新增「提示下一词」阶梯辅助，卡壳时精准填入下一个正确单词而不剧透整句。",
-    "一键导出 Markdown 精听手册全面升级，自动整合「星标难词与个人收词 + 收藏电影金句 + 我的句型仿写」，方便贴入 Notion / Obsidian。",
-    "个人档案学习统计新增 6 大「精听勋章」里程碑墙；语料闪卡支持平板/桌面键盘快捷键（Space 翻面 / ← 巩固 / → 掌握 / S 朗读）。"
+    "影院片库搜索未命中时，自动呈现「去 Watchish 搜索《关键词》」直达按钮，将搜索空态升级为无缝生态联动入口。",
+    "语料闪卡新增「星标专场」筛选芯片，随时一键开启重点难词考前特训，无需等待艾宾浩斯到期。",
+    "影院工坊第二/三遍台词顶栏新增「复制本课双语精听讲义」按钮，一键输出含语速 WPM、逐句双语、连读提示与词组笔记的 Markdown 讲义。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "C37A943603941132D8BD671783E5521F6B1F277DA9BD439C21220EB73E47F063",
-      "sizeBytes": 22926462
+      "sha256": "E58F8C39640160DAB1A7EEBF7C6569656099142ED04B972EAB42DC554CFAEE9F",
+      "sizeBytes": 22926542
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "E16EF787F98CAC633951B0A112A9C966A6EBEB4021AE9FC3363636DEF2BB1720",
-      "sizeBytes": 20635820
+      "sha256": "D79BA0A485883A422DB741198FF37663192DE7B99945223BAE42133C0F2A660B",
+      "sizeBytes": 20635896
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "894A25A92EBDDB3FDA9675D58DDE8FEC8EFC3320A0B00EF0E5E33881957B019D",
-      "sizeBytes": 24359617
+      "sha256": "5C82BA0EE48D994F4DB10376D659E3E1A219ACD92FF164FDC57D867226DC73EA",
+      "sizeBytes": 24359693
     }
   }
 }
