@@ -1,27 +1,27 @@
 {
-  "version": "4.8.0",
-  "buildNumber": 46,
+  "version": "4.9.0",
+  "buildNumber": 47,
   "releasedAt": "2026-12-16",
-  "title": "精听台词跳句选择器（盲听保密）、闪卡本轮牢记率实时统计与个人页一键同步云端片库",
+  "title": "听写错词一键点查收词闭环、今日影语一键复制与服务端 Watchish 片源发现降级回退",
   "notes": [
-    "影院精听播控条新增「跳句 N/M」选择器，一键跳转本片任意台词并精确定位时间戳；第一遍盲听模式严格隐藏英文剧透。",
-    "艾宾浩斯闪卡快刷新增本轮已刷词数与实时牢记率（XX%）统计，清零全部待复习词卡时弹出专属战果总结。",
-    "个人中心顶栏新增「同步云端无硬字幕片库」快捷按钮，随时拉取经 OCR 硬字幕闸门认证的最新 Watchish 联动切片。"
+    "听写批改结果的所有单词块支持点击直达电影词典弹窗，一键对比英美口音、0.72x 重听原句并收入个人生词本，彻底打通「听写错词 → 艾宾浩斯闪卡」闭环。",
+    "影院首页「今日影语」金句卡片新增一键复制图标，方便将中英电影金句与出处分享至笔记与社交动态。",
+    "服务端 Watchish 片源发现引擎修复空隔离视图回退逻辑，确保稳定发现 132+ 部最新 2026 影视片单并接受 OCR 硬字幕闸门把关。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "79766B2D6E19CC2E4703F552EE0D94966AFA2307AE4008149E92FD9AED394FD9",
+      "sha256": "6777E7D8750871CD31022617D16695AFD3D95CFE4C41422EB9B65AC07E95BB8D",
       "sizeBytes": 23059462
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "25D4C6B21FE9ED0E4AD151C4E4822F0877F1C08A4C691CA41E9A7710C89C3991",
+      "sha256": "EA76FAC31076ED546F551320A153B64BFE565DE86E8501C9D54812A45C5CA3BF",
       "sizeBytes": 20752432
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "75BB5CB6A504B131F30AD63D503640F0150478B3EE7C5693411A040022101FC1",
+      "sha256": "513B3A1892A63ABE38952423DA47F01028C77573115CDAE204D5C4DC6646C441",
       "sizeBytes": 24492613
     }
   }
