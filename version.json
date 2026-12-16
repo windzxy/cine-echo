@@ -1,28 +1,28 @@
 {
-  "version": "5.5.0",
-  "buildNumber": 53,
+  "version": "5.6.0",
+  "buildNumber": 54,
   "releasedAt": "2026-12-16",
-  "title": "句型仿写实时词数与一键「填入句型」、闪卡电影例句 0.75x 慢读与更新页双认证徽标",
+  "title": "影院播控 7 档精细语速（0.65x 逐词辨音至 1.25x 母语极速）、Watchish 联动专场横幅与近 7 天日均精听频率",
   "notes": [
-    "地道句型仿写工坊新增实时英文词数统计（满 5 词点亮「✓ 句长扎实」）与一键「填入句型」脚手架，造句输出更流畅。",
-    "艾宾浩斯闪卡翻面后的原片电影例句新增 0.75x 慢速朗读按钮，方便在真实电影语境中听清连读细节。",
-    "版本更新卡片新增「无硬字幕 OCR 认证」与「Watchish 双向联动」专属状态徽标。"
+    "影院精听播控条倍速菜单扩容至 7 档（0.65x 逐词辨音 / 0.72x / 0.85x / 0.95x / 1.00x / 1.15x / 1.25x 母语极速），适配从零基础听写到母语冲刺全阶段。",
+    "影院片库切换至「Watchish」筛选时新增金色联动专场说明条，直观呈现无硬字幕 OCR 认证切片数与秒级回跳完整原片能力。",
+    "个人中心「学习统计」新增近 7 天日均精听互动频率指标，日常学习节奏一目了然。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "7AD3DC695CE1666AA969999325168900005226E554929465A046B8E2E08B4452",
+      "sha256": "D9B7D809F6B0E4D6D398AF7480D1AFADAB56FA9EAACB5D3BA8F5915479CBD222",
       "sizeBytes": 23060126
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "B654FC4127E47AD2B023D32896500414996A26A6553C7FB0003A63E8C98AE60D",
-      "sizeBytes": 20785864
+      "sha256": "CAD7851A1FAC416E94365D1D6E610CB1A74CE9FCC86BDAC083DF5CF5A6570621",
+      "sizeBytes": 20785868
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "469A9441189D9DB5AE397F86B408387204D2952196A26B047CCA15ACA6E401D5",
-      "sizeBytes": 24493277
+      "sha256": "50C2A9BA681BE14D8B7ADA0A8863E52B8EDEF9F2A96539587E6781988EA51C4F",
+      "sizeBytes": 24493281
     }
   }
 }
