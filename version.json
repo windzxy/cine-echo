@@ -1,29 +1,28 @@
 {
-  "version": "2.6.0",
-  "buildNumber": 24,
+  "version": "2.7.0",
+  "buildNumber": 25,
   "releasedAt": "2026-12-16",
-  "title": "语料闪卡精准直跳原片该句、影院精听段位与 XP 成长条、片库「待通关」筛选与深链词句定位",
+  "title": "睡前/通勤精听定时器、听写与跟读本片实时进度条、Watchish 一键选片入口与 cineecho://lexicon 深链",
   "notes": [
-    "在语料中心（闪卡或全部表达）点击任意词卡的「回原片重听」，自动精准定位并跳转至该词在原片中出现的那一句台词，不再从头翻找。",
-    "「我的」档案英雄卡升级动态精听段位系统（Lv.1 影院新星 → Lv.5 影语大师）与 XP 进阶进度条。",
-    "影院片库筛选条新增「待通关」芯片，一键隐藏已 100% 掌握的片段，专注未通关新鲜语料。",
-    "cineecho://clip 深链新增 ?q= 与 ?line= 精准定位参数透传，支持外部与 Watchish 联动直达目标台词。"
+    "影院工坊新增「定时停止」（5 / 10 / 15 / 30 分钟），到点自动温柔暂停原声与朗读，通勤与睡前盲听无忧。",
+    "「影子跟读」与「精听听写」实验室顶部新增本片实时进度条，直观展示当前片段已完成的跟读与听写句数。",
+    "影院首页顶栏新增一键前往 Watchish 选片入口（watchish://home），同时扩展 cineecho://lexicon 深链直达每日艾宾浩斯闪卡。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "054FB29A5357FAFB114CD8CCB4397A9F7694C12DF4F5831756F7C48F8A024B9B",
-      "sizeBytes": 22860294
+      "sha256": "38E0E6E08EE384E870087343359FC1FA6B024448F36B05509E3599C96445437B",
+      "sizeBytes": 22860382
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "266D627EF29F38C9861F0B479710BB05FB2E9E54F7A8D3AB3F9E2A7F99F97CB6",
-      "sizeBytes": 20536880
+      "sha256": "00660BFD2275E3ECE4449D4E562C27D91C6E3E55E8C0816141018B43F37D3998",
+      "sizeBytes": 20569736
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "2CCDCC236E44CA78CBFED9BBCCF7BDBE22735583857CA1D61AABD7BCD8312A85",
-      "sizeBytes": 24293449
+      "sha256": "B8F22126F5018F7871CA7711B30F7B98710ABFD8EB54C734200601873CAD0B45",
+      "sizeBytes": 24293537
     }
   }
 }
