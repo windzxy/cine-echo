@@ -1,28 +1,28 @@
 {
-  "version": "3.6.0",
-  "buildNumber": 34,
+  "version": "3.7.0",
+  "buildNumber": 35,
   "releasedAt": "2026-12-16",
-  "title": "本片台词句内快搜、整片连读/弱读语音密度诊断与个人近 7 天学习势能对比",
+  "title": "影院顶栏本片掌握度诊断弹窗、单课词组一键全星标与历史累计精听时长 KPI",
   "notes": [
-    "台词精解面板新增可折叠「搜索本片台词」快搜栏，支持按英文词组、中文或角色名实时筛选并一键跳播对应句。",
-    "新增整片「连读/弱读密度」语音诊断芯片（如连读密集 / 自然语流 / 咬字清晰），在 WPM 语速之外进一步量化真实连读听感难度。",
-    "个人档案学习统计新增「近 7 天滚动势能对比」（较上周增幅），直观呈现持续进步趋势。"
+    "影院工坊顶栏「进度 X%」徽标支持点击弹出「本片掌握度诊断」面板，一屏纵览三遍打卡、影子跟读、精听听写、收藏金句与语速/连读密度，并直连 Watchish 看全片或一键复制双语讲义。",
+    "台词精解底部「本课地道词组笔记」新增「一键全星标」按钮，一次将整课核心表达批量加入「语料 → 星标专场」特训。",
+    "「我的」英雄档案卡升级展示历史累计精听专注分钟数、全库课数与收藏电影金句数。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "F9CECD1B34D3924674C5DF96848420F29676F1EEB96A6F2D875FD6B9AAD0E8E0",
-      "sizeBytes": 22926622
+      "sha256": "C8735A1299A3318EACEA832A03E522F79AE4872B36DE2A2DD97C50FA806B756D",
+      "sizeBytes": 22926654
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "787FCC69872B77CD25CFDE92B8E133F6790553E10E3E0F1F91AB36FAB19EB4EC",
-      "sizeBytes": 20668744
+      "sha256": "A8AAB5A4D6267107D3802D080FA60B52E3995C08E0EA09F707AA979116D1EEC9",
+      "sizeBytes": 20668776
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "57712F5E12C199A7F7CC1CDD030261240F9AE345A25EE2D81708D0BB1520B880",
-      "sizeBytes": 24359773
+      "sha256": "286CA65A2FA5EBD263A361C862E405641DB58B7FBB7AF23A2F88F2409B241847",
+      "sizeBytes": 24359805
     }
   }
 }
