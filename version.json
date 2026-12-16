@@ -1,28 +1,28 @@
 {
-  "version": "3.0.0",
-  "buildNumber": 28,
+  "version": "3.1.0",
+  "buildNumber": 29,
   "releasedAt": "2026-12-16",
-  "title": "今日 3 分钟精听路线、原声 WPM 语速诊断、台词逐句 0.75x 慢听与闪卡听音自动连播",
+  "title": "电影金句一键收藏夹、影院片库多维排序与自定义每日精听目标",
   "notes": [
-    "影院首页全新推出「今日 3 分钟精听路线」三站式精听导航（盲听热身 → 核心进阶 → Watchish 联动/实战冲刺），实时标注每片原声语速 WPM。",
-    "新增 CinemaClip 实时 WPM 语速诊断（慢速清晰 / 电影常速 / 原声疾速），帮助学习者科学挑选匹配当前听力的原声片段。",
-    "台词精解面板支持每句独立 0.75x 慢速重听与列表内任意英文单词点查；语料闪卡新增顶栏一键星标与「听音盲测」自动连播下一张。"
+    "台词精解面板每句新增「收藏为电影金句」书签按钮，并在「语料 → 句库」沉淀电影金句本，支持常速/0.75x 慢听、双语一键复制、直达原片该句与云端/JSON 备份。",
+    "影院片库新增多维排序（默认排序 / 语速慢优先 / 待攻克优先 / 短片优先），片库卡片同步标注原声语速 WPM。",
+    "「学习与外观」设置页新增自定义每日精听目标（轻松 5分 / 标准 10分 / 进阶 15分 / 冲刺 20分），实时联动微习惯环与学习统计。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "CDDFF190CF763E1DA888194CD5DAECD9EB6D94B09DA78287B6C73DAD8FF57C28",
-      "sizeBytes": 22860806
+      "sha256": "5EC734CD719716BDE5C15A7B221D90B0A44364CAF33435C47B2D4BCD850BFE69",
+      "sizeBytes": 22860930
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "B191A945022D73975113D2A77B8C7C657E1056725618916387BE400AFD698243",
-      "sizeBytes": 20586544
+      "sha256": "6418448F3F35942820F173B845495C58B3BEDC7352F27FE912F18C1017563AFB",
+      "sizeBytes": 20619436
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "88745AEC908737D3D6F45FCB03B1C867F6673F5DFCBBFBF0FB27234CDC63FCE0",
-      "sizeBytes": 24293957
+      "sha256": "127F19A2E9A6FB21272BEE0F2FE3F877D99418E9DB85F343A49B3ECEC49EC21D",
+      "sizeBytes": 24294081
     }
   }
 }
