@@ -1,27 +1,27 @@
 {
-  "version": "6.5.0",
-  "buildNumber": 63,
+  "version": "6.6.0",
+  "buildNumber": 64,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 6.5：单词拼图长按听读音与进度条、盲听快测通关进度条及不可变标签远端校验",
+  "title": "CineEcho 6.6：金句句库直达 Watchish 原片秒位、闪卡快刷预计耗时与语料资产总览底窗",
   "notes": [
-    "单手通勤「单词拼图」新增可视化拼句进度条，并支持长按任意待选英文词块以 0.78x 慢速朗读单字发音，边拼边辨音。",
-    "第一遍「盲听大意快测」新增可视化通关进度条（命中 X/3 即自动通关打卡），让盲听成就感触手可及。",
-    "自动化发布脚本升级为优先对不可变版本标签链接执行 Range 206 核验，彻底消除 GitHub 分支边缘缓存延迟误告警。"
+    "语料中心「电影金句收藏」针对 Watchish 联动金句新增金色电视图标，支持按该句时间码一键秒级直达 Watchish 完整原片。",
+    "艾宾浩斯闪卡快刷顶栏新增预计完成时间（如「剩 8 张 · 约 2 分」），通勤碎片时间精准掌控。",
+    "语料中心右上角掌握度徽标升级为可点击按钮，轻点展开「我的语料资产总览」底窗（掌握/待复习/收词/星标/金句/仿写一目了然，一键导出 Markdown 手册）。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "6427A14ED4D9AB4B8A8E5D9B442E3FEBAD9905BD20BC0887A869F856C61D1F45",
-      "sizeBytes": 23060262
+      "sha256": "C8B473C02C3A8DDEF66DEA74B8630160707D39EC8971F04C8EA901F88CBE1BDC",
+      "sizeBytes": 23060258
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "8C8B66D8B4601DB68B1B4BFDF3BFB78D83A31409D6BFCAE6BF85B19C33F21DCC",
+      "sha256": "159B7139924D97BEC9142628FF879D7F038E7B6DC3BDA00D9EE9E5A491E9FB0E",
       "sizeBytes": 20802384
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "FB2697D0A1E248303FEE4386D7EBC4FBF6FA8CE032A4AD851823FD7610C8A46E",
+      "sha256": "4D10F49EAA5F416217ACC10025D4D40012298CFBB083CAC216809EC5A045ADBE",
       "sizeBytes": 24493413
     }
   }
