@@ -1,27 +1,27 @@
 {
-  "version": "7.1.0",
-  "buildNumber": 69,
+  "version": "7.2.0",
+  "buildNumber": 70,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 7.1：语料搜索一键清空、详情页表达卡整行听音与长按复制及连读标注组件单测",
+  "title": "CineEcho 7.2：金句连听实时曲目进度、仿写句单条复制与台词精解栏一键复制 SRT",
   "notes": [
-    "语料中心「全部表达」搜索框新增一键清空按钮与控制器双向同步，高频检词切换更干脆。",
-    "影院详情预览「核心地道表达」列表支持整卡轻点即刻朗读发音、长按一键复制词条释义，操作范围大幅扩大。",
-    "新增 PhoneticSubtitleText 连读弧线（‿）渲染组件测试，全工作区自动化测试升至 44/44 全绿。"
+    "金句收藏「连听金句」播放时按钮实时显示当前曲目进度（如「停止 (2/6)」），通勤磨耳心中有数。",
+    "「我的仿写句库」每条造句新增一键复制按钮（自动附带原片片名与关联句型），方便分享复盘。",
+    "影院「听 · 台词精解」顶栏新增「复制本课 SRT」快捷图标，学习中无需跳页即可导出双语时间码字幕；全工作区单测增至 45/45 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "6699423AD0B74F865B48161E1A45BB303E6C18076DB2468ECCEA340BBD4E53B2",
+      "sha256": "211606D7A42FE3F52C4052F7BFFEC1F916EAB556FC7951235FEE02A5FCDC871B",
       "sizeBytes": 23060358
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "6C0C85E1C0F3E7FA71BD1F3A3FB79F6601D073E0C29AF2D7A7153530C31D2D5D",
-      "sizeBytes": 20835252
+      "sha256": "E3D08DFDEEA166238586BFD5D5A83B6EA2F95D288FBDD91AA9F42A264F68B9A3",
+      "sizeBytes": 20835248
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "4F65E7EB4FA1CCE16DB1E0304BA53B036EBA4FA11D21CF4200FEC80CA25929DC",
+      "sha256": "F42D14A2CFC51AAEED69927FB463AD66FF95711740EE257AD22F1EEF6DA1627C",
       "sizeBytes": 24493509
     }
   }
