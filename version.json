@@ -1,28 +1,28 @@
 {
-  "version": "4.5.0",
-  "buildNumber": 43,
+  "version": "4.6.0",
+  "buildNumber": 44,
   "releasedAt": "2026-12-16",
-  "title": "字幕台「下一句提词预告」、语料掌握度状态筛选与本机 SRT 导入实时诊断",
+  "title": "影子跟读口语三要素自检、8 周学习热力图点击查明细与 Watchish 联动就绪横幅",
   "notes": [
-    "第二/三遍精听字幕台新增「下一句提词预告」，以柔和暗金单行提示即将到来的台词节奏；第一遍盲听模式严格隐藏，绝不剧透。",
-    "语料中心「全部表达」新增「待掌握 / 已掌握」状态筛选与实时计数，支持与星标难词、个人收词和三向排序自由组合。",
-    "本机导入剧集/字幕对话框新增实时 SRT 解析预览条，即时显示已识别句数、精准时长、预估语速（WPM）与中英双语检测状态。"
+    "影子跟读实验室新增「口语三要素自检条」（连读自然 / 语速同步 / 重音到位），三项全勾自动打卡本句跟读通关。",
+    "个人中心 8 周学习热力图支持点击任意日期方块，手机端直接展开当日精听/跟读互动次数明细。",
+    "影院详情预览新增 Watchish 双向联动就绪横幅，清晰展示秒级原片直达状态并支持一键复制 Watchish 深链。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "7ED76385CEEF157A9162CE686864BC5263655C357B1C0B1F1EE520B2FC5B58A7",
-      "sizeBytes": 22992982
+      "sha256": "C09D823C7EEF7D16E42829B34AF1EAA77FE0B51FC2A9EE02AFB4DD46930E1281",
+      "sizeBytes": 22993206
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "2CDE351D0823829CACAE7B0BE2D90BC60DEBC36CE5C2AF28A3EC5DA51C7C94E5",
-      "sizeBytes": 20718720
+      "sha256": "38F5042DDE30327EB00309C3A542517D1D280E79F1D61EDF88526295F1A81B7D",
+      "sizeBytes": 20735328
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "D17921FEADFD4E64E21A2A1E74215957CB1176B10C9BBF911AAD1E7F963E8E7B",
-      "sizeBytes": 24360597
+      "sha256": "C3779DA342CCEE6DC72ABEF3F83A1F1BB12558B76759E94BC5F9DD7EB6A22E8D",
+      "sizeBytes": 24426357
     }
   }
 }
