@@ -1,28 +1,28 @@
 {
-  "version": "7.4.0",
-  "buildNumber": 72,
+  "version": "7.5.0",
+  "buildNumber": 73,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 7.4：Watchish 播放秒位智能就近切片路由、片名回退深链与 47/47 全绿验证",
+  "title": "CineEcho 7.5：外部搜索深链直达（cineecho://search）、平板空态直达 Watchish 与 48/48 全绿验证",
   "notes": [
-    "双向深链路由升级：从 Watchish 携带播放秒数（t/sec/startSec）跳回 CineEcho 时，自动在同一部影片的多个无硬字幕切片中精准匹配时间最接近的场景；并新增片名（title）模糊回退匹配。",
-    "个人英雄档案副标题实时呈现已接入的 Watchish 联动切片数量，双 App 联动生态一目了然。",
-    "新增多切片秒位路由与片名回退自动化测试，全工作区测试跃升至 47/47 全绿。"
+    "新增外部搜索深链协议（cineecho://search?q=... 与 cineecho://theater?filter=watchish&q=...），Watchish 或系统快捷指令可一键携带片名/台词关键词直达已筛选影院。",
+    "平板与折叠屏右侧空态引导卡新增「去 Watchish 选原片同步」按钮，大屏端双 App 联动无缝衔接。",
+    "补齐搜索深链协议自动化测试，全工作区自动化测试增至 48/48 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "C9D380638F38D263488BE8B215439261CC9F1BD85E9169B8C5BECDCCCF54284B",
+      "sha256": "8A9F205F18534035A306B9C94BDF7F21A25D67195DFB41D66336E29EED8B7126",
       "sizeBytes": 23060358
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "85602093DD878647089E9A177DCADF2719626E05AEB59E18B79ADD66D2F0BB61",
+      "sha256": "0E73C1F29405260E1D792D899E823F10EB5928A3BCBB58EA3346E3394D46BDFB",
       "sizeBytes": 20835252
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "7F28ED056B35FBFD3C672151331F2A5B51B37EF9B73EDA60CDD206576A3D88D1",
-      "sizeBytes": 24493513
+      "sha256": "57FF77137E2A600FE09F2F431FEC078CF656225FAFFE026F821173ABED8B55C4",
+      "sizeBytes": 24559045
     }
   }
 }
