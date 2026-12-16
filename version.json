@@ -1,28 +1,28 @@
 {
-  "version": "5.4.0",
-  "buildNumber": 52,
+  "version": "5.5.0",
+  "buildNumber": 53,
   "releasedAt": "2026-12-16",
-  "title": "台词单句双语连读笔记一键复制、影院筛选栏「重置筛选」复位与存储页无硬字幕片库概览",
+  "title": "句型仿写实时词数与一键「填入句型」、闪卡电影例句 0.75x 慢读与更新页双认证徽标",
   "notes": [
-    "台词精解面板每句台词卡片新增一键「复制」按钮，一键带出英文原句、中文译文与连读弱读提示。",
-    "影院筛选栏任一来源、题材、难度或排序处于非默认状态时，自动展示「重置筛选」芯片，一键回到完整片库。",
-    "设置「存储」分栏新增「片库存储概览（100% 无硬字幕）」仪表面板，直观呈现总片量、内置离线、本机缓存与 Watchish 联动数量。"
+    "地道句型仿写工坊新增实时英文词数统计（满 5 词点亮「✓ 句长扎实」）与一键「填入句型」脚手架，造句输出更流畅。",
+    "艾宾浩斯闪卡翻面后的原片电影例句新增 0.75x 慢速朗读按钮，方便在真实电影语境中听清连读细节。",
+    "版本更新卡片新增「无硬字幕 OCR 认证」与「Watchish 双向联动」专属状态徽标。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "3219CD4B95FB1041D4F8326D0E6FE642AF72A9A2A55F9FC6E26948CC3D9E43E1",
-      "sizeBytes": 23059966
+      "sha256": "7AD3DC695CE1666AA969999325168900005226E554929465A046B8E2E08B4452",
+      "sizeBytes": 23060126
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "DE36C1287AD4629AAFBA41B660CA48C6AF8D0E190029FEAAC35348AFBA7DAA6C",
-      "sizeBytes": 20785708
+      "sha256": "B654FC4127E47AD2B023D32896500414996A26A6553C7FB0003A63E8C98AE60D",
+      "sizeBytes": 20785864
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "EFD6AB7636072E29FB2953FC226D3826B194A7E897976A62B66D901A13C04B6E",
-      "sizeBytes": 24493121
+      "sha256": "469A9441189D9DB5AE397F86B408387204D2952196A26B047CCA15ACA6E401D5",
+      "sizeBytes": 24493277
     }
   }
 }
