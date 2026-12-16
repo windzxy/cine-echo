@@ -1,26 +1,29 @@
 {
-  "version": "2.1.6",
-  "buildNumber": 19,
-  "releasedAt": "2026-12-07",
-  "title": "Watchish 雙向深鏈互通、專屬篩選、全屏直達原片與自動詞彙閃卡",
+  "version": "2.2.0",
+  "buildNumber": 20,
+  "releasedAt": "2026-12-16",
+  "title": "盲听防剧透遮罩、2.5秒偷看微交互、字幕任意点词即查、影语回声跟读留白与 Watchish 精准秒数联动",
   "notes": [
-    "新增 cineecho:// 雙向深鏈回跳、片庫 Watchish 專屬篩選與金標、全屏直達原片播放，以及 Watchish 切片自動提取高亮詞彙與艾賓浩斯閃卡。"
+    "盲听模式新增「偷看 2 秒」倒计时微交互（松手自动重新隐藏）与「防剧透遮罩」底部影院幕帘，彻底守护无字幕盲听体验。",
+    "字幕支持点击任意英文单词即查发音、语境与 0.75x 慢速重听本句。",
+    "新增「跟读留白」（影语回声模式）：单句循环结束后自动停顿 2.2 秒并提示开口跟读，再自动重播原声。",
+    "Watchish 一键看全片升级为精确秒数接续（自动叠加当前精听进度秒数）；服务端同步新增硬字幕 OCR 闸门与 2.39:1 黑边自动裁切修复引擎。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "BFC5FD3FF4A47F6DC762C89B86190DFABED9F7B90DA37DFEC7968551AD02D5C8",
-      "sizeBytes": 22728330
+      "sha256": "1DA58C597E7AF3378B99B715457F367B052A89E753A7BFDE669DE0FAF4975782",
+      "sizeBytes": 22794050
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "22599B3A156B207DC89140C083D87174C5763457BA040C56F95BF13442D0472D",
-      "sizeBytes": 20470452
+      "sha256": "DA072FD8DE904357A7D7E9A6BED9B592D4BFC5FBDF3042B6B18157D8F0927321",
+      "sizeBytes": 20487020
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "6BC0A3F51136C577B287E9D4389ED9E6BA738B0E0A1AAD0179A927CD206EBA18",
-      "sizeBytes": 24161481
+      "sha256": "9BCB8CF93CEBB9072F67F4E725F8D300C1DE3BB5D56A8D2A351095B20E1B94E8",
+      "sizeBytes": 24161665
     }
   }
 }
