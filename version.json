@@ -1,28 +1,28 @@
 {
-  "version": "6.4.0",
-  "buildNumber": 62,
+  "version": "6.5.0",
+  "buildNumber": 63,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 6.4：字幕导入一键粘贴剪贴板、影院工坊移动端导出 SRT 与精听路线难度/时长预览",
+  "title": "CineEcho 6.5：单词拼图长按听读音与进度条、盲听快测通关进度条及不可变标签远端校验",
   "notes": [
-    "本地剧集/字幕导入弹窗新增「粘贴剪贴板」一键按钮（窄屏自动折行防溢出），与「复制 SRT」或外部字幕形成 1 秒导入闭环。",
-    "影院工坊顶栏「掌握度诊断」底窗新增「导出 SRT」按钮，手机竖屏用户无需平板双栏也能一键导出当前片段的标准双语 SRT 字幕。",
-    "影院首页「今日精听路线」每站卡片新增 CEFR 等级、片长与句数微标，开练前一眼评估难度与投入时长。"
+    "单手通勤「单词拼图」新增可视化拼句进度条，并支持长按任意待选英文词块以 0.78x 慢速朗读单字发音，边拼边辨音。",
+    "第一遍「盲听大意快测」新增可视化通关进度条（命中 X/3 即自动通关打卡），让盲听成就感触手可及。",
+    "自动化发布脚本升级为优先对不可变版本标签链接执行 Range 206 核验，彻底消除 GitHub 分支边缘缓存延迟误告警。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "9EA2BAA3E400D795F02F04DC1950CA4075B086B9DE2FB3BE4521290871D50425",
+      "sha256": "6427A14ED4D9AB4B8A8E5D9B442E3FEBAD9905BD20BC0887A869F856C61D1F45",
       "sizeBytes": 23060262
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "7CC17356E8A1846769BC3B9EF6D14865B1151966CF50A35189A1BA7C7DE3ECF8",
-      "sizeBytes": 20802388
+      "sha256": "8C8B66D8B4601DB68B1B4BFDF3BFB78D83A31409D6BFCAE6BF85B19C33F21DCC",
+      "sizeBytes": 20802384
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "8BBF427A4FD07750F1F767BD660380F54CA7BABB62DD35877F33207CB43290C3",
-      "sizeBytes": 24493417
+      "sha256": "FB2697D0A1E248303FEE4386D7EBC4FBF6FA8CE032A4AD851823FD7610C8A46E",
+      "sizeBytes": 24493413
     }
   }
 }
