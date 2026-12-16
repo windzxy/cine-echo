@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -1554,6 +1554,734 @@
       "watchishMediaId": "VOD-1a158e8e9dca10",
       "watchishStartSec": 340,
       "watchishTitle": "镀金时代第四季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_tracker_s4",
+      "imitationPrompt": {
+        "pattern": "I can't find me, uh, I asked her, read it, read it, said you do this kind of thing.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I can't find me, uh, I asked her, read it, read it, said you do this kind of thing."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I can't find me, uh, I asked her, read it, read it, said you do this kind of thing.",
+          "id": "ws_2026_tracker_s4_l1",
+          "zh": "我找不到自己，呃，我问她，读一下，读一下，说你做这种事情。",
+          "endMs": 11690,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "can't"
+        },
+        {
+          "en": "You should call the police.",
+          "id": "ws_2026_tracker_s4_l2",
+          "zh": "我应该报警吗？",
+          "endMs": 12690,
+          "startMs": 11690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "should"
+        },
+        {
+          "en": "Okay.",
+          "id": "ws_2026_tracker_s4_l3",
+          "zh": "那好吧～",
+          "endMs": 13690,
+          "startMs": 12690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Okay"
+        },
+        {
+          "en": "Our neighbor called Steve Jess on us last year, and Dad left Hank on the loan.",
+          "id": "ws_2026_tracker_s4_l4",
+          "zh": "去年，我们的邻居向我们推荐了史蒂夫·杰斯，爸爸把汉克留下来做担保人。",
+          "endMs": 17690,
+          "startMs": 13690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "neighbor"
+        },
+        {
+          "en": "He was sick, but Dad has to work.",
+          "id": "ws_2026_tracker_s4_l5",
+          "zh": "他病了，但爸爸得去上班。",
+          "endMs": 20690,
+          "startMs": 17690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "sick"
+        },
+        {
+          "en": "He had to run this up, Rachel.",
+          "id": "ws_2026_tracker_s4_l6",
+          "zh": "他不得不把这件事上报，瑞秋。",
+          "endMs": 22690,
+          "startMs": 20690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Rachel"
+        },
+        {
+          "en": "I can't love it, huh?",
+          "id": "ws_2026_tracker_s4_l7",
+          "zh": "我不能喜欢它，对吧？",
+          "endMs": 28270,
+          "startMs": 22690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "can't"
+        },
+        {
+          "en": "Is it just the three of you here, Charlie?",
+          "id": "ws_2026_tracker_s4_l8",
+          "zh": "查理，就你们三个在这里吗？",
+          "endMs": 30270,
+          "startMs": 28270,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Charlie"
+        },
+        {
+          "en": "Since well, I'm died two years ago.",
+          "id": "ws_2026_tracker_s4_l9",
+          "zh": "因为，我两年前就去世了。",
+          "endMs": 33270,
+          "startMs": 30270,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Since"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 3122027,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_tracker_s4.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_tracker_s4.mp4",
+      "sceneTitle": "2026 CBS 热门悬疑剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 收视冠军美剧《寻踪者》第四季原声对白，干练美式调查口语与关键线索推断表达，适合 B2 精听。",
+      "titleEn": "Tracker S4 (2026)",
+      "titleZh": "寻踪者 S4 · 荒野悬案追踪",
+      "vocabCards": [
+        {
+          "id": "ws_2026_tracker_s4_v1",
+          "ipa": "/asked/",
+          "pos": "高频词",
+          "term": "asked",
+          "clipId": "ws_2026_tracker_s4",
+          "exampleEn": "I can't find me, uh, I asked her, read it, read it, said you do this kind of thing.",
+          "exampleZh": "我找不到自己，呃，我问她，读一下，读一下，说你做这种事情。",
+          "meaningZh": "提问了",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_tracker_s4_v2",
+          "ipa": "/police/",
+          "pos": "高频词",
+          "term": "police",
+          "clipId": "ws_2026_tracker_s4",
+          "exampleEn": "You should call the police.",
+          "exampleZh": "我应该报警吗？",
+          "meaningZh": "警察",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_tracker_s4_v3",
+          "ipa": "/neighbor/",
+          "pos": "高频词",
+          "term": "neighbor",
+          "clipId": "ws_2026_tracker_s4",
+          "exampleEn": "Our neighbor called Steve Jess on us last year, and Dad left Hank on the loan.",
+          "exampleZh": "去年，我们的邻居向我们推荐了史蒂夫·杰斯，爸爸把汉克留下来做担保人。",
+          "meaningZh": "邻人",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_tracker_s4_v4",
+          "ipa": "/called/",
+          "pos": "高频词",
+          "term": "called",
+          "clipId": "ws_2026_tracker_s4",
+          "exampleEn": "Our neighbor called Steve Jess on us last year, and Dad left Hank on the loan.",
+          "exampleZh": "去年，我们的邻居向我们推荐了史蒂夫·杰斯，爸爸把汉克留下来做担保人。",
+          "meaningZh": "唤作",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-0ca329a509e4a2",
+      "watchishStartSec": 300,
+      "watchishTitle": "寻踪者第四季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026英剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_strike_grave",
+      "imitationPrompt": {
+        "pattern": "No, I don't think so.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "No, I don't think so."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "No, I don't think so.",
+          "id": "ws_2026_strike_grave_l1",
+          "zh": "我 不 這樣 認為",
+          "endMs": 2400,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "Well, when I'm dealing with judges, I'd ever push up her arm",
+          "id": "ws_2026_strike_grave_l2",
+          "zh": "好吧，如果我是跟法官打交道，我绝不会抬起她的胳膊。",
+          "endMs": 5840,
+          "startMs": 2400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "dealing"
+        },
+        {
+          "en": "wins every time.",
+          "id": "ws_2026_strike_grave_l3",
+          "zh": "这一点毋庸置疑。",
+          "endMs": 7520,
+          "startMs": 5840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "every"
+        },
+        {
+          "en": "But my accountant, I can't believe that nightmare",
+          "id": "ws_2026_strike_grave_l4",
+          "zh": "但是我的会计师，我真不敢相信那场噩梦。",
+          "endMs": 11120,
+          "startMs": 7520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "accountant"
+        },
+        {
+          "en": "is of our christening.",
+          "id": "ws_2026_strike_grave_l5",
+          "zh": "是我们的洗礼。",
+          "endMs": 12320,
+          "startMs": 11120,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "christening"
+        },
+        {
+          "en": "Her name's Hijou.",
+          "id": "ws_2026_strike_grave_l6",
+          "zh": "她叫Hijou。",
+          "endMs": 13560,
+          "startMs": 12320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "name's"
+        },
+        {
+          "en": "Is in residence.",
+          "id": "ws_2026_strike_grave_l7",
+          "zh": "正在驻场。",
+          "endMs": 15240,
+          "startMs": 13560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "residence"
+        },
+        {
+          "en": "Her real name's Billinda.",
+          "id": "ws_2026_strike_grave_l8",
+          "zh": "她的真名叫比琳达。",
+          "endMs": 17320,
+          "startMs": 15240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Billinda"
+        },
+        {
+          "en": "She was in the room when I invited some people from her chambers.",
+          "id": "ws_2026_strike_grave_l9",
+          "zh": "当我邀请她房间里的一些人时，她也在房间里。",
+          "endMs": 19920,
+          "startMs": 17320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "chambers"
+        },
+        {
+          "en": "She assumed that I met her as well.",
+          "id": "ws_2026_strike_grave_l10",
+          "zh": "她以为我也见过她。",
+          "endMs": 23160,
+          "startMs": 19920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "assumed"
+        },
+        {
+          "en": "Love is God.",
+          "id": "ws_2026_strike_grave_l11",
+          "zh": "爱就是上帝。",
+          "endMs": 24160,
+          "startMs": 23160,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Love"
+        },
+        {
+          "en": "Don't that right sugar.",
+          "id": "ws_2026_strike_grave_l12",
+          "zh": "别这样，甜心。",
+          "endMs": 25680,
+          "startMs": 24160,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Don't"
+        },
+        {
+          "en": "I don't really think that's up to me.",
+          "id": "ws_2026_strike_grave_l13",
+          "zh": "我真的不认为这由我来决定。",
+          "endMs": 27280,
+          "startMs": 25680,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "really"
+        },
+        {
+          "en": "Wish it was.",
+          "id": "ws_2026_strike_grave_l14",
+          "zh": "真希望是这样。",
+          "endMs": 32420,
+          "startMs": 27280,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Wish"
+        },
+        {
+          "en": "Anyway.",
+          "id": "ws_2026_strike_grave_l15",
+          "zh": "不管怎样，",
+          "endMs": 33420,
+          "startMs": 32420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Anyway"
+        }
+      ],
+      "palette": "indigoDream",
+      "remoteSizeBytes": 4051705,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_strike_grave.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_strike_grave.mp4",
+      "sceneTitle": "2026 BBC 高分英剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "J.K.罗琳原著改编 2026 BBC 英剧原声对白，纯正伦敦英音与缜密悬疑推理措辞，B2/C1 英音精听佳作。",
+      "titleEn": "CB Strike: The Running Grave (2026)",
+      "titleZh": "斯特莱克探案集 · 伦敦英音推理",
+      "vocabCards": [
+        {
+          "id": "ws_2026_strike_grave_v1",
+          "ipa": "/dealing/",
+          "pos": "高频词",
+          "term": "dealing",
+          "clipId": "ws_2026_strike_grave",
+          "exampleEn": "Well, when I'm dealing with judges, I'd ever push up her arm",
+          "exampleZh": "好吧，如果我是跟法官打交道，我绝不会抬起她的胳膊。",
+          "meaningZh": "交易",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_strike_grave_v2",
+          "ipa": "/judges/",
+          "pos": "高频词",
+          "term": "judges",
+          "clipId": "ws_2026_strike_grave",
+          "exampleEn": "Well, when I'm dealing with judges, I'd ever push up her arm",
+          "exampleZh": "好吧，如果我是跟法官打交道，我绝不会抬起她的胳膊。",
+          "meaningZh": "法官",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_strike_grave_v3",
+          "ipa": "/accountant/",
+          "pos": "高频词",
+          "term": "accountant",
+          "clipId": "ws_2026_strike_grave",
+          "exampleEn": "But my accountant, I can't believe that nightmare",
+          "exampleZh": "但是我的会计师，我真不敢相信那场噩梦。",
+          "meaningZh": "会计",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_strike_grave_v4",
+          "ipa": "/believe/",
+          "pos": "高频词",
+          "term": "believe",
+          "clipId": "ws_2026_strike_grave",
+          "exampleEn": "But my accountant, I can't believe that nightmare",
+          "exampleZh": "但是我的会计师，我真不敢相信那场噩梦。",
+          "meaningZh": "相信",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-1d791b97f5ec73",
+      "watchishStartSec": 340,
+      "watchishTitle": "斯特莱克探案集：奔跑的坟墓"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2025电影",
+      "durationLabel": "00:36",
+      "id": "ws_2025_falling_love",
+      "imitationPrompt": {
+        "pattern": "It's your nature.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "It's your nature."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "It's your nature.",
+          "id": "ws_2025_falling_love_l1",
+          "zh": "这是你的天性。",
+          "endMs": 2500,
+          "startMs": 300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "nature"
+        },
+        {
+          "en": "Maybe even if I found the perfect girl,",
+          "id": "ws_2025_falling_love_l2",
+          "zh": "也许即使我找到了完美的女孩，",
+          "endMs": 6100,
+          "startMs": 2500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "perfect"
+        },
+        {
+          "en": "maybe at the size she isn't perfect,",
+          "id": "ws_2025_falling_love_l3",
+          "zh": "也许在尺寸上她并不完美，",
+          "endMs": 7900,
+          "startMs": 6100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "perfect"
+        },
+        {
+          "en": "maybe I'm just incapable of being content.",
+          "id": "ws_2025_falling_love_l4",
+          "zh": "也许我就是无法感到满足。",
+          "endMs": 11700,
+          "startMs": 7900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "incapable"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2025_falling_love_l5",
+          "zh": "没错没错。",
+          "endMs": 12900,
+          "startMs": 11700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "I think that's what my content means.",
+          "id": "ws_2025_falling_love_l6",
+          "zh": "我想这就是我的内容所表达的意思。",
+          "endMs": 15900,
+          "startMs": 12900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "content"
+        },
+        {
+          "en": "This is why we're close.",
+          "id": "ws_2025_falling_love_l7",
+          "zh": "这就是我们关系亲密的原因。",
+          "endMs": 17700,
+          "startMs": 15900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "we're"
+        },
+        {
+          "en": "I've been in the women that fall for you.",
+          "id": "ws_2025_falling_love_l8",
+          "zh": "我曾是那些爱上你的女人之一。",
+          "endMs": 19300,
+          "startMs": 17700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "women"
+        },
+        {
+          "en": "I think it's my good friend.",
+          "id": "ws_2025_falling_love_l9",
+          "zh": "我想这是我的好朋友。",
+          "endMs": 20900,
+          "startMs": 19300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "friend"
+        },
+        {
+          "en": "The best.",
+          "id": "ws_2025_falling_love_l10",
+          "zh": "最好的",
+          "endMs": 21900,
+          "startMs": 20900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "best"
+        },
+        {
+          "en": "I'll take it.",
+          "id": "ws_2025_falling_love_l11",
+          "zh": "我接受。",
+          "endMs": 23100,
+          "startMs": 21900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "I'll"
+        },
+        {
+          "en": "I'm not that happy.",
+          "id": "ws_2025_falling_love_l12",
+          "zh": "我没那么高兴。",
+          "endMs": 26770,
+          "startMs": 23100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "happy"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 3022945,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2025_falling_love.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2025_falling_love.mp4",
+      "sceneTitle": "2025 美国浪漫电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2025 美国爱情剧情片自然日常口语对白，清晰松弛的美式生活表达，非常适合 A2/B1 沉浸盲听。",
+      "titleEn": "Falling in Love (2025)",
+      "titleZh": "坠入恋河 · 浪漫生活对白",
+      "vocabCards": [
+        {
+          "id": "ws_2025_falling_love_v1",
+          "ipa": "/nature/",
+          "pos": "高频词",
+          "term": "nature",
+          "clipId": "ws_2025_falling_love",
+          "exampleEn": "It's your nature.",
+          "exampleZh": "这是你的天性。",
+          "meaningZh": "自然",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_falling_love_v2",
+          "ipa": "/maybe/",
+          "pos": "高频词",
+          "term": "Maybe",
+          "clipId": "ws_2025_falling_love",
+          "exampleEn": "Maybe even if I found the perfect girl,",
+          "exampleZh": "也许即使我找到了完美的女孩，",
+          "meaningZh": "也许",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_falling_love_v3",
+          "ipa": "/found/",
+          "pos": "高频词",
+          "term": "found",
+          "clipId": "ws_2025_falling_love",
+          "exampleEn": "Maybe even if I found the perfect girl,",
+          "exampleZh": "也许即使我找到了完美的女孩，",
+          "meaningZh": "找到",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_falling_love_v4",
+          "ipa": "/perfect/",
+          "pos": "高频词",
+          "term": "perfect",
+          "clipId": "ws_2025_falling_love",
+          "exampleEn": "Maybe even if I found the perfect girl,",
+          "exampleZh": "也许即使我找到了完美的女孩，",
+          "meaningZh": "完美",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-1b30acf9d43203",
+      "watchishStartSec": 320,
+      "watchishTitle": "坠入恋河"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_guardian_star",
+      "imitationPrompt": {
+        "pattern": "You hear that?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "You hear that?"
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "You hear that?",
+          "id": "ws_2026_guardian_star_l1",
+          "zh": "你们听见了吗",
+          "endMs": 14900,
+          "startMs": 10860,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hear"
+        },
+        {
+          "en": "I hear nothing.",
+          "id": "ws_2026_guardian_star_l2",
+          "zh": "我什么也听不到。",
+          "endMs": 16420,
+          "startMs": 14900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "nothing"
+        },
+        {
+          "en": "Exactly.",
+          "id": "ws_2026_guardian_star_l3",
+          "zh": "完全正确。",
+          "endMs": 17380,
+          "startMs": 16420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Exactly"
+        },
+        {
+          "en": "It's so freaking quiet here.",
+          "id": "ws_2026_guardian_star_l4",
+          "zh": "这里真安静得吓人。",
+          "endMs": 19780,
+          "startMs": 17380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "freaking"
+        },
+        {
+          "en": "It's nice.",
+          "id": "ws_2026_guardian_star_l5",
+          "zh": "（英文原声台词）",
+          "endMs": 20680,
+          "startMs": 19780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "It's"
+        },
+        {
+          "en": "You know how to have the space to slow down, to contemplate, to connect?",
+          "id": "ws_2026_guardian_star_l6",
+          "zh": "您知道如何为自己留出空间来放慢脚步、思考、与他人建立联系吗？",
+          "endMs": 25860,
+          "startMs": 20660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "contemplate"
+        },
+        {
+          "en": "Hmm.",
+          "id": "ws_2026_guardian_star_l7",
+          "zh": "嗯。",
+          "endMs": 26760,
+          "startMs": 25860,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Hmm"
+        },
+        {
+          "en": "What a gift, right?",
+          "id": "ws_2026_guardian_star_l8",
+          "zh": "多棒的礼物，对吧？",
+          "endMs": 28660,
+          "startMs": 26420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "Makes me uncomfortable.",
+          "id": "ws_2026_guardian_star_l9",
+          "zh": "这让我很不舒服。",
+          "endMs": 30420,
+          "startMs": 28660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "uncomfortable"
+        },
+        {
+          "en": "All I can hear are my own thoughts.",
+          "id": "ws_2026_guardian_star_l10",
+          "zh": "我只能听到自己的想法。",
+          "endMs": 32100,
+          "startMs": 30420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "thoughts"
+        },
+        {
+          "en": "No thanks.",
+          "id": "ws_2026_guardian_star_l11",
+          "zh": "不，谢谢。",
+          "endMs": 34850,
+          "startMs": 32100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "thanks"
+        },
+        {
+          "en": "Hey, listen.",
+          "id": "ws_2026_guardian_star_l12",
+          "zh": "- 嘿，听着。",
+          "endMs": 36050,
+          "startMs": 34850,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "listen"
+        }
+      ],
+      "palette": "indigoDream",
+      "remoteSizeBytes": 3895537,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_guardian_star.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_guardian_star.mp4",
+      "sceneTitle": "2026 美国科幻电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国科幻新片原声英语对白，标准美音与清晰情节对话，适合 B2 精听与词汇积累。",
+      "titleEn": "Guardian Star (2026)",
+      "titleZh": "守护星 · 2026 科幻星际对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_guardian_star_v1",
+          "ipa": "/exactly/",
+          "pos": "高频词",
+          "term": "Exactly",
+          "clipId": "ws_2026_guardian_star",
+          "exampleEn": "Exactly.",
+          "exampleZh": "完全正确。",
+          "meaningZh": "正好",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_guardian_star_v2",
+          "ipa": "/freaking/",
+          "pos": "高频词",
+          "term": "freaking",
+          "clipId": "ws_2026_guardian_star",
+          "exampleEn": "It's so freaking quiet here.",
+          "exampleZh": "这里真安静得吓人。",
+          "meaningZh": "贴身舞",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_guardian_star_v3",
+          "ipa": "/quiet/",
+          "pos": "高频词",
+          "term": "quiet",
+          "clipId": "ws_2026_guardian_star",
+          "exampleEn": "It's so freaking quiet here.",
+          "exampleZh": "这里真安静得吓人。",
+          "meaningZh": "安静",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_guardian_star_v4",
+          "ipa": "/space/",
+          "pos": "高频词",
+          "term": "space",
+          "clipId": "ws_2026_guardian_star",
+          "exampleEn": "You know how to have the space to slow down, to contemplate, to connect?",
+          "exampleZh": "您知道如何为自己留出空间来放慢脚步、思考、与他人建立联系吗？",
+          "meaningZh": "空格",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-025c0b8093d6d3",
+      "watchishStartSec": 360,
+      "watchishTitle": "守护星"
     }
   ]
 }
