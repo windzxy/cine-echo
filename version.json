@@ -1,27 +1,27 @@
 {
-  "version": "8.2.0",
-  "buildNumber": 80,
+  "version": "8.3.0",
+  "buildNumber": 81,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 8.2：听写实时词数校验与一键清空、精听路线离线/联动角标与进度条、54/54 全绿单测",
+  "title": "CineEcho 8.3：全屏影院一键复制台词、闪卡长按 0.72x 慢速朗读与 55/55 全绿单测",
   "notes": [
-    "听写工坊输入框新增「一键清空」按钮与实时「已输 N / M 词」翠绿达标提示，防止漏写虚词，并抽离 DictationReportView 优化模块规模。",
-    "影院首页「今日精听路线」卡片新增 Watchish 联动 / 本地离线徽章及底部 2.5px 精通度进度条，通勤与联动学习一目了然。",
-    "新增 recommendCefrStudyLevel 自适应 CEFR 推荐梯度单测，全工作区自动化测试增至 54/54 全绿。"
+    "真全屏影院播放底栏新增「复制当前台词」按钮（Pass 2/3 显示，盲听模式严格隐藏），配 HUD 快闪提示与震动反馈，并抽离 StudioResponsiveLayout 优化架构余量。",
+    "艾宾浩斯闪卡主朗读按钮新增「长按 0.72x 慢速细听」手势与触感反馈；今日复习全部清零后展示翡翠绿记忆加固徽章。",
+    "新增累计精听专注分钟数与精听战报纯文本格式化单测，全工作区自动化测试增至 55/55 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "8CFAFCB710C629A724203B200766E10D3ADC49DF4256240F8FC6D006C7DD16B6",
+      "sha256": "AE604A3B6A4A520FA4410D05074B75A7EF4C40FEE6DA1E5F2E53F136E73E74CC",
       "sizeBytes": 23126066
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "B83F149ED5812B21D3FAE4569D3CBCC2F04564EA266149CAF4885B7CE1C4DB7B",
+      "sha256": "801076008739CE1C19777B774423A2C59B5BBBBD3605706CF83735146F6A947E",
       "sizeBytes": 20851808
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "ED582F8A3FE66CD4200CE7B1DA03439A7526F1A2A4B2F68FB451C76F3DCA521E",
+      "sha256": "8537A2C7ED4DCF98745DE372DE1FF58266ECD6E8D6DEE41D8779383C6188185B",
       "sizeBytes": 24559221
     }
   }
