@@ -1,28 +1,28 @@
 {
-  "version": "6.6.0",
-  "buildNumber": 64,
+  "version": "6.7.0",
+  "buildNumber": 65,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 6.6：金句句库直达 Watchish 原片秒位、闪卡快刷预计耗时与语料资产总览底窗",
+  "title": "CineEcho 6.7：平板/桌面工坊快捷键速查卡、存储页一键同步云端新片与 Watchish 9 部无硬字幕联切片库",
   "notes": [
-    "语料中心「电影金句收藏」针对 Watchish 联动金句新增金色电视图标，支持按该句时间码一键秒级直达 Watchish 完整原片。",
-    "艾宾浩斯闪卡快刷顶栏新增预计完成时间（如「剩 8 张 · 约 2 分」），通勤碎片时间精准掌控。",
-    "语料中心右上角掌握度徽标升级为可点击按钮，轻点展开「我的语料资产总览」底窗（掌握/待复习/收词/星标/金句/仿写一目了然，一键导出 Markdown 手册）。"
+    "影院工坊控制栏在平板与桌面宽屏新增「快捷键」速查卡，一键查阅 Space/←/→/1/2/3/L/F 全套键盘操控。",
+    "存储缓存概览卡新增「刷新云端片库」按钮，一键拉取云端最新 83 部 100% 无硬字幕原声切片（含新增 2 部视觉逐帧认证的 Watchish 联动切片，共 9 部 Watchish 无硬字幕原片切片）。",
+    "补齐纯英文 SRT 导出单测，全工作区自动化测试增至 42/42 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "C8B473C02C3A8DDEF66DEA74B8630160707D39EC8971F04C8EA901F88CBE1BDC",
-      "sizeBytes": 23060258
+      "sha256": "153B72A8F705E4ACAC2AC9BB96643FD54DD3B68FF0040F16A9C8279605BA7E86",
+      "sizeBytes": 23060358
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "159B7139924D97BEC9142628FF879D7F038E7B6DC3BDA00D9EE9E5A491E9FB0E",
-      "sizeBytes": 20802384
+      "sha256": "8628C68DC13FEACF1DDFCF5891C78D701280E95020CED7D5A03AA696C567E8DB",
+      "sizeBytes": 20818868
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "4D10F49EAA5F416217ACC10025D4D40012298CFBB083CAC216809EC5A045ADBE",
-      "sizeBytes": 24493413
+      "sha256": "2A51659B7F4A07DAF0557088B3246081CFC30EC30F7E3D8917EF58EE7E1CE9B2",
+      "sizeBytes": 24493509
     }
   }
 }
