@@ -1,28 +1,28 @@
 {
-  "version": "4.7.0",
-  "buildNumber": 45,
+  "version": "4.8.0",
+  "buildNumber": 46,
   "releasedAt": "2026-12-16",
-  "title": "时间轴剩余时长一键切换、每日微习惯进度详情弹窗与语料卡片单击复制",
+  "title": "精听台词跳句选择器（盲听保密）、闪卡本轮牢记率实时统计与个人页一键同步云端片库",
   "notes": [
-    "影院精听时间轴右侧总时长支持轻点切换为「剩余倒计时（-00:18）」，节奏掌控更直观。",
-    "影院首页「每日精听微习惯」环状条支持点击展开详情弹窗，清晰展示今日已完成互动、距离目标差额与一键快刷入口。",
-    "语料中心「全部表达」支持轻点任意表达卡片一键复制地道词组、音标与中文释义，方便整理到个人笔记。"
+    "影院精听播控条新增「跳句 N/M」选择器，一键跳转本片任意台词并精确定位时间戳；第一遍盲听模式严格隐藏英文剧透。",
+    "艾宾浩斯闪卡快刷新增本轮已刷词数与实时牢记率（XX%）统计，清零全部待复习词卡时弹出专属战果总结。",
+    "个人中心顶栏新增「同步云端无硬字幕片库」快捷按钮，随时拉取经 OCR 硬字幕闸门认证的最新 Watchish 联动切片。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "18838289A33CEF54032AC835D16C7C3FE31466AA1D2183101DAC53452666A2F5",
-      "sizeBytes": 23059166
+      "sha256": "79766B2D6E19CC2E4703F552EE0D94966AFA2307AE4008149E92FD9AED394FD9",
+      "sizeBytes": 23059462
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "CB659EF305FA5E85362B5BA6D6FE96F1BFB434BC6FB5574BD43AC7B56F960A55",
-      "sizeBytes": 20735752
+      "sha256": "25D4C6B21FE9ED0E4AD151C4E4822F0877F1C08A4C691CA41E9A7710C89C3991",
+      "sizeBytes": 20752432
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "36DAE57C72E18A15DE40A3F00B43C465F0B525E01AD6E08C443145D08C62840F",
-      "sizeBytes": 24426781
+      "sha256": "75BB5CB6A504B131F30AD63D503640F0150478B3EE7C5693411A040022101FC1",
+      "sizeBytes": 24492613
     }
   }
 }
