@@ -1,28 +1,31 @@
 {
-  "version": "8.6.0",
-  "buildNumber": 84,
-  "releasedAt": "2026-12-16",
-  "title": "CineEcho 8.6：字幕导入 BOM/WebVTT/ASS 清洗、存储色点图例、云端恢复防误覆保护与 58/58 全绿单测",
+  "version": "9.0.0",
+  "buildNumber": 85,
+  "releasedAt": "2026-12-17",
+  "title": "CineEcho 9.0 跨时代大版本：Watchish 自动起播原片、2025-26 零硬字幕片库换血、通勤磨耳电台与 12 项核心升级",
   "notes": [
-    "SrtParser 全面升级：支持自动剔除 UTF-8 BOM、WebVTT 文件头及 ASS/SSA 样式标签（如 {\\an8}、{\\fn...}），真实外挂字幕导入零乱码。",
-    "存储缓存卡片三项列表新增与顶部三色占比条一一对应的圆点图例（蓝=影片 / 金=录音 / 绿=安装包），空间占比更直观。",
-    "云端同步「云端恢复」新增二次确认防误覆盖弹窗，保护本机学习进度；新增 WebVTT/ASS 清洗单测（58/58 全绿）。"
+    "【Watchish 自动起播】原生升级显式组件 ACTION_VIEW + Flutter 路由直传协议，联动 Watchish 冷启动/热唤醒均直达播放器自动起播原片与精准时间点。",
+    "【2025-2026 新片换血】彻底清理全部老旧切片，上线 2025-2026 热门欧美动画与高分英美剧（零硬字幕认证 + 直连 Whisper 精准双语字幕），并新增「2025-26 热播」「欧美动画」专场筛选与新片徽标。",
+    "【通勤纯音频磨耳电台】首页顶栏新增耳机图标，支持原速/慢+原双遍/英中双语自动连播、5/10/15 分钟定时关闭与一键进影院。",
+    "【盲听关键词骨架提示】第一遍盲听新增「关键词」3.5 秒渐进提示（仅露出核心实词，虚词自动遮罩），告别硬猜挫败感。",
+    "【影子跟读节拍仪】录音结束实时展示「黄金影院节拍 ✓」契合度百分比与时长对比色条，并支持语料「薄弱词特训」与黑金「精听成就证书海报」。",
+    "【全仓 12 项升级】同步含全局台词搜索命中高亮预览、语料筛选词单 Markdown 一键复制、WebVTT/SRT 导入清空、查词长按慢读与 61/61 全绿自动化验证。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "11D085D673F46C42B3968A1AEC23171BEC77779F3DB6A29BC0376B893F9D949C",
-      "sizeBytes": 23126114
+      "sha256": "7137BCF2EC1E3FC21146ECE9DA23B45C749477D8DB7C130CD6B1ACE44270FAD1",
+      "sizeBytes": 23126410
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "6712F9384C95426D71822616FA675B3C8E6C2C2C6BF1F71E25BEAA7DF485028C",
-      "sizeBytes": 20851860
+      "sha256": "6422A88D6CD2233411BA657B3D5AF431CB8031A19DF61EB8DC3C7EF57824C5D3",
+      "sizeBytes": 20901304
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "DD2FFFA58E8D1B70B8F610F122CCFAD7C31AB21A10BF24BABA3D015AB2948A56",
-      "sizeBytes": 24559269
+      "sha256": "143A07C6B2607A529C28A8F55DB0E454A3DD3FDB94F962E4B12643CB8163B328",
+      "sizeBytes": 24559561
     }
   }
 }
