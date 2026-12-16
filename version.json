@@ -1,27 +1,27 @@
 {
-  "version": "6.2.0",
-  "buildNumber": 60,
+  "version": "6.3.0",
+  "buildNumber": 61,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 6.2：一键导出标准双语 SRT 字幕、平板/桌面闪卡快捷键引导与历史单日峰值纪录",
+  "title": "CineEcho 6.3：影子跟读语速节奏自动点评、今日影语直达 Watchish 原片秒位与仿写参考范句朗读",
   "notes": [
-    "影院详情预览新增「复制 SRT」按钮（底层 SrtParser.formatClipAsSrt 完整支持标准 HH:MM:SS,mmm 双语时间码导出并配往返单测），一键带走外挂字幕或搭配 Watchish 使用。",
-    "艾宾浩斯闪卡快刷在平板与桌面宽屏自动展示键盘快捷键提示条（Space 翻面 · S 朗读 · ← 还需巩固 · → 记住了），释放外接键盘极速刷词效率。",
-    "学习统计热力图顶栏新增历史「最高 N 次/日」单日峰值纪录，与近 7 天日均节奏共同呈现个人突破轨迹。"
+    "影子跟读实验室录音结束后自动比对实录时长与原声台词时长，实时给出「节奏贴近原声 ✓ / 语速略快 / 语速偏稳」温情教练反馈。",
+    "影院首页「今日影语」针对 Watchish 联动金句新增金色电视图标，一键秒级直达 Watchish 完整原片对应台词时间点。",
+    "句型仿写工坊展开「参考范句」后新增一键朗读按钮，先听地道英美音示范语调再提笔输出。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "09C7272FBC21420BE80B6382D5E73ECAEEA906A7C475D945132357BE5B04D76F",
+      "sha256": "7BDBEB4CFE5270A446AC1A5889DDB5B02058C7B8F651AD712C2A98810ABF951A",
       "sizeBytes": 23060198
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "804A534555CF1A30D13D515AF3C81799D0A37FD7415C4CB6F4CDB0ADDBFE7074",
+      "sha256": "1D358DF65D814E9306719F2504530785D99D3D1467BD08ADC4AB4B42C54FF20D",
       "sizeBytes": 20802320
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "634D57D251098B1C8C7CEFE1D2CAC0A703BB08F5AB6B8090DF9B8AEF4E1504AF",
+      "sha256": "5828BE5375DA18CC7D9DDCD056B8507E838005CA7B2B86AD6D8FEA766AFF6712",
       "sizeBytes": 24493349
     }
   }
