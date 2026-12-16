@@ -1,28 +1,28 @@
 {
-  "version": "7.9.0",
-  "buildNumber": 77,
+  "version": "8.0.0",
+  "buildNumber": 78,
   "releasedAt": "2026-12-16",
-  "title": "CineEcho 7.9：Watchish 联调诊断一键复制、闪卡本轮牢记率进度条与 51/51 全绿单测",
+  "title": "CineEcho 8.0 里程碑：剧本式金色角色名标牌、盲听严格防剧透与 52/52 全绿单测",
   "notes": [
-    "设置页「Watchish 联动诊断」新增「复制诊断」一键按钮，快速复制包名、版本与深链状态便于排查联调。",
-    "艾宾浩斯闪卡快刷新增本轮实时牢记率可视化进度条（≥80% 翡翠绿 / <80% 影院金），刷词反馈更直观。",
-    "新增 PhoneticsMarkupEngine 弱读词与辅元连读识别单测，全工作区自动化测试增至 51/51 全绿。"
+    "第二遍（英文）与第三遍（双语）影院字幕台新增剧本式大写金色角色名标牌（如 CELIA），多人对话归属一眼辨明。",
+    "第一遍盲听模式严格隐藏角色名标牌，防止人物信息提前剧透，确保沉浸式纯盲听训练。",
+    "新增 CinemaSubtitleDock 角色标牌显示与盲听隐藏控件测试，全工作区自动化测试增至 52/52 全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "FBFCFCB055B6B93BF94ACE19B4877F486B68B9AD42D67BBD12CA46D7BDFC993D",
+      "sha256": "B7CC440F11DE023CE60240A5CCEB6925A7AC2BDD31AE192006748F79E46AC5C7",
       "sizeBytes": 23060462
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "4EB3FB207809FBEB73BF16606E3CED7C231E1425CF067E8CBE5E97A4D702FB4B",
-      "sizeBytes": 20835360
+      "sha256": "CAFFFEC26C1A4DF1900D48F602FD95512C9DBFB898E0FAA3A351DD3EA2D28E76",
+      "sizeBytes": 20835356
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "C683AF534B2962C77034C5C6D5A92EA660179660F23C9664CA21EF62063E0EBB",
-      "sizeBytes": 24559153
+      "sha256": "7D3F4AC08350D0F0FD0C59A0687F387DE9F0BF2713E609B7734FB5A74E214BA2",
+      "sizeBytes": 24559149
     }
   }
 }
