@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -3455,6 +3455,590 @@
       "watchishMediaId": "VOD-1e8ba7b3ef0502",
       "watchishStartSec": 280,
       "watchishTitle": "天堂岛疑云2026圣诞特别篇"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_need_to_know",
+      "imitationPrompt": {
+        "pattern": "on this contract or on a need to know basis.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "on this contract or on a need to know basis."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "on this contract or on a need to know basis.",
+          "id": "ws_2026_need_to_know_l1",
+          "zh": "本合同或基于知情需要的原则。",
+          "endMs": 4000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "contract"
+        },
+        {
+          "en": "And we don't need to know?",
+          "id": "ws_2026_need_to_know_l2",
+          "zh": "我们不需要知道吗？",
+          "endMs": 6000,
+          "startMs": 4000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "Why don't we need to know?",
+          "id": "ws_2026_need_to_know_l3",
+          "zh": "我们为什么不需要知道？",
+          "endMs": 8000,
+          "startMs": 6000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "Who decides who needs to know who doesn't?",
+          "id": "ws_2026_need_to_know_l4",
+          "zh": "谁来决定谁需要知道，谁不需要知道？",
+          "endMs": 10000,
+          "startMs": 8000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "decides"
+        },
+        {
+          "en": "God.",
+          "id": "ws_2026_need_to_know_l5",
+          "zh": "天啊",
+          "endMs": 12000,
+          "startMs": 10000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "God"
+        },
+        {
+          "en": "Okay, he's just checking.",
+          "id": "ws_2026_need_to_know_l6",
+          "zh": "好吧，他只是在确认一下。",
+          "endMs": 16140,
+          "startMs": 12000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "checking"
+        },
+        {
+          "en": "Are we flying commercial?",
+          "id": "ws_2026_need_to_know_l7",
+          "zh": "我们是坐民航客机吗？",
+          "endMs": 17140,
+          "startMs": 16140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "commercial"
+        },
+        {
+          "en": "Private transport.",
+          "id": "ws_2026_need_to_know_l8",
+          "zh": "私人交通",
+          "endMs": 19140,
+          "startMs": 17140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "transport"
+        },
+        {
+          "en": "Oh.",
+          "id": "ws_2026_need_to_know_l9",
+          "zh": "哦，",
+          "endMs": 20140,
+          "startMs": 19140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Oh"
+        },
+        {
+          "en": "Private transport.",
+          "id": "ws_2026_need_to_know_l10",
+          "zh": "私人交通",
+          "endMs": 21140,
+          "startMs": 20140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "transport"
+        },
+        {
+          "en": "What kind of private transport?",
+          "id": "ws_2026_need_to_know_l11",
+          "zh": "哪种私人交通工具？",
+          "endMs": 23140,
+          "startMs": 21140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "transport"
+        },
+        {
+          "en": "The kind with wings.",
+          "id": "ws_2026_need_to_know_l12",
+          "zh": "那种有翅膀的。",
+          "endMs": 25140,
+          "startMs": 23140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wings"
+        },
+        {
+          "en": "Thanks for clarifying that,",
+          "id": "ws_2026_need_to_know_l13",
+          "zh": "感谢您的澄清，",
+          "endMs": 26140,
+          "startMs": 25140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "clarifying"
+        },
+        {
+          "en": "because these wings are they attached to jet engines or propellers.",
+          "id": "ws_2026_need_to_know_l14",
+          "zh": "因为这些机翼是连接在喷气式发动机或螺旋桨上的。",
+          "endMs": 29140,
+          "startMs": 26140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "propellers"
+        },
+        {
+          "en": "Well, that's horrific.",
+          "id": "ws_2026_need_to_know_l15",
+          "zh": "这太可怕了。",
+          "endMs": 33140,
+          "startMs": 29140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "horrific"
+        },
+        {
+          "en": "Well, I know that these extended flights.",
+          "id": "ws_2026_need_to_know_l16",
+          "zh": "我知道这些航班时间很长。",
+          "endMs": 36140,
+          "startMs": 33140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "extended"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 2443695,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_need_to_know.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_need_to_know.mp4",
+      "sceneTitle": "2026 美国悬疑电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国悬疑电影高密度 16 句连珠交锋，掌握 on a need-to-know basis 等高频职场与情报表达。",
+      "titleEn": "A Terrible Feeling (2026)",
+      "titleZh": "恐怖感受 · 2026 机密合约交锋",
+      "vocabCards": [
+        {
+          "id": "ws_2026_need_to_know_v1",
+          "ipa": "/contract/",
+          "pos": "高频词",
+          "term": "contract",
+          "clipId": "ws_2026_need_to_know",
+          "exampleEn": "on this contract or on a need to know basis.",
+          "exampleZh": "本合同或基于知情需要的原则。",
+          "meaningZh": "合同",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_need_to_know_v2",
+          "ipa": "/basis/",
+          "pos": "高频词",
+          "term": "basis",
+          "clipId": "ws_2026_need_to_know",
+          "exampleEn": "on this contract or on a need to know basis.",
+          "exampleZh": "本合同或基于知情需要的原则。",
+          "meaningZh": "基本信息",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_need_to_know_v3",
+          "ipa": "/decides/",
+          "pos": "高频词",
+          "term": "decides",
+          "clipId": "ws_2026_need_to_know",
+          "exampleEn": "Who decides who needs to know who doesn't?",
+          "exampleZh": "谁来决定谁需要知道，谁不需要知道？",
+          "meaningZh": "决定：",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_need_to_know_v4",
+          "ipa": "/needs/",
+          "pos": "高频词",
+          "term": "needs",
+          "clipId": "ws_2026_need_to_know",
+          "exampleEn": "Who decides who needs to know who doesn't?",
+          "exampleZh": "谁来决定谁需要知道，谁不需要知道？",
+          "meaningZh": "该插件需要安装/激活",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-02061a3c239e23",
+      "watchishStartSec": 300,
+      "watchishTitle": "恐怖感受"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2025电影",
+      "durationLabel": "00:36",
+      "id": "ws_2025_cognitive_vision",
+      "imitationPrompt": {
+        "pattern": "So, I asked her to pour her greatest strength into this project.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "So, I asked her to pour her greatest strength into this project."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "So, I asked her to pour her greatest strength into this project.",
+          "id": "ws_2025_cognitive_vision_l1",
+          "zh": "因此，我请她将最大的精力投入到这个项目中。",
+          "endMs": 5000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "greatest"
+        },
+        {
+          "en": "Her humanity.",
+          "id": "ws_2025_cognitive_vision_l2",
+          "zh": "她的善良。",
+          "endMs": 8540,
+          "startMs": 5000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "humanity"
+        },
+        {
+          "en": "See, I knew what cognitive could be.",
+          "id": "ws_2025_cognitive_vision_l3",
+          "zh": "你看，我知道认知是什么。",
+          "endMs": 11540,
+          "startMs": 8540,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "cognitive"
+        },
+        {
+          "en": "I just knew someone to bring my vision to life.",
+          "id": "ws_2025_cognitive_vision_l4",
+          "zh": "我刚刚认识了一个能将我的愿景变为现实的人。",
+          "endMs": 23920,
+          "startMs": 11540,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "someone"
+        },
+        {
+          "en": "Someone to play in the mud with me.",
+          "id": "ws_2025_cognitive_vision_l5",
+          "zh": "有人陪我一起玩泥巴。",
+          "endMs": 31560,
+          "startMs": 23920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Someone"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 3537210,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2025_cognitive_vision.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2025_cognitive_vision.mp4",
+      "sceneTitle": "2025 美国科幻电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2025 美国科幻电影清晰美式独白，掌握 pour one's strength into、bring my vision to life 等地道高阶表达。",
+      "titleEn": "Cognitive Awakening (2025)",
+      "titleZh": "智核觉醒 · 2025 科幻愿景独白",
+      "vocabCards": [
+        {
+          "id": "ws_2025_cognitive_vision_v1",
+          "ipa": "/asked/",
+          "pos": "高频词",
+          "term": "asked",
+          "clipId": "ws_2025_cognitive_vision",
+          "exampleEn": "So, I asked her to pour her greatest strength into this project.",
+          "exampleZh": "因此，我请她将最大的精力投入到这个项目中。",
+          "meaningZh": "提问了",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_cognitive_vision_v2",
+          "ipa": "/greatest/",
+          "pos": "高频词",
+          "term": "greatest",
+          "clipId": "ws_2025_cognitive_vision",
+          "exampleEn": "So, I asked her to pour her greatest strength into this project.",
+          "exampleZh": "因此，我请她将最大的精力投入到这个项目中。",
+          "meaningZh": "最伟大的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_cognitive_vision_v3",
+          "ipa": "/strength/",
+          "pos": "高频词",
+          "term": "strength",
+          "clipId": "ws_2025_cognitive_vision",
+          "exampleEn": "So, I asked her to pour her greatest strength into this project.",
+          "exampleZh": "因此，我请她将最大的精力投入到这个项目中。",
+          "meaningZh": "力",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_cognitive_vision_v4",
+          "ipa": "/project/",
+          "pos": "高频词",
+          "term": "project",
+          "clipId": "ws_2025_cognitive_vision",
+          "exampleEn": "So, I asked her to pour her greatest strength into this project.",
+          "exampleZh": "因此，我请她将最大的精力投入到这个项目中。",
+          "meaningZh": "项目",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-07c1aef5703cf2",
+      "watchishStartSec": 300,
+      "watchishTitle": "智核觉醒"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_institute_s2",
+      "imitationPrompt": {
+        "pattern": "Looks like they're headed to the water bill be in the terminal. Let us know when you're close",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Looks like they're headed to the water bill be in the terminal. Let us know when you're close"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Looks like they're headed to the water bill be in the terminal. Let us know when you're close",
+          "id": "ws_2026_institute_s2_l1",
+          "zh": "他们好像正前往码头，水费单应该在那里。快到时请告知我们",
+          "endMs": 9310,
+          "startMs": 80,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "terminal"
+        },
+        {
+          "en": "Copy that",
+          "id": "ws_2026_institute_s2_l2",
+          "zh": "收到~",
+          "endMs": 13300,
+          "startMs": 9990,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Copy"
+        },
+        {
+          "en": "We think now smart kid",
+          "id": "ws_2026_institute_s2_l3",
+          "zh": "我们现在认为他是聪明的孩子。",
+          "endMs": 15300,
+          "startMs": 13300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "think"
+        },
+        {
+          "en": "Well first we get safe and we find a place to burn it all down. All right, run hide and find something like that",
+          "id": "ws_2026_institute_s2_l4",
+          "zh": "首先，我们要确保安全，然后找个地方把它们都烧掉。好吧，快跑，躲起来，找个类似的地方。",
+          "endMs": 21700,
+          "startMs": 15300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "something"
+        },
+        {
+          "en": "Okay, what about near term like when do we get off this train soon?",
+          "id": "ws_2026_institute_s2_l5",
+          "zh": "好吧，那近期呢？比如我们什么时候能下这趟车？",
+          "endMs": 26040,
+          "startMs": 22060,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "about"
+        },
+        {
+          "en": "Ten needs a hospital. No, she's right guns. Everyone's get reported. So did that by no",
+          "id": "ws_2026_institute_s2_l6",
+          "zh": "10号需要去医院。不，她是对的，Guns。每个人都会被举报。所以，这是由……完成的，不是吗？",
+          "endMs": 30780,
+          "startMs": 26040,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Everyone's"
+        },
+        {
+          "en": "You know better than I do if we don't treat it. It's gonna get infected so treat it",
+          "id": "ws_2026_institute_s2_l7",
+          "zh": "如果不处理，后果如何，你比我更清楚。伤口会感染，所以要处理一下。",
+          "endMs": 35000,
+          "startMs": 31260,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "infected"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 3256553,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_institute_s2.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_institute_s2.mp4",
+      "sceneTitle": "2026 美国科幻悬疑剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 热门美剧紧张行动通信对话，掌握 Copy that、headed to、burn it all down 等高频剧集口语。",
+      "titleEn": "The Institute S2 (2026)",
+      "titleZh": "异能研究所 第二季 · 2026 暗夜追踪",
+      "vocabCards": [
+        {
+          "id": "ws_2026_institute_s2_v1",
+          "ipa": "/looks/",
+          "pos": "高频词",
+          "term": "Looks",
+          "clipId": "ws_2026_institute_s2",
+          "exampleEn": "Looks like they're headed to the water bill be in the terminal. Let us know when you're close",
+          "exampleZh": "他们好像正前往码头，水费单应该在那里。快到时请告知我们",
+          "meaningZh": "查看次数",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_institute_s2_v2",
+          "ipa": "/headed/",
+          "pos": "高频词",
+          "term": "headed",
+          "clipId": "ws_2026_institute_s2",
+          "exampleEn": "Looks like they're headed to the water bill be in the terminal. Let us know when you're close",
+          "exampleZh": "他们好像正前往码头，水费单应该在那里。快到时请告知我们",
+          "meaningZh": "已发货",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_institute_s2_v3",
+          "ipa": "/water/",
+          "pos": "高频词",
+          "term": "water",
+          "clipId": "ws_2026_institute_s2",
+          "exampleEn": "Looks like they're headed to the water bill be in the terminal. Let us know when you're close",
+          "exampleZh": "他们好像正前往码头，水费单应该在那里。快到时请告知我们",
+          "meaningZh": "水",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_institute_s2_v4",
+          "ipa": "/terminal/",
+          "pos": "高频词",
+          "term": "terminal",
+          "clipId": "ws_2026_institute_s2",
+          "exampleEn": "Looks like they're headed to the water bill be in the terminal. Let us know when you're close",
+          "exampleZh": "他们好像正前往码头，水费单应该在那里。快到时请告知我们",
+          "meaningZh": "末端的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-0a6d63350a98d2",
+      "watchishStartSec": 300,
+      "watchishTitle": "异能研究所第二季"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026纪录片",
+      "durationLabel": "00:36",
+      "id": "ws_2026_army_rangers",
+      "imitationPrompt": {
+        "pattern": "This is my 38th class. I'm tired.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "This is my 38th class. I'm tired."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "This is my 38th class. I'm tired.",
+          "id": "ws_2026_army_rangers_l1",
+          "zh": "这是我的第38节课。我累了。",
+          "endMs": 22340,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "class"
+        },
+        {
+          "en": "On ingest date for Class 0826, the first fight is against time.",
+          "id": "ws_2026_army_rangers_l2",
+          "zh": "在0826班的入训日，第一场战斗就是与时间的赛跑。",
+          "endMs": 27340,
+          "startMs": 22340,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "against"
+        },
+        {
+          "en": "The battle with the clock begins the moment they walk through the gate.",
+          "id": "ws_2026_army_rangers_l3",
+          "zh": "他们一走进大门，与时间的赛跑就开始了。",
+          "endMs": 33300,
+          "startMs": 27340,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "through"
+        },
+        {
+          "en": "Alright, few have a-",
+          "id": "ws_2026_army_rangers_l4",
+          "zh": "好吧，很少有人……",
+          "endMs": 34300,
+          "startMs": 33300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Alright"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 4329650,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_army_rangers.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_army_rangers.mp4",
+      "sceneTitle": "2026 美国纪实纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国高燃纪实纪录片清晰旁白与教官原声，练就 battle with the clock、walk through the gate 等纯正美音。",
+      "titleEn": "Elite: Army Rangers (2026)",
+      "titleZh": "精英：陆军游骑兵 · 2026 纪录片原声",
+      "vocabCards": [
+        {
+          "id": "ws_2026_army_rangers_v1",
+          "ipa": "/class/",
+          "pos": "高频词",
+          "term": "class",
+          "clipId": "ws_2026_army_rangers",
+          "exampleEn": "This is my 38th class. I'm tired.",
+          "exampleZh": "这是我的第38节课。我累了。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_army_rangers_v2",
+          "ipa": "/tired/",
+          "pos": "高频词",
+          "term": "tired",
+          "clipId": "ws_2026_army_rangers",
+          "exampleEn": "This is my 38th class. I'm tired.",
+          "exampleZh": "这是我的第38节课。我累了。",
+          "meaningZh": "累",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_army_rangers_v3",
+          "ipa": "/ingest/",
+          "pos": "高频词",
+          "term": "ingest",
+          "clipId": "ws_2026_army_rangers",
+          "exampleEn": "On ingest date for Class 0826, the first fight is against time.",
+          "exampleZh": "在0826班的入训日，第一场战斗就是与时间的赛跑。",
+          "meaningZh": "吸收",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_army_rangers_v4",
+          "ipa": "/fight/",
+          "pos": "高频词",
+          "term": "fight",
+          "clipId": "ws_2026_army_rangers",
+          "exampleEn": "On ingest date for Class 0826, the first fight is against time.",
+          "exampleZh": "在0826班的入训日，第一场战斗就是与时间的赛跑。",
+          "meaningZh": "交戰 交战 [jiao1 zhan4]",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-0aa98bf8067099",
+      "watchishStartSec": 300,
+      "watchishTitle": "精英：陆军游骑兵"
     }
   ]
 }
