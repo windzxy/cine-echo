@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -6084,6 +6084,788 @@
       "watchishMediaId": "VOD-9a277d96387b1c",
       "watchishStartSec": 350,
       "watchishTitle": "圣诞邪邻"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_chicago_pd_s14",
+      "imitationPrompt": {
+        "pattern": "You gotta keep this path clear and I need someone to escort this man over to Med.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "You gotta keep this path clear and I need someone to escort this man over to Med."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "You gotta keep this path clear and I need someone to escort this man over to Med.",
+          "id": "ws_2026_chicago_pd_s14_l1",
+          "zh": "你必须保持这条路畅通，我需要有人护送这个人去地中海。",
+          "endMs": 15820,
+          "startMs": 3920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "someone"
+        },
+        {
+          "en": "We got you.",
+          "id": "ws_2026_chicago_pd_s14_l2",
+          "zh": "我们找到你了。",
+          "endMs": 16820,
+          "startMs": 15820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "got"
+        },
+        {
+          "en": "Thank you.",
+          "id": "ws_2026_chicago_pd_s14_l3",
+          "zh": "谢谢。",
+          "endMs": 17820,
+          "startMs": 16820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Thank"
+        },
+        {
+          "en": "Your water runs to the end.",
+          "id": "ws_2026_chicago_pd_s14_l4",
+          "zh": "你的水流到最后。",
+          "endMs": 19820,
+          "startMs": 18820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "water"
+        },
+        {
+          "en": "It's only half.",
+          "id": "ws_2026_chicago_pd_s14_l5",
+          "zh": "这只是一半。",
+          "endMs": 20820,
+          "startMs": 19820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "It's"
+        },
+        {
+          "en": "He is bound.",
+          "id": "ws_2026_chicago_pd_s14_l6",
+          "zh": "他被束缚了。",
+          "endMs": 21820,
+          "startMs": 20820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "bound"
+        },
+        {
+          "en": "Two or six in the row.",
+          "id": "ws_2026_chicago_pd_s14_l7",
+          "zh": "一排有两六个。",
+          "endMs": 22820,
+          "startMs": 21820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Two"
+        },
+        {
+          "en": "Red Chevy and Paula.",
+          "id": "ws_2026_chicago_pd_s14_l8",
+          "zh": "红色雪佛兰和宝拉。",
+          "endMs": 23820,
+          "startMs": 22820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Chevy"
+        },
+        {
+          "en": "I'm stuck behind a stone puss.",
+          "id": "ws_2026_chicago_pd_s14_l9",
+          "zh": "我被困在一只石头猫后面。",
+          "endMs": 24820,
+          "startMs": 23820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "behind"
+        },
+        {
+          "en": "Campers who are shall play boy John Lincoln.",
+          "id": "ws_2026_chicago_pd_s14_l10",
+          "zh": "营员们将扮演男孩约翰·林肯。",
+          "endMs": 27820,
+          "startMs": 24820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Campers"
+        },
+        {
+          "en": "I'm just trying to run you in copy.",
+          "id": "ws_2026_chicago_pd_s14_l11",
+          "zh": "我只是想在副本中运行你。",
+          "endMs": 29820,
+          "startMs": 27820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "trying"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 5245503,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_chicago_pd_s14.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_chicago_pd_s14.mp4",
+      "sceneTitle": "2026 NBC 王牌美剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 NBC 经典刑侦剧第 14 季 11 句紧凑现场调度对白，掌握 keep this path clear、escort、We got you 等地道美剧表达。",
+      "titleEn": "Chicago P.D. S14 (2026)",
+      "titleZh": "芝加哥警署 S14 · 2026 紧急救援调度",
+      "vocabCards": [
+        {
+          "id": "ws_2026_chicago_pd_s14_v1",
+          "ipa": "/gotta/",
+          "pos": "高频词",
+          "term": "gotta",
+          "clipId": "ws_2026_chicago_pd_s14",
+          "exampleEn": "You gotta keep this path clear and I need someone to escort this man over to Med.",
+          "exampleZh": "你必须保持这条路畅通，我需要有人护送这个人去地中海。",
+          "meaningZh": "必须",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_chicago_pd_s14_v2",
+          "ipa": "/clear/",
+          "pos": "高频词",
+          "term": "clear",
+          "clipId": "ws_2026_chicago_pd_s14",
+          "exampleEn": "You gotta keep this path clear and I need someone to escort this man over to Med.",
+          "exampleZh": "你必须保持这条路畅通，我需要有人护送这个人去地中海。",
+          "meaningZh": "清除",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_chicago_pd_s14_v3",
+          "ipa": "/escort/",
+          "pos": "高频词",
+          "term": "escort",
+          "clipId": "ws_2026_chicago_pd_s14",
+          "exampleEn": "You gotta keep this path clear and I need someone to escort this man over to Med.",
+          "exampleZh": "你必须保持这条路畅通，我需要有人护送这个人去地中海。",
+          "meaningZh": "护送",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_chicago_pd_s14_v4",
+          "ipa": "/thank/",
+          "pos": "高频词",
+          "term": "Thank",
+          "clipId": "ws_2026_chicago_pd_s14",
+          "exampleEn": "Thank you.",
+          "exampleZh": "谢谢。",
+          "meaningZh": "感谢",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-fbd9e5864365f9",
+      "watchishStartSec": 360,
+      "watchishTitle": "芝加哥警署第十四季"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_the_designer",
+      "imitationPrompt": {
+        "pattern": "Did you get the job?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Did you get the job?"
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Did you get the job?",
+          "id": "ws_2026_the_designer_l1",
+          "zh": "你找到工作了吗？",
+          "endMs": 6920,
+          "startMs": 1940,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Did"
+        },
+        {
+          "en": "No, but I don't think I want to be a lifeguard anymore anyway.",
+          "id": "ws_2026_the_designer_l2",
+          "zh": "不，但我想我不想再当救生员了。",
+          "endMs": 10920,
+          "startMs": 6920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "lifeguard"
+        },
+        {
+          "en": "That leak has leeches, it's gross.",
+          "id": "ws_2026_the_designer_l3",
+          "zh": "那个漏水处有水蛭，太恶心了。",
+          "endMs": 12920,
+          "startMs": 10920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "leeches"
+        },
+        {
+          "en": "Do we just live our lives religiously and devoutly with the hope that upon our case?",
+          "id": "ws_2026_the_designer_l4",
+          "zh": "我们是否只是虔诚地过我们的生活，并希望我们的情况如此？",
+          "endMs": 21380,
+          "startMs": 12920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "religiously"
+        },
+        {
+          "en": "We're still watching him.",
+          "id": "ws_2026_the_designer_l5",
+          "zh": "我们还在看着他。",
+          "endMs": 22380,
+          "startMs": 21380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "watching"
+        },
+        {
+          "en": "He's just for walking with us.",
+          "id": "ws_2026_the_designer_l6",
+          "zh": "他只是为了和我们一起走。",
+          "endMs": 23380,
+          "startMs": 22380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "walking"
+        },
+        {
+          "en": "Yes, he'll have him.",
+          "id": "ws_2026_the_designer_l7",
+          "zh": "是的，他会拥有他。",
+          "endMs": 24380,
+          "startMs": 23380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "he'll"
+        },
+        {
+          "en": "What's the problem?",
+          "id": "ws_2026_the_designer_l8",
+          "zh": "有什么问题吗？",
+          "endMs": 25380,
+          "startMs": 24380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "problem"
+        },
+        {
+          "en": "The problem is you've been watching him nonstop for almost a month now.",
+          "id": "ws_2026_the_designer_l9",
+          "zh": "问题是你已经连续观察他近一个月了。",
+          "endMs": 28380,
+          "startMs": 25380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "watching"
+        },
+        {
+          "en": "It's going to be a bit much, don't you think?",
+          "id": "ws_2026_the_designer_l10",
+          "zh": "这会有点太多了，你不觉得吗？",
+          "endMs": 30380,
+          "startMs": 28380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "going"
+        },
+        {
+          "en": "Excuse me for having a little crush.",
+          "id": "ws_2026_the_designer_l11",
+          "zh": "请原谅我有点迷恋。",
+          "endMs": 32380,
+          "startMs": 30380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Excuse"
+        },
+        {
+          "en": "Might do you some good to have one.",
+          "id": "ws_2026_the_designer_l12",
+          "zh": "拥有一个也许会给你带来一些好处。",
+          "endMs": 35380,
+          "startMs": 32380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Might"
+        },
+        {
+          "en": "Maybe you can.",
+          "id": "ws_2026_the_designer_l13",
+          "zh": "也许你可以。",
+          "endMs": 36380,
+          "startMs": 35380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Maybe"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 1684234,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_the_designer.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_the_designer.mp4",
+      "sceneTitle": "2026 美国独立剧情片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国剧情电影 13 句真实自然客厅对话，覆盖求职、吐槽与深度思考，极佳的 B2 进阶盲听素材。",
+      "titleEn": "The Designer (2026)",
+      "titleZh": "设计师 · 2026 客厅求职与人生闲聊",
+      "vocabCards": [
+        {
+          "id": "ws_2026_the_designer_v1",
+          "ipa": "/lifeguard/",
+          "pos": "高频词",
+          "term": "lifeguard",
+          "clipId": "ws_2026_the_designer",
+          "exampleEn": "No, but I don't think I want to be a lifeguard anymore anyway.",
+          "exampleZh": "不，但我想我不想再当救生员了。",
+          "meaningZh": "救生员",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_the_designer_v2",
+          "ipa": "/anymore/",
+          "pos": "高频词",
+          "term": "anymore",
+          "clipId": "ws_2026_the_designer",
+          "exampleEn": "No, but I don't think I want to be a lifeguard anymore anyway.",
+          "exampleZh": "不，但我想我不想再当救生员了。",
+          "meaningZh": "不再",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_the_designer_v3",
+          "ipa": "/anyway/",
+          "pos": "高频词",
+          "term": "anyway",
+          "clipId": "ws_2026_the_designer",
+          "exampleEn": "No, but I don't think I want to be a lifeguard anymore anyway.",
+          "exampleZh": "不，但我想我不想再当救生员了。",
+          "meaningZh": "反正",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_the_designer_v4",
+          "ipa": "/leeches/",
+          "pos": "高频词",
+          "term": "leeches",
+          "clipId": "ws_2026_the_designer",
+          "exampleEn": "That leak has leeches, it's gross.",
+          "exampleZh": "那个漏水处有水蛭，太恶心了。",
+          "meaningZh": "水蛭",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-fb115415d3747d",
+      "watchishStartSec": 360,
+      "watchishTitle": "设计师"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_whale_escape",
+      "imitationPrompt": {
+        "pattern": "I'm gone.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I'm gone."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I'm gone.",
+          "id": "ws_2026_whale_escape_l1",
+          "zh": "我走了。",
+          "endMs": 1000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "gone"
+        },
+        {
+          "en": "All right.",
+          "id": "ws_2026_whale_escape_l2",
+          "zh": "好的。",
+          "endMs": 2000,
+          "startMs": 1000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "I did.",
+          "id": "ws_2026_whale_escape_l3",
+          "zh": "我做到了。",
+          "endMs": 3000,
+          "startMs": 2000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "did"
+        },
+        {
+          "en": "What was that?",
+          "id": "ws_2026_whale_escape_l4",
+          "zh": "那是什么？",
+          "endMs": 4000,
+          "startMs": 3000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What"
+        },
+        {
+          "en": "But you don't remember that.",
+          "id": "ws_2026_whale_escape_l5",
+          "zh": "但你不记得了。",
+          "endMs": 5000,
+          "startMs": 4000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "remember"
+        },
+        {
+          "en": "OK.",
+          "id": "ws_2026_whale_escape_l6",
+          "zh": "好的。",
+          "endMs": 5900,
+          "startMs": 5000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "OK"
+        },
+        {
+          "en": "No.",
+          "id": "ws_2026_whale_escape_l7",
+          "zh": "不。",
+          "endMs": 6400,
+          "startMs": 5500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "No"
+        },
+        {
+          "en": "So it was like when we had pigtails right up on",
+          "id": "ws_2026_whale_escape_l8",
+          "zh": "所以就像我们把辫子扎起来一样",
+          "endMs": 8520,
+          "startMs": 6000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "pigtails"
+        },
+        {
+          "en": "his tail and dad had just heard his back.",
+          "id": "ws_2026_whale_escape_l9",
+          "zh": "他的尾巴和爸爸刚刚听到他的背影。",
+          "endMs": 10920,
+          "startMs": 8520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "heard"
+        },
+        {
+          "en": "He had just slipped on his bow.",
+          "id": "ws_2026_whale_escape_l10",
+          "zh": "他刚刚在弓上滑倒了。",
+          "endMs": 12760,
+          "startMs": 10920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "slipped"
+        },
+        {
+          "en": "Yes.",
+          "id": "ws_2026_whale_escape_l11",
+          "zh": "是的。",
+          "endMs": 13660,
+          "startMs": 12760,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yes"
+        },
+        {
+          "en": "And so he would lay on his back and he would wait",
+          "id": "ws_2026_whale_escape_l12",
+          "zh": "所以他会仰面躺着等待",
+          "endMs": 15560,
+          "startMs": 13560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "would"
+        },
+        {
+          "en": "for us to dangle our hair over his mouth.",
+          "id": "ws_2026_whale_escape_l13",
+          "zh": "让我们把头发挂在他的嘴上。",
+          "endMs": 17560,
+          "startMs": 15560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "dangle"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_whale_escape_l14",
+          "zh": "是的。",
+          "endMs": 18460,
+          "startMs": 17560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "And we would try to avoid his bite.",
+          "id": "ws_2026_whale_escape_l15",
+          "zh": "我们会尽力避免被他咬。",
+          "endMs": 19520,
+          "startMs": 17880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "would"
+        },
+        {
+          "en": "He's like, what, that is scary.",
+          "id": "ws_2026_whale_escape_l16",
+          "zh": "他就像，什么，这太可怕了。",
+          "endMs": 21520,
+          "startMs": 19520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "scary"
+        },
+        {
+          "en": "Oh, yeah, you know what?",
+          "id": "ws_2026_whale_escape_l17",
+          "zh": "哦，是的，你知道吗？",
+          "endMs": 24240,
+          "startMs": 21520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "yeah"
+        },
+        {
+          "en": "You're slow.",
+          "id": "ws_2026_whale_escape_l18",
+          "zh": "你很慢。",
+          "endMs": 25140,
+          "startMs": 24240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "You're"
+        },
+        {
+          "en": "That's ridiculous.",
+          "id": "ws_2026_whale_escape_l19",
+          "zh": "这太荒谬了。",
+          "endMs": 27200,
+          "startMs": 24960,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "ridiculous"
+        },
+        {
+          "en": "It was funny.",
+          "id": "ws_2026_whale_escape_l20",
+          "zh": "这很有趣。",
+          "endMs": 28200,
+          "startMs": 27200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "funny"
+        },
+        {
+          "en": "You know, he loved her a little.",
+          "id": "ws_2026_whale_escape_l21",
+          "zh": "你知道，他有一点爱她。",
+          "endMs": 30200,
+          "startMs": 28200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "little"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_whale_escape_l22",
+          "zh": "是的。",
+          "endMs": 31200,
+          "startMs": 30200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "Oh, you wouldn't laugh.",
+          "id": "ws_2026_whale_escape_l23",
+          "zh": "哦，你不会笑的。",
+          "endMs": 32200,
+          "startMs": 31200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wouldn't"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 3842031,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_whale_escape.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_whale_escape.mp4",
+      "sceneTitle": "2026 美国悬疑剧情片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "全库最高密度 23 句快节奏美式对白！零冷场连续交锋，专门用于突破高速连读与自然反应力。",
+      "titleEn": "Escape from the Whale (2026)",
+      "titleZh": "鲸口脱险 · 2026 超高密 23 句对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_whale_escape_v1",
+          "ipa": "/remember/",
+          "pos": "高频词",
+          "term": "remember",
+          "clipId": "ws_2026_whale_escape",
+          "exampleEn": "But you don't remember that.",
+          "exampleZh": "但你不记得了。",
+          "meaningZh": "记住",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_whale_escape_v2",
+          "ipa": "/pigtails/",
+          "pos": "高频词",
+          "term": "pigtails",
+          "clipId": "ws_2026_whale_escape",
+          "exampleEn": "So it was like when we had pigtails right up on",
+          "exampleZh": "所以就像我们把辫子扎起来一样",
+          "meaningZh": "辫子",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_whale_escape_v3",
+          "ipa": "/heard/",
+          "pos": "高频词",
+          "term": "heard",
+          "clipId": "ws_2026_whale_escape",
+          "exampleEn": "his tail and dad had just heard his back.",
+          "exampleZh": "他的尾巴和爸爸刚刚听到他的背影。",
+          "meaningZh": "听到",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_whale_escape_v4",
+          "ipa": "/slipped/",
+          "pos": "高频词",
+          "term": "slipped",
+          "clipId": "ws_2026_whale_escape",
+          "exampleEn": "He had just slipped on his bow.",
+          "exampleZh": "他刚刚在弓上滑倒了。",
+          "meaningZh": "滑倒了",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-59b9261f503869",
+      "watchishStartSec": 360,
+      "watchishTitle": "鲸口脱险"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_witch_halloween",
+      "imitationPrompt": {
+        "pattern": "It wouldn't be the same without you.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "It wouldn't be the same without you."
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "It wouldn't be the same without you.",
+          "id": "ws_2026_witch_halloween_l1",
+          "zh": "没有你，情况就不一样了。",
+          "endMs": 3210,
+          "startMs": 210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wouldn't"
+        },
+        {
+          "en": "Okay, fine. Fine.",
+          "id": "ws_2026_witch_halloween_l2",
+          "zh": "好吧，好吧。美好的。",
+          "endMs": 6210,
+          "startMs": 3210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Okay"
+        },
+        {
+          "en": "Stop calling me Gigi.",
+          "id": "ws_2026_witch_halloween_l3",
+          "zh": "别再叫我吉吉了。",
+          "endMs": 8210,
+          "startMs": 6210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "calling"
+        },
+        {
+          "en": "Okay, so Gigi's in.",
+          "id": "ws_2026_witch_halloween_l4",
+          "zh": "好的，吉吉进来了。",
+          "endMs": 12210,
+          "startMs": 8210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Gigi's"
+        },
+        {
+          "en": "Meet it does get the usual spot. See you guys there.",
+          "id": "ws_2026_witch_halloween_l5",
+          "zh": "见面确实得到了平常的位置。那里见。",
+          "endMs": 15210,
+          "startMs": 12210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "usual"
+        },
+        {
+          "en": "Yep. Ready?",
+          "id": "ws_2026_witch_halloween_l6",
+          "zh": "是的。准备好？",
+          "endMs": 21300,
+          "startMs": 15210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Ready"
+        },
+        {
+          "en": "Okay, fine. Let's do it.",
+          "id": "ws_2026_witch_halloween_l7",
+          "zh": "好吧，好吧。我们开始做吧。",
+          "endMs": 23300,
+          "startMs": 21300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Let's"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 2956964,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_witch_halloween.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_witch_halloween.mp4",
+      "sceneTitle": "2026 美国青春奇幻喜剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国青春奇幻轻喜剧 7 句自然美式好友对话，掌握 It wouldn't be the same without you 等高情商表达。",
+      "titleEn": "Witch Hunter's Halloween (2026)",
+      "titleZh": "女巫猎人的万圣节 · 2026 青春轻喜剧",
+      "vocabCards": [
+        {
+          "id": "ws_2026_witch_halloween_v1",
+          "ipa": "/wouldn/",
+          "pos": "高频词",
+          "term": "wouldn",
+          "clipId": "ws_2026_witch_halloween",
+          "exampleEn": "It wouldn't be the same without you.",
+          "exampleZh": "没有你，情况就不一样了。",
+          "meaningZh": "不会",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_witch_halloween_v2",
+          "ipa": "/without/",
+          "pos": "高频词",
+          "term": "without",
+          "clipId": "ws_2026_witch_halloween",
+          "exampleEn": "It wouldn't be the same without you.",
+          "exampleZh": "没有你，情况就不一样了。",
+          "meaningZh": "没有",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_witch_halloween_v3",
+          "ipa": "/calling/",
+          "pos": "高频词",
+          "term": "calling",
+          "clipId": "ws_2026_witch_halloween",
+          "exampleEn": "Stop calling me Gigi.",
+          "exampleZh": "别再叫我吉吉了。",
+          "meaningZh": "呼叫",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_witch_halloween_v4",
+          "ipa": "/usual/",
+          "pos": "高频词",
+          "term": "usual",
+          "clipId": "ws_2026_witch_halloween",
+          "exampleEn": "Meet it does get the usual spot. See you guys there.",
+          "exampleZh": "见面确实得到了平常的位置。那里见。",
+          "meaningZh": "通常",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-f6f099548696d9",
+      "watchishStartSec": 360,
+      "watchishTitle": "女巫猎人的万圣节"
     }
   ]
 }
