@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -2153,7 +2153,7 @@
         {
           "en": "It's nice.",
           "id": "ws_2026_guardian_star_l5",
-          "zh": "（英文原声台词）",
+          "zh": "很好。",
           "endMs": 20680,
           "startMs": 19780,
           "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
@@ -4039,6 +4039,743 @@
       "watchishMediaId": "VOD-0aa98bf8067099",
       "watchishStartSec": 300,
       "watchishTitle": "精英：陆军游骑兵"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_behind_headlines",
+      "imitationPrompt": {
+        "pattern": "No, let's wear the same color like we said that no, I want to wear the star",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "No, let's wear the same color like we said that no, I want to wear the star"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "No, let's wear the same color like we said that no, I want to wear the star",
+          "id": "ws_2026_behind_headlines_l1",
+          "zh": "不，我们还是穿一样的颜色吧，就像我们说好的那样。不，我想穿有星星的衣服。",
+          "endMs": 4930,
+          "startMs": 690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "let's"
+        },
+        {
+          "en": "I know but we have this whole plan now. We're both going to wear our matching red sweaters and black velvet pants",
+          "id": "ws_2026_behind_headlines_l2",
+          "zh": "我知道，但我们现在已经有了整个计划。我们都会穿配套的红色毛衣和黑色天鹅绒裤子",
+          "endMs": 10250,
+          "startMs": 4930,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "matching"
+        },
+        {
+          "en": "I want to wear this I like the star shirt. This is too high. It's not going to be hot honey",
+          "id": "ws_2026_behind_headlines_l3",
+          "zh": "我想穿这件，我喜欢这件星星衬衫。这个太高了。不会很热的，亲爱的。",
+          "endMs": 16570,
+          "startMs": 10250,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "shirt"
+        },
+        {
+          "en": "It's cold out time. It'll be fun. We'll be wearing the same thing. I want to I want to wear the star",
+          "id": "ws_2026_behind_headlines_l4",
+          "zh": "外面很冷。会很有趣的。我们会穿一样的衣服。我想穿……我想穿星星款。",
+          "endMs": 22050,
+          "startMs": 16570,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wearing"
+        },
+        {
+          "en": "I like the star, okay",
+          "id": "ws_2026_behind_headlines_l5",
+          "zh": "我喜欢这个明星，好吧",
+          "endMs": 24050,
+          "startMs": 22050,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "like"
+        },
+        {
+          "en": "I don't want to wear the red shade with this",
+          "id": "ws_2026_behind_headlines_l6",
+          "zh": "我不想搭配这个穿红色系的衣服。",
+          "endMs": 26050,
+          "startMs": 24050,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "There she goes",
+          "id": "ws_2026_behind_headlines_l7",
+          "zh": "她就在那里",
+          "endMs": 33820,
+          "startMs": 31820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "There"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 3684150,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_behind_headlines.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_behind_headlines.mp4",
+      "sceneTitle": "2026 美国纪实剧集 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国剧集真实美式家庭日常拌嘴对白，涵盖穿搭、情绪安抚与高频生活口语。",
+      "titleEn": "Behind the Headlines (2026)",
+      "titleZh": "头条背后 · 2026 家庭对话原声",
+      "vocabCards": [
+        {
+          "id": "ws_2026_behind_headlines_v1",
+          "ipa": "/color/",
+          "pos": "高频词",
+          "term": "color",
+          "clipId": "ws_2026_behind_headlines",
+          "exampleEn": "No, let's wear the same color like we said that no, I want to wear the star",
+          "exampleZh": "不，我们还是穿一样的颜色吧，就像我们说好的那样。不，我想穿有星星的衣服。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_behind_headlines_v2",
+          "ipa": "/whole/",
+          "pos": "高频词",
+          "term": "whole",
+          "clipId": "ws_2026_behind_headlines",
+          "exampleEn": "I know but we have this whole plan now. We're both going to wear our matching red sweaters and black velvet pants",
+          "exampleZh": "我知道，但我们现在已经有了整个计划。我们都会穿配套的红色毛衣和黑色天鹅绒裤子",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_behind_headlines_v3",
+          "ipa": "/matching/",
+          "pos": "高频词",
+          "term": "matching",
+          "clipId": "ws_2026_behind_headlines",
+          "exampleEn": "I know but we have this whole plan now. We're both going to wear our matching red sweaters and black velvet pants",
+          "exampleZh": "我知道，但我们现在已经有了整个计划。我们都会穿配套的红色毛衣和黑色天鹅绒裤子",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_behind_headlines_v4",
+          "ipa": "/sweaters/",
+          "pos": "高频词",
+          "term": "sweaters",
+          "clipId": "ws_2026_behind_headlines",
+          "exampleEn": "I know but we have this whole plan now. We're both going to wear our matching red sweaters and black velvet pants",
+          "exampleZh": "我知道，但我们现在已经有了整个计划。我们都会穿配套的红色毛衣和黑色天鹅绒裤子",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-140e4e6cd2978d",
+      "watchishStartSec": 320,
+      "watchishTitle": "头条背后：琼贝妮·拉姆齐谋杀案"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2025电影",
+      "durationLabel": "00:36",
+      "id": "ws_2025_carolina_caroline",
+      "imitationPrompt": {
+        "pattern": "I ain't another station for 50 miles, sir.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I ain't another station for 50 miles, sir."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I ain't another station for 50 miles, sir.",
+          "id": "ws_2025_carolina_caroline_l1",
+          "zh": "先生，我不是 50 英里之外的另一个车站。",
+          "endMs": 5170,
+          "startMs": 1170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "another"
+        },
+        {
+          "en": "Sorry, I'm staying at town.",
+          "id": "ws_2025_carolina_caroline_l2",
+          "zh": "抱歉，我要留在城里。",
+          "endMs": 7170,
+          "startMs": 5170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "staying"
+        },
+        {
+          "en": "Uh-huh. You got family here?",
+          "id": "ws_2025_carolina_caroline_l3",
+          "zh": "嗯嗯。你有家人在这里吗？",
+          "endMs": 9170,
+          "startMs": 7170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "family"
+        },
+        {
+          "en": "No.",
+          "id": "ws_2025_carolina_caroline_l4",
+          "zh": "不。",
+          "endMs": 11170,
+          "startMs": 9170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "No"
+        },
+        {
+          "en": "You weren't for all county, huh?",
+          "id": "ws_2025_carolina_caroline_l5",
+          "zh": "你不适合全县，是吧？",
+          "endMs": 13170,
+          "startMs": 11170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "weren't"
+        },
+        {
+          "en": "No, sir.",
+          "id": "ws_2025_carolina_caroline_l6",
+          "zh": "不，先生。",
+          "endMs": 14170,
+          "startMs": 13170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "sir"
+        },
+        {
+          "en": "I got family and ain't with all county,",
+          "id": "ws_2025_carolina_caroline_l7",
+          "zh": "我有家人但不和所有县的人在一起",
+          "endMs": 16170,
+          "startMs": 14170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "family"
+        },
+        {
+          "en": "but you're staying in town.",
+          "id": "ws_2025_carolina_caroline_l8",
+          "zh": "但你要留在城里。",
+          "endMs": 18170,
+          "startMs": 16170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "staying"
+        },
+        {
+          "en": "Whoo.",
+          "id": "ws_2025_carolina_caroline_l9",
+          "zh": "呼。",
+          "endMs": 20170,
+          "startMs": 18170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Whoo"
+        },
+        {
+          "en": "All right.",
+          "id": "ws_2025_carolina_caroline_l10",
+          "zh": "好的。",
+          "endMs": 21170,
+          "startMs": 20170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "Well, 69, then.",
+          "id": "ws_2025_carolina_caroline_l11",
+          "zh": "那么，69 岁。",
+          "endMs": 22170,
+          "startMs": 21170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Well"
+        },
+        {
+          "en": "OK.",
+          "id": "ws_2025_carolina_caroline_l12",
+          "zh": "好的。",
+          "endMs": 24860,
+          "startMs": 22170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "OK"
+        },
+        {
+          "en": "Got a 10.",
+          "id": "ws_2025_carolina_caroline_l13",
+          "zh": "得了10分。",
+          "endMs": 25860,
+          "startMs": 24860,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Got"
+        },
+        {
+          "en": "Mm-hmm.",
+          "id": "ws_2025_carolina_caroline_l14",
+          "zh": "嗯嗯。",
+          "endMs": 28240,
+          "startMs": 25860,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hmm"
+        },
+        {
+          "en": "Mm-hmm.",
+          "id": "ws_2025_carolina_caroline_l15",
+          "zh": "嗯嗯。",
+          "endMs": 29240,
+          "startMs": 28240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hmm"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 2042835,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2025_carolina_caroline.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2025_carolina_caroline.mp4",
+      "sceneTitle": "2025 美国公路剧情片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2025 美国公路剧情电影 15 句高频快节奏对话，沉浸式练习美式南方口音与日常寒暄。",
+      "titleEn": "Carolina Caroline (2025)",
+      "titleZh": "卡罗来纳 卡罗琳 · 2025 小镇偶遇",
+      "vocabCards": [
+        {
+          "id": "ws_2025_carolina_caroline_v1",
+          "ipa": "/another/",
+          "pos": "高频词",
+          "term": "another",
+          "clipId": "ws_2025_carolina_caroline",
+          "exampleEn": "I ain't another station for 50 miles, sir.",
+          "exampleZh": "先生，我不是 50 英里之外的另一个车站。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_carolina_caroline_v2",
+          "ipa": "/station/",
+          "pos": "高频词",
+          "term": "station",
+          "clipId": "ws_2025_carolina_caroline",
+          "exampleEn": "I ain't another station for 50 miles, sir.",
+          "exampleZh": "先生，我不是 50 英里之外的另一个车站。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_carolina_caroline_v3",
+          "ipa": "/miles/",
+          "pos": "高频词",
+          "term": "miles",
+          "clipId": "ws_2025_carolina_caroline",
+          "exampleEn": "I ain't another station for 50 miles, sir.",
+          "exampleZh": "先生，我不是 50 英里之外的另一个车站。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_carolina_caroline_v4",
+          "ipa": "/staying/",
+          "pos": "高频词",
+          "term": "staying",
+          "clipId": "ws_2025_carolina_caroline",
+          "exampleEn": "Sorry, I'm staying at town.",
+          "exampleZh": "抱歉，我要留在城里。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-1deb9bb488c014",
+      "watchishStartSec": 320,
+      "watchishTitle": "卡罗来纳 卡罗琳"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_mendoza_trial",
+      "imitationPrompt": {
+        "pattern": "It's been a mistake.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "It's been a mistake."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "It's been a mistake.",
+          "id": "ws_2026_mendoza_trial_l1",
+          "zh": "这是一个错误。",
+          "endMs": 2050,
+          "startMs": 210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "mistake"
+        },
+        {
+          "en": "I am innocent.",
+          "id": "ws_2026_mendoza_trial_l2",
+          "zh": "我是无辜的。",
+          "endMs": 3350,
+          "startMs": 2050,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "innocent"
+        },
+        {
+          "en": "I was brave.",
+          "id": "ws_2026_mendoza_trial_l3",
+          "zh": "我很勇敢。",
+          "endMs": 5250,
+          "startMs": 3350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "brave"
+        },
+        {
+          "en": "Hold your tongues.",
+          "id": "ws_2026_mendoza_trial_l4",
+          "zh": "管住你的舌头。",
+          "endMs": 7450,
+          "startMs": 5250,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "tongues"
+        },
+        {
+          "en": "Let's you desecrate, Lady Justice, any further.",
+          "id": "ws_2026_mendoza_trial_l5",
+          "zh": "正义女神，让你再亵渎吧。",
+          "endMs": 10150,
+          "startMs": 7450,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "desecrate"
+        },
+        {
+          "en": "The 12 good men and women of the jury",
+          "id": "ws_2026_mendoza_trial_l6",
+          "zh": "评审团的12位好男女",
+          "endMs": 12450,
+          "startMs": 10150,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "women"
+        },
+        {
+          "en": "have found you guilty beyond any reasonable doubt",
+          "id": "ws_2026_mendoza_trial_l7",
+          "zh": "毫无合理怀疑地认定你有罪",
+          "endMs": 15330,
+          "startMs": 12450,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "reasonable"
+        },
+        {
+          "en": "and have to do consideration for the proper punishment,",
+          "id": "ws_2026_mendoza_trial_l8",
+          "zh": "并必须考虑适当的惩罚，",
+          "endMs": 18790,
+          "startMs": 15330,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "consideration"
+        },
+        {
+          "en": "given the wickedness of your crime.",
+          "id": "ws_2026_mendoza_trial_l9",
+          "zh": "鉴于你罪行的邪恶性。",
+          "endMs": 21330,
+          "startMs": 18790,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wickedness"
+        },
+        {
+          "en": "I hereby sense you.",
+          "id": "ws_2026_mendoza_trial_l10",
+          "zh": "我特此感应到你。",
+          "endMs": 23330,
+          "startMs": 21330,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hereby"
+        },
+        {
+          "en": "The 15 hugs and kisses from the nearest judge.",
+          "id": "ws_2026_mendoza_trial_l11",
+          "zh": "来自最近的法官的 15 个拥抱和亲吻。",
+          "endMs": 27170,
+          "startMs": 23330,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "nearest"
+        },
+        {
+          "en": "Oh, my God.",
+          "id": "ws_2026_mendoza_trial_l12",
+          "zh": "我的天啊。",
+          "endMs": 29170,
+          "startMs": 28170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "God"
+        },
+        {
+          "en": "Oh, my God.",
+          "id": "ws_2026_mendoza_trial_l13",
+          "zh": "我的天啊。",
+          "endMs": 30170,
+          "startMs": 29170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "God"
+        },
+        {
+          "en": "Oh, my God.",
+          "id": "ws_2026_mendoza_trial_l14",
+          "zh": "我的天啊。",
+          "endMs": 31170,
+          "startMs": 30170,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "God"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 2654187,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_mendoza_trial.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_mendoza_trial.mp4",
+      "sceneTitle": "2026 美国剧集 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国黑白法庭风格剧集 14 句极具张力的辩护对白，掌握 Hold your tongues、innocent 等地道表达。",
+      "titleEn": "Jordan Mendoza's Nightmare (2026)",
+      "titleZh": "门多萨的梦魇 · 2026 黑白法庭对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_mendoza_trial_v1",
+          "ipa": "/mistake/",
+          "pos": "高频词",
+          "term": "mistake",
+          "clipId": "ws_2026_mendoza_trial",
+          "exampleEn": "It's been a mistake.",
+          "exampleZh": "这是一个错误。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_mendoza_trial_v2",
+          "ipa": "/innocent/",
+          "pos": "高频词",
+          "term": "innocent",
+          "clipId": "ws_2026_mendoza_trial",
+          "exampleEn": "I am innocent.",
+          "exampleZh": "我是无辜的。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_mendoza_trial_v3",
+          "ipa": "/brave/",
+          "pos": "高频词",
+          "term": "brave",
+          "clipId": "ws_2026_mendoza_trial",
+          "exampleEn": "I was brave.",
+          "exampleZh": "我很勇敢。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_mendoza_trial_v4",
+          "ipa": "/tongues/",
+          "pos": "高频词",
+          "term": "tongues",
+          "clipId": "ws_2026_mendoza_trial",
+          "exampleEn": "Hold your tongues.",
+          "exampleZh": "管住你的舌头。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-225efb1a36c10e",
+      "watchishStartSec": 340,
+      "watchishTitle": "乔丹・门多萨的梦魇"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026纪录片",
+      "durationLabel": "00:36",
+      "id": "ws_2026_rob_lowe_outsiders",
+      "imitationPrompt": {
+        "pattern": "calls his agent, um, yeah, they had me sharing a room.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "calls his agent, um, yeah, they had me sharing a room."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "calls his agent, um, yeah, they had me sharing a room.",
+          "id": "ws_2026_rob_lowe_outsiders_l1",
+          "zh": "打电话给他的经纪人，嗯，是的，他们让我共用一个房间。",
+          "endMs": 3000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "sharing"
+        },
+        {
+          "en": "Yeah, next thing I know, Tom's got his own room.",
+          "id": "ws_2026_rob_lowe_outsiders_l2",
+          "zh": "是的，接下来我知道，汤姆有了自己的房间。",
+          "endMs": 7000,
+          "startMs": 3000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "thing"
+        },
+        {
+          "en": "And I was like, this kid's a baller.",
+          "id": "ws_2026_rob_lowe_outsiders_l3",
+          "zh": "我当时想，这孩子是个球手。",
+          "endMs": 11000,
+          "startMs": 7000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "baller"
+        },
+        {
+          "en": "When the auditions ended in New York City,",
+          "id": "ws_2026_rob_lowe_outsiders_l4",
+          "zh": "当纽约市的试镜结束时，",
+          "endMs": 14000,
+          "startMs": 11000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "auditions"
+        },
+        {
+          "en": "we felt like we had earned something.",
+          "id": "ws_2026_rob_lowe_outsiders_l5",
+          "zh": "我们感觉我们赚到了一些东西。",
+          "endMs": 18000,
+          "startMs": 14000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "something"
+        },
+        {
+          "en": "The signs are good.",
+          "id": "ws_2026_rob_lowe_outsiders_l6",
+          "zh": "迹象良好。",
+          "endMs": 20000,
+          "startMs": 18000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "signs"
+        },
+        {
+          "en": "We're survived then.",
+          "id": "ws_2026_rob_lowe_outsiders_l7",
+          "zh": "那我们就活下来了。",
+          "endMs": 22000,
+          "startMs": 20000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "survived"
+        },
+        {
+          "en": "And still, no answers.",
+          "id": "ws_2026_rob_lowe_outsiders_l8",
+          "zh": "但仍然没有答案。",
+          "endMs": 24000,
+          "startMs": 22000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "answers"
+        },
+        {
+          "en": "You're just left sweating it out.",
+          "id": "ws_2026_rob_lowe_outsiders_l9",
+          "zh": "你只剩下流汗了。",
+          "endMs": 28000,
+          "startMs": 24000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "sweating"
+        },
+        {
+          "en": "Are you in school at this time?",
+          "id": "ws_2026_rob_lowe_outsiders_l10",
+          "zh": "你这个时候在学校吗？",
+          "endMs": 30000,
+          "startMs": 28000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "school"
+        },
+        {
+          "en": "Yeah, go to Sami.",
+          "id": "ws_2026_rob_lowe_outsiders_l11",
+          "zh": "是啊，去萨米吧。",
+          "endMs": 32000,
+          "startMs": 30000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "And so how are you doing both?",
+          "id": "ws_2026_rob_lowe_outsiders_l12",
+          "zh": "那么你这两件事做得怎么样呢？",
+          "endMs": 34000,
+          "startMs": 32000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "doing"
+        },
+        {
+          "en": "You just don't show up.",
+          "id": "ws_2026_rob_lowe_outsiders_l13",
+          "zh": "你只是不出现。",
+          "endMs": 36000,
+          "startMs": 34000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 2463771,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_rob_lowe_outsiders.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_rob_lowe_outsiders.mp4",
+      "sceneTitle": "2026 好莱坞影人纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 好莱坞纪录片 13 句鲜活影人访谈，地道美式俚语 baller、next thing I know、audition 一网打尽。",
+      "titleEn": "Rob Lowe: The Outsiders (2026)",
+      "titleZh": "罗伯·洛：小教父本色 · 2026 好莱坞幕后",
+      "vocabCards": [
+        {
+          "id": "ws_2026_rob_lowe_outsiders_v1",
+          "ipa": "/calls/",
+          "pos": "高频词",
+          "term": "calls",
+          "clipId": "ws_2026_rob_lowe_outsiders",
+          "exampleEn": "calls his agent, um, yeah, they had me sharing a room.",
+          "exampleZh": "打电话给他的经纪人，嗯，是的，他们让我共用一个房间。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_rob_lowe_outsiders_v2",
+          "ipa": "/agent/",
+          "pos": "高频词",
+          "term": "agent",
+          "clipId": "ws_2026_rob_lowe_outsiders",
+          "exampleEn": "calls his agent, um, yeah, they had me sharing a room.",
+          "exampleZh": "打电话给他的经纪人，嗯，是的，他们让我共用一个房间。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_rob_lowe_outsiders_v3",
+          "ipa": "/sharing/",
+          "pos": "高频词",
+          "term": "sharing",
+          "clipId": "ws_2026_rob_lowe_outsiders",
+          "exampleEn": "calls his agent, um, yeah, they had me sharing a room.",
+          "exampleZh": "打电话给他的经纪人，嗯，是的，他们让我共用一个房间。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_rob_lowe_outsiders_v4",
+          "ipa": "/baller/",
+          "pos": "高频词",
+          "term": "baller",
+          "clipId": "ws_2026_rob_lowe_outsiders",
+          "exampleEn": "And I was like, this kid's a baller.",
+          "exampleZh": "我当时想，这孩子是个球手。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-2b1c64727f7f19",
+      "watchishStartSec": 340,
+      "watchishTitle": "罗伯・洛：小教父本色"
     }
   ]
 }
