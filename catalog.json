@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -4776,6 +4776,658 @@
       "watchishMediaId": "VOD-2b1c64727f7f19",
       "watchishStartSec": 340,
       "watchishTitle": "罗伯・洛：小教父本色"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_nov_1963",
+      "imitationPrompt": {
+        "pattern": "I'll teach you which of it's south right after the mission of any third, so that",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I'll teach you which of it's south right after the mission of any third, so that"
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I'll teach you which of it's south right after the mission of any third, so that",
+          "id": "ws_2026_nov_1963_l1",
+          "zh": "我会在第三个任务完成后告诉你哪一个是南边，这样",
+          "endMs": 3600,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "mission"
+        },
+        {
+          "en": "I can't show up.",
+          "id": "ws_2026_nov_1963_l2",
+          "zh": "我不能出现。",
+          "endMs": 4600,
+          "startMs": 3600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "can't"
+        },
+        {
+          "en": "By home, who is driving me?",
+          "id": "ws_2026_nov_1963_l3",
+          "zh": "回家的路上，谁开车送我？",
+          "endMs": 6080,
+          "startMs": 4600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "driving"
+        },
+        {
+          "en": "That's what I'm going to say.",
+          "id": "ws_2026_nov_1963_l4",
+          "zh": "这就是我要说的。",
+          "endMs": 7080,
+          "startMs": 6080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "It's possible.",
+          "id": "ws_2026_nov_1963_l5",
+          "zh": "这是有可能的。",
+          "endMs": 8080,
+          "startMs": 7080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "possible"
+        },
+        {
+          "en": "Enough.",
+          "id": "ws_2026_nov_1963_l6",
+          "zh": "足够的。",
+          "endMs": 10420,
+          "startMs": 8080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Enough"
+        },
+        {
+          "en": "Just stay focused.",
+          "id": "ws_2026_nov_1963_l7",
+          "zh": "只要保持专注即可。",
+          "endMs": 11420,
+          "startMs": 10420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "focused"
+        },
+        {
+          "en": "Can we fucking car?",
+          "id": "ws_2026_nov_1963_l8",
+          "zh": "我们他妈的可以开车吗？",
+          "endMs": 14690,
+          "startMs": 11420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "fucking"
+        },
+        {
+          "en": "To us, he was just the guy.",
+          "id": "ws_2026_nov_1963_l9",
+          "zh": "对我们来说，他只是那个人。",
+          "endMs": 21880,
+          "startMs": 14690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "just"
+        },
+        {
+          "en": "When word came, that he was headed to Dallas, he left.",
+          "id": "ws_2026_nov_1963_l10",
+          "zh": "当得知他要去达拉斯时，他就离开了。",
+          "endMs": 24640,
+          "startMs": 21880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "headed"
+        },
+        {
+          "en": "But the assets we had down there, that became where the debt gets paid.",
+          "id": "ws_2026_nov_1963_l11",
+          "zh": "但我们在那里拥有的资产，却成了偿还债务的地方。",
+          "endMs": 29120,
+          "startMs": 24640,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "assets"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 1378431,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_nov_1963.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_nov_1963.mp4",
+      "sceneTitle": "2026 美国历史悬疑电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国年代悬疑电影暗夜车库 11 句紧凑美音对白，适合 B2 进阶盲听与连读强化。",
+      "titleEn": "November 1963 (2026)",
+      "titleZh": "1963 年 11 月 · 2026 复古谍影对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_nov_1963_v1",
+          "ipa": "/teach/",
+          "pos": "高频词",
+          "term": "teach",
+          "clipId": "ws_2026_nov_1963",
+          "exampleEn": "I'll teach you which of it's south right after the mission of any third, so that",
+          "exampleZh": "我会在第三个任务完成后告诉你哪一个是南边，这样",
+          "meaningZh": "教",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_nov_1963_v2",
+          "ipa": "/south/",
+          "pos": "高频词",
+          "term": "south",
+          "clipId": "ws_2026_nov_1963",
+          "exampleEn": "I'll teach you which of it's south right after the mission of any third, so that",
+          "exampleZh": "我会在第三个任务完成后告诉你哪一个是南边，这样",
+          "meaningZh": "南",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_nov_1963_v3",
+          "ipa": "/mission/",
+          "pos": "高频词",
+          "term": "mission",
+          "clipId": "ws_2026_nov_1963",
+          "exampleEn": "I'll teach you which of it's south right after the mission of any third, so that",
+          "exampleZh": "我会在第三个任务完成后告诉你哪一个是南边，这样",
+          "meaningZh": "使命",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_nov_1963_v4",
+          "ipa": "/third/",
+          "pos": "高频词",
+          "term": "third",
+          "clipId": "ws_2026_nov_1963",
+          "exampleEn": "I'll teach you which of it's south right after the mission of any third, so that",
+          "exampleZh": "我会在第三个任务完成后告诉你哪一个是南边，这样",
+          "meaningZh": "第三",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-b76dc1fcc721ad",
+      "watchishStartSec": 330,
+      "watchishTitle": "1963年11月"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_love_of_lifetime",
+      "imitationPrompt": {
+        "pattern": "Yeah, you learned the compartment all right?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Yeah, you learned the compartment all right?"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Yeah, you learned the compartment all right?",
+          "id": "ws_2026_love_of_lifetime_l1",
+          "zh": "是的，你学会了隔间吗？",
+          "endMs": 4400,
+          "startMs": 460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "compartment"
+        },
+        {
+          "en": "I like math. I just asked my brothers if I could do their homework.",
+          "id": "ws_2026_love_of_lifetime_l2",
+          "zh": "我喜欢数学。我只是问我的兄弟们我是否可以做他们的作业。",
+          "endMs": 10000,
+          "startMs": 6880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "brothers"
+        },
+        {
+          "en": "You were a nerd. Yeah, it was bad. Yeah, I was. I was really shy and then I'm like fourth grade",
+          "id": "ws_2026_love_of_lifetime_l3",
+          "zh": "你是个书呆子。是的，这很糟糕。是的，我是。我真的很害羞，然后我就像四年级一样",
+          "endMs": 17120,
+          "startMs": 10640,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "really"
+        },
+        {
+          "en": "we've played true to Dare for the first time and I",
+          "id": "ws_2026_love_of_lifetime_l4",
+          "zh": "我们第一次真正做到了敢于敢为人先，我",
+          "endMs": 20440,
+          "startMs": 17680,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "played"
+        },
+        {
+          "en": "I did every single player. That would get the play of the line. I would like. I",
+          "id": "ws_2026_love_of_lifetime_l5",
+          "zh": "我做了每一个球员。这样就可以发挥出台词的作用了。我想。我",
+          "endMs": 28400,
+          "startMs": 22680,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "single"
+        },
+        {
+          "en": "I love my. Yeah, I... I...",
+          "id": "ws_2026_love_of_lifetime_l6",
+          "zh": "我爱我的。是的，我……我……",
+          "endMs": 32400,
+          "startMs": 28400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "love"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 7390512,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_love_of_lifetime.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_love_of_lifetime.mp4",
+      "sceneTitle": "2026 美国浪漫剧情片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国浪漫剧情片秋日公园自然闲聊，覆盖童年趣事、nerd、Truth or Dare 等地道日常美语。",
+      "titleEn": "Love of a Lifetime (2026)",
+      "titleZh": "一生所爱 2026 · 秋日漫步闲聊",
+      "vocabCards": [
+        {
+          "id": "ws_2026_love_of_lifetime_v1",
+          "ipa": "/learned/",
+          "pos": "高频词",
+          "term": "learned",
+          "clipId": "ws_2026_love_of_lifetime",
+          "exampleEn": "Yeah, you learned the compartment all right?",
+          "exampleZh": "是的，你学会了隔间吗？",
+          "meaningZh": "学到了",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_love_of_lifetime_v2",
+          "ipa": "/compartment/",
+          "pos": "高频词",
+          "term": "compartment",
+          "clipId": "ws_2026_love_of_lifetime",
+          "exampleEn": "Yeah, you learned the compartment all right?",
+          "exampleZh": "是的，你学会了隔间吗？",
+          "meaningZh": "隔间",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_love_of_lifetime_v3",
+          "ipa": "/asked/",
+          "pos": "高频词",
+          "term": "asked",
+          "clipId": "ws_2026_love_of_lifetime",
+          "exampleEn": "I like math. I just asked my brothers if I could do their homework.",
+          "exampleZh": "我喜欢数学。我只是问我的兄弟们我是否可以做他们的作业。",
+          "meaningZh": "问",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_love_of_lifetime_v4",
+          "ipa": "/brothers/",
+          "pos": "高频词",
+          "term": "brothers",
+          "clipId": "ws_2026_love_of_lifetime",
+          "exampleEn": "I like math. I just asked my brothers if I could do their homework.",
+          "exampleZh": "我喜欢数学。我只是问我的兄弟们我是否可以做他们的作业。",
+          "meaningZh": "兄弟",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-a75904d80c45d2",
+      "watchishStartSec": 340,
+      "watchishTitle": "一生所爱2026"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_unholy_night",
+      "imitationPrompt": {
+        "pattern": "Always slices.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Always slices."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Always slices.",
+          "id": "ws_2026_unholy_night_l1",
+          "zh": "总是切片。",
+          "endMs": 1800,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Always"
+        },
+        {
+          "en": "Come on.",
+          "id": "ws_2026_unholy_night_l2",
+          "zh": "快点。",
+          "endMs": 2700,
+          "startMs": 1800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Come"
+        },
+        {
+          "en": "Is there any around you say?",
+          "id": "ws_2026_unholy_night_l3",
+          "zh": "你说的周围有吗？",
+          "endMs": 3800,
+          "startMs": 2600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "around"
+        },
+        {
+          "en": "I thought we could do a difference.",
+          "id": "ws_2026_unholy_night_l4",
+          "zh": "我认为我们可以有所作为。",
+          "endMs": 4800,
+          "startMs": 3800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "difference"
+        },
+        {
+          "en": "What about the teacher?",
+          "id": "ws_2026_unholy_night_l5",
+          "zh": "老师呢？",
+          "endMs": 6400,
+          "startMs": 4800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "teacher"
+        },
+        {
+          "en": "All right, just give me a knife.",
+          "id": "ws_2026_unholy_night_l6",
+          "zh": "好吧，给我一把刀吧。",
+          "endMs": 10430,
+          "startMs": 6400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "You're going to wear that shirt for Christmas?",
+          "id": "ws_2026_unholy_night_l7",
+          "zh": "圣诞节你会穿那件衬衫吗？",
+          "endMs": 13230,
+          "startMs": 10430,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Christmas"
+        },
+        {
+          "en": "You want just putting that work.",
+          "id": "ws_2026_unholy_night_l8",
+          "zh": "你只想投入这项工作。",
+          "endMs": 14830,
+          "startMs": 13230,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "putting"
+        },
+        {
+          "en": "Graduates like Guy Ferrari, do you?",
+          "id": "ws_2026_unholy_night_l9",
+          "zh": "像盖·法拉利这样的毕业生，你呢？",
+          "endMs": 16230,
+          "startMs": 14830,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Graduates"
+        },
+        {
+          "en": "Why don't you wear the shirt you've known that got you from there?",
+          "id": "ws_2026_unholy_night_l10",
+          "zh": "你为什么不穿那件你熟悉的、带你离开那里的衬衫呢？",
+          "endMs": 18430,
+          "startMs": 16230,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "you've"
+        },
+        {
+          "en": "It doesn't fit, Mark.",
+          "id": "ws_2026_unholy_night_l11",
+          "zh": "这不合适，马克。",
+          "endMs": 19630,
+          "startMs": 18430,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "doesn't"
+        },
+        {
+          "en": "It's been three years.",
+          "id": "ws_2026_unholy_night_l12",
+          "zh": "已经三年了。",
+          "endMs": 20630,
+          "startMs": 19630,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "three"
+        },
+        {
+          "en": "God rest yourself.",
+          "id": "ws_2026_unholy_night_l13",
+          "zh": "愿上帝安息吧。",
+          "endMs": 21830,
+          "startMs": 20630,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "yourself"
+        },
+        {
+          "en": "I won't do whoever worked.",
+          "id": "ws_2026_unholy_night_l14",
+          "zh": "谁工作过我就不会做。",
+          "endMs": 23230,
+          "startMs": 21830,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "whoever"
+        },
+        {
+          "en": "She would want you to, especially after, you know.",
+          "id": "ws_2026_unholy_night_l15",
+          "zh": "她会希望你这么做，尤其是之后，你知道。",
+          "endMs": 27830,
+          "startMs": 23230,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "especially"
+        },
+        {
+          "en": "They're here already.",
+          "id": "ws_2026_unholy_night_l16",
+          "zh": "他们已经来了。",
+          "endMs": 29630,
+          "startMs": 27830,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "They're"
+        },
+        {
+          "en": "Probably your brother.",
+          "id": "ws_2026_unholy_night_l17",
+          "zh": "可能是你弟弟。",
+          "endMs": 31030,
+          "startMs": 29630,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Probably"
+        },
+        {
+          "en": "I'm not you let me see it here.",
+          "id": "ws_2026_unholy_night_l18",
+          "zh": "我不是你让我看到这里的。",
+          "endMs": 32229,
+          "startMs": 31030,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "here"
+        },
+        {
+          "en": "Last year Vince was early in the last last...",
+          "id": "ws_2026_unholy_night_l19",
+          "zh": "去年文斯早在去年的最后......",
+          "endMs": 34230,
+          "startMs": 32229,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Vince"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 4414095,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_unholy_night.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_unholy_night.mp4",
+      "sceneTitle": "2026 美国悬疑喜剧片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国悬疑喜剧 19 句超高密度家庭快节奏交锋，极佳的真实口语连读与反应力特训材料。",
+      "titleEn": "Unholy Night (2026)",
+      "titleZh": "不洁之夜 · 2026 家庭快节奏交锋",
+      "vocabCards": [
+        {
+          "id": "ws_2026_unholy_night_v1",
+          "ipa": "/slices/",
+          "pos": "高频词",
+          "term": "slices",
+          "clipId": "ws_2026_unholy_night",
+          "exampleEn": "Always slices.",
+          "exampleZh": "总是切片。",
+          "meaningZh": "切片",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_unholy_night_v2",
+          "ipa": "/thought/",
+          "pos": "高频词",
+          "term": "thought",
+          "clipId": "ws_2026_unholy_night",
+          "exampleEn": "I thought we could do a difference.",
+          "exampleZh": "我认为我们可以有所作为。",
+          "meaningZh": "想法",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_unholy_night_v3",
+          "ipa": "/difference/",
+          "pos": "高频词",
+          "term": "difference",
+          "clipId": "ws_2026_unholy_night",
+          "exampleEn": "I thought we could do a difference.",
+          "exampleZh": "我认为我们可以有所作为。",
+          "meaningZh": "不同之处",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_unholy_night_v4",
+          "ipa": "/teacher/",
+          "pos": "高频词",
+          "term": "teacher",
+          "clipId": "ws_2026_unholy_night",
+          "exampleEn": "What about the teacher?",
+          "exampleZh": "老师呢？",
+          "meaningZh": "老师",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-9ab8105c0230ad",
+      "watchishStartSec": 340,
+      "watchishTitle": "不洁之夜"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_lost_xmas_gift",
+      "imitationPrompt": {
+        "pattern": "I'm sorry.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I'm sorry."
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I'm sorry.",
+          "id": "ws_2026_lost_xmas_gift_l1",
+          "zh": "对不起。",
+          "endMs": 8740,
+          "startMs": 500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "sorry"
+        },
+        {
+          "en": "Guys, what's happening?",
+          "id": "ws_2026_lost_xmas_gift_l2",
+          "zh": "伙计们，发生了什么事？",
+          "endMs": 10740,
+          "startMs": 8740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "happening"
+        },
+        {
+          "en": "This way, this way, this way.",
+          "id": "ws_2026_lost_xmas_gift_l3",
+          "zh": "这边，这边，这边。",
+          "endMs": 11740,
+          "startMs": 10740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "This"
+        },
+        {
+          "en": "What's going on?",
+          "id": "ws_2026_lost_xmas_gift_l4",
+          "zh": "这是怎么回事？",
+          "endMs": 12740,
+          "startMs": 11740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What's"
+        },
+        {
+          "en": "Oh, my gosh.",
+          "id": "ws_2026_lost_xmas_gift_l5",
+          "zh": "哦，天哪。",
+          "endMs": 14740,
+          "startMs": 12740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "gosh"
+        },
+        {
+          "en": "I can't get any knock.",
+          "id": "ws_2026_lost_xmas_gift_l6",
+          "zh": "我听不到任何敲门声。",
+          "endMs": 16740,
+          "startMs": 14740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "can't"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 4229415,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_lost_xmas_gift.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_lost_xmas_gift.mp4",
+      "sceneTitle": "2026 美国圣诞奇幻喜剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国轻松圣诞奇幻电影高频短句对白，掌握 What's happening / This way / What's going on 等实用口语。",
+      "titleEn": "The Missing Christmas Gift (2026)",
+      "titleZh": "丢失的圣诞礼物 · 2026 圣诞奇幻冒险",
+      "vocabCards": [
+        {
+          "id": "ws_2026_lost_xmas_gift_v1",
+          "ipa": "/happening/",
+          "pos": "高频词",
+          "term": "happening",
+          "clipId": "ws_2026_lost_xmas_gift",
+          "exampleEn": "Guys, what's happening?",
+          "exampleZh": "伙计们，发生了什么事？",
+          "meaningZh": "正在发生",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_lost_xmas_gift_v2",
+          "ipa": "/knock/",
+          "pos": "高频词",
+          "term": "knock",
+          "clipId": "ws_2026_lost_xmas_gift",
+          "exampleEn": "I can't get any knock.",
+          "exampleZh": "我听不到任何敲门声。",
+          "meaningZh": "敲",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-3e4f46fd902670",
+      "watchishStartSec": 340,
+      "watchishTitle": "丢失的圣诞礼物"
     }
   ]
 }
