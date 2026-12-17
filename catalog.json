@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -2954,6 +2954,507 @@
       "watchishMediaId": "VOD-0e89aa38b96ca7",
       "watchishStartSec": 340,
       "watchishTitle": "另一个妈妈"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_revisit",
+      "imitationPrompt": {
+        "pattern": "Do you live here?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Do you live here?"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Do you live here?",
+          "id": "ws_2026_revisit_l1",
+          "zh": "你住这里啊？",
+          "endMs": 9730,
+          "startMs": 7730,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "live"
+        },
+        {
+          "en": "Of course I live here.",
+          "id": "ws_2026_revisit_l2",
+          "zh": "我当然住在这里。",
+          "endMs": 11990,
+          "startMs": 9990,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "course"
+        },
+        {
+          "en": "I'm selling raffle tickets to support my school's robotics club. We have one for 20 or five five for a hundred.",
+          "id": "ws_2026_revisit_l3",
+          "zh": "我正在售卖抽奖券，为我学校的机器人俱乐部筹集资金。我们一张20元，或者五张100元。",
+          "endMs": 22420,
+          "startMs": 12650,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "school's"
+        },
+        {
+          "en": "Sorry, now it's not a good time.",
+          "id": "ws_2026_revisit_l4",
+          "zh": "抱歉，现在不是个好时机。",
+          "endMs": 24940,
+          "startMs": 22940,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Sorry"
+        },
+        {
+          "en": "Oh, okay. Thanks. Hey!",
+          "id": "ws_2026_revisit_l5",
+          "zh": "哦，好的。谢谢。嘿！",
+          "endMs": 34800,
+          "startMs": 25460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Thanks"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 2208765,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_revisit.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_revisit.mp4",
+      "sceneTitle": "2026 美国剧情电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国原声剧情片清晰对白，实用社区募捐与日常礼貌婉拒表达，适合 B1 盲听进阶。",
+      "titleEn": "The Revisit (2026)",
+      "titleZh": "回访 · 2026 悬疑剧情对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_revisit_v1",
+          "ipa": "/course/",
+          "pos": "高频词",
+          "term": "course",
+          "clipId": "ws_2026_revisit",
+          "exampleEn": "Of course I live here.",
+          "exampleZh": "我当然住在这里。",
+          "meaningZh": "课程",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_revisit_v2",
+          "ipa": "/selling/",
+          "pos": "高频词",
+          "term": "selling",
+          "clipId": "ws_2026_revisit",
+          "exampleEn": "I'm selling raffle tickets to support my school's robotics club. We have one for 20 or five five for a hundred.",
+          "exampleZh": "我正在售卖抽奖券，为我学校的机器人俱乐部筹集资金。我们一张20元，或者五张100元。",
+          "meaningZh": "出售",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_revisit_v3",
+          "ipa": "/raffle/",
+          "pos": "高频词",
+          "term": "raffle",
+          "clipId": "ws_2026_revisit",
+          "exampleEn": "I'm selling raffle tickets to support my school's robotics club. We have one for 20 or five five for a hundred.",
+          "exampleZh": "我正在售卖抽奖券，为我学校的机器人俱乐部筹集资金。我们一张20元，或者五张100元。",
+          "meaningZh": "抽彩售货",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_revisit_v4",
+          "ipa": "/tickets/",
+          "pos": "高频词",
+          "term": "tickets",
+          "clipId": "ws_2026_revisit",
+          "exampleEn": "I'm selling raffle tickets to support my school's robotics club. We have one for 20 or five five for a hundred.",
+          "exampleZh": "我正在售卖抽奖券，为我学校的机器人俱乐部筹集资金。我们一张20元，或者五张100元。",
+          "meaningZh": "工单",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-104bff4e6dd17b",
+      "watchishStartSec": 300,
+      "watchishTitle": "回访"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2025电影",
+      "durationLabel": "00:36",
+      "id": "ws_2025_time_rescue",
+      "imitationPrompt": {
+        "pattern": "Yeah, maybe drop the attitude.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Yeah, maybe drop the attitude."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Yeah, maybe drop the attitude.",
+          "id": "ws_2025_time_rescue_l1",
+          "zh": "是啊，也许该收敛一下态度。",
+          "endMs": 6510,
+          "startMs": 560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "attitude"
+        },
+        {
+          "en": "Hi dad.",
+          "id": "ws_2025_time_rescue_l2",
+          "zh": "- 嗨 爸爸",
+          "endMs": 9110,
+          "startMs": 8109,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "dad"
+        },
+        {
+          "en": "Yep, yep, yep, yep, yep.",
+          "id": "ws_2025_time_rescue_l3",
+          "zh": "对，对，对，对，对。",
+          "endMs": 11110,
+          "startMs": 9110,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yep"
+        },
+        {
+          "en": "I'm confused.",
+          "id": "ws_2025_time_rescue_l4",
+          "zh": "我糊涂了。",
+          "endMs": 33880,
+          "startMs": 11110,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "confused"
+        },
+        {
+          "en": "My name.",
+          "id": "ws_2025_time_rescue_l5",
+          "zh": "我的名字。",
+          "endMs": 34880,
+          "startMs": 33880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "name"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 2953439,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2025_time_rescue.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2025_time_rescue.mp4",
+      "sceneTitle": "2025 美国动作悬疑片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2025 美国动作悬疑电影日常美式对话，掌握 drop the attitude 等高频地道口语表达。",
+      "titleEn": "Time Rescue (2025)",
+      "titleZh": "限时拯救 · 2025 家庭与营救对白",
+      "vocabCards": [
+        {
+          "id": "ws_2025_time_rescue_v1",
+          "ipa": "/maybe/",
+          "pos": "高频词",
+          "term": "maybe",
+          "clipId": "ws_2025_time_rescue",
+          "exampleEn": "Yeah, maybe drop the attitude.",
+          "exampleZh": "是啊，也许该收敛一下态度。",
+          "meaningZh": "行 。",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_time_rescue_v2",
+          "ipa": "/attitude/",
+          "pos": "高频词",
+          "term": "attitude",
+          "clipId": "ws_2025_time_rescue",
+          "exampleEn": "Yeah, maybe drop the attitude.",
+          "exampleZh": "是啊，也许该收敛一下态度。",
+          "meaningZh": "姿态",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_time_rescue_v3",
+          "ipa": "/confused/",
+          "pos": "高频词",
+          "term": "confused",
+          "clipId": "ws_2025_time_rescue",
+          "exampleEn": "I'm confused.",
+          "exampleZh": "我糊涂了。",
+          "meaningZh": "困惑的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-1f986b77fae8cd",
+      "watchishStartSec": 360,
+      "watchishTitle": "限时拯救"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_dont_mess_3",
+      "imitationPrompt": {
+        "pattern": "What's this?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "What's this?"
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "What's this?",
+          "id": "ws_2026_dont_mess_3_l1",
+          "zh": "這是什麼？",
+          "endMs": 5820,
+          "startMs": 4820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What's"
+        },
+        {
+          "en": "A sign of good faith.",
+          "id": "ws_2026_dont_mess_3_l2",
+          "zh": "这是诚意的表现。",
+          "endMs": 9320,
+          "startMs": 5820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "faith"
+        },
+        {
+          "en": "The codes.",
+          "id": "ws_2026_dont_mess_3_l3",
+          "zh": "密码。",
+          "endMs": 10320,
+          "startMs": 9320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "codes"
+        },
+        {
+          "en": "To a single satellite controlled by the Saudis, encrypted from top to bottom, untracing.",
+          "id": "ws_2026_dont_mess_3_l4",
+          "zh": "发送到由沙特人控制的单颗卫星，从上到下都经过加密，无法追踪。",
+          "endMs": 18950,
+          "startMs": 10320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "controlled"
+        },
+        {
+          "en": "And you suspect this will make me tall.",
+          "id": "ws_2026_dont_mess_3_l5",
+          "zh": "你还以为这能让我长高。",
+          "endMs": 22830,
+          "startMs": 18950,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "suspect"
+        },
+        {
+          "en": "What could be of more value to Gold's theory than the power to control his enemy's",
+          "id": "ws_2026_dont_mess_3_l6",
+          "zh": "对于戈尔德的理论来说，还有什么比控制敌人的力量更有价值呢？",
+          "endMs": 28510,
+          "startMs": 22830,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "control"
+        },
+        {
+          "en": "skies?",
+          "id": "ws_2026_dont_mess_3_l7",
+          "zh": "天空",
+          "endMs": 30950,
+          "startMs": 28510,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "skies"
+        },
+        {
+          "en": "And for you to be the one to bring it to.",
+          "id": "ws_2026_dont_mess_3_l8",
+          "zh": "而您就是将它带到这里的人。",
+          "endMs": 32910,
+          "startMs": 30950,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "bring"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 2132956,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_dont_mess_3.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_dont_mess_3.mp4",
+      "sceneTitle": "2026 热门动作电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 热门动作电影硬派对白，掌握 a sign of good faith、encrypted 等高阶实用表达。",
+      "titleEn": "Nobody 3 (2026)",
+      "titleZh": "我不好惹 3 · 2026 暗夜情报对峙",
+      "vocabCards": [
+        {
+          "id": "ws_2026_dont_mess_3_v1",
+          "ipa": "/faith/",
+          "pos": "高频词",
+          "term": "faith",
+          "clipId": "ws_2026_dont_mess_3",
+          "exampleEn": "A sign of good faith.",
+          "exampleZh": "这是诚意的表现。",
+          "meaningZh": "信仰",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dont_mess_3_v2",
+          "ipa": "/codes/",
+          "pos": "高频词",
+          "term": "codes",
+          "clipId": "ws_2026_dont_mess_3",
+          "exampleEn": "The codes.",
+          "exampleZh": "密码。",
+          "meaningZh": "等级代码",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dont_mess_3_v3",
+          "ipa": "/single/",
+          "pos": "高频词",
+          "term": "single",
+          "clipId": "ws_2026_dont_mess_3",
+          "exampleEn": "To a single satellite controlled by the Saudis, encrypted from top to bottom, untracing.",
+          "exampleZh": "发送到由沙特人控制的单颗卫星，从上到下都经过加密，无法追踪。",
+          "meaningZh": "单次",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dont_mess_3_v4",
+          "ipa": "/satellite/",
+          "pos": "高频词",
+          "term": "satellite",
+          "clipId": "ws_2026_dont_mess_3",
+          "exampleEn": "To a single satellite controlled by the Saudis, encrypted from top to bottom, untracing.",
+          "exampleZh": "发送到由沙特人控制的单颗卫星，从上到下都经过加密，无法追踪。",
+          "meaningZh": "卫星电视",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-204f05dd0c5d5c",
+      "watchishStartSec": 320,
+      "watchishTitle": "我不好惹3"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026英剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_paradise_xmas",
+      "imitationPrompt": {
+        "pattern": "It's got to take this business, see, you know there's exists without me.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "It's got to take this business, see, you know there's exists without me."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "It's got to take this business, see, you know there's exists without me.",
+          "id": "ws_2026_paradise_xmas_l1",
+          "zh": "它必须接手这项业务，你看，你知道没有我它也存在。",
+          "endMs": 21940,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "business"
+        },
+        {
+          "en": "Groot, go on, put that hell out.",
+          "id": "ws_2026_paradise_xmas_l2",
+          "zh": "格鲁特，快点，把那团火扑灭。",
+          "endMs": 25460,
+          "startMs": 22980,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Groot"
+        },
+        {
+          "en": "What's wrong with that man?",
+          "id": "ws_2026_paradise_xmas_l3",
+          "zh": "这有什么不对呢？",
+          "endMs": 27220,
+          "startMs": 25860,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What's"
+        },
+        {
+          "en": "God, he's rude.",
+          "id": "ws_2026_paradise_xmas_l4",
+          "zh": "天哪，他真没礼貌。",
+          "endMs": 28420,
+          "startMs": 27220,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "he's"
+        },
+        {
+          "en": "Ah, for what it's worth, I always sings out of tune anyway.",
+          "id": "ws_2026_paradise_xmas_l5",
+          "zh": "啊，不管怎样，我反正总是唱得跑调。",
+          "endMs": 32220,
+          "startMs": 28420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "always"
+        },
+        {
+          "en": "Yep.",
+          "id": "ws_2026_paradise_xmas_l6",
+          "zh": "是的",
+          "endMs": 34720,
+          "startMs": 33820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yep"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 4398539,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_paradise_xmas.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_paradise_xmas.mp4",
+      "sceneTitle": "2026 BBC 经典探案特辑 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 BBC 经典轻松探案圣诞特辑，纯正英音搭配轻快海岛推理氛围，极佳的英音精听材料。",
+      "titleEn": "Death in Paradise Xmas (2026)",
+      "titleZh": "天堂岛疑云 2026 · BBC 圣诞特辑",
+      "vocabCards": [
+        {
+          "id": "ws_2026_paradise_xmas_v1",
+          "ipa": "/business/",
+          "pos": "高频词",
+          "term": "business",
+          "clipId": "ws_2026_paradise_xmas",
+          "exampleEn": "It's got to take this business, see, you know there's exists without me.",
+          "exampleZh": "它必须接手这项业务，你看，你知道没有我它也存在。",
+          "meaningZh": "企业",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_paradise_xmas_v2",
+          "ipa": "/exists/",
+          "pos": "高频词",
+          "term": "exists",
+          "clipId": "ws_2026_paradise_xmas",
+          "exampleEn": "It's got to take this business, see, you know there's exists without me.",
+          "exampleZh": "它必须接手这项业务，你看，你知道没有我它也存在。",
+          "meaningZh": "存在",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_paradise_xmas_v3",
+          "ipa": "/without/",
+          "pos": "高频词",
+          "term": "without",
+          "clipId": "ws_2026_paradise_xmas",
+          "exampleEn": "It's got to take this business, see, you know there's exists without me.",
+          "exampleZh": "它必须接手这项业务，你看，你知道没有我它也存在。",
+          "meaningZh": "没有",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_paradise_xmas_v4",
+          "ipa": "/groot/",
+          "pos": "高频词",
+          "term": "Groot",
+          "clipId": "ws_2026_paradise_xmas",
+          "exampleEn": "Groot, go on, put that hell out.",
+          "exampleZh": "格鲁特，快点，把那团火扑灭。",
+          "meaningZh": "格鲁特",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-1e8ba7b3ef0502",
+      "watchishStartSec": 280,
+      "watchishTitle": "天堂岛疑云2026圣诞特别篇"
     }
   ]
 }
