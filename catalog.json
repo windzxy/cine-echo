@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -7639,6 +7639,1260 @@
       "watchishMediaId": "VOD-3f0065298b566a",
       "watchishStartSec": 370,
       "watchishTitle": "高威湾谋杀案"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_elsbeth_s4",
+      "imitationPrompt": {
+        "pattern": "Oh, is the victim a college student?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Oh, is the victim a college student?"
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Oh, is the victim a college student?",
+          "id": "ws_2026_elsbeth_s4_l1",
+          "zh": "哦，受害人是大学生吗？",
+          "endMs": 2500,
+          "startMs": 300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "college"
+        },
+        {
+          "en": "Hardly.",
+          "id": "ws_2026_elsbeth_s4_l2",
+          "zh": "几乎没有。",
+          "endMs": 3400,
+          "startMs": 2500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Hardly"
+        },
+        {
+          "en": "He's a 48-year-old musician, named Casey Arthur's.",
+          "id": "ws_2026_elsbeth_s4_l3",
+          "zh": "他是一位48岁的音乐家，名叫凯西·亚瑟。",
+          "endMs": 6820,
+          "startMs": 3340,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "musician"
+        },
+        {
+          "en": "The address on his ideas in Van Aiskella, Fonia.",
+          "id": "ws_2026_elsbeth_s4_l4",
+          "zh": "在范·艾斯凯拉 (Van Aiskella)、福尼亚 (Fonia) 发表的关于他的想法的演讲。",
+          "endMs": 9740,
+          "startMs": 6820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Aiskella"
+        },
+        {
+          "en": "The one was he doing here?",
+          "id": "ws_2026_elsbeth_s4_l5",
+          "zh": "他在这里做的事？",
+          "endMs": 11260,
+          "startMs": 9740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "doing"
+        },
+        {
+          "en": "A house sitting.",
+          "id": "ws_2026_elsbeth_s4_l6",
+          "zh": "一座房子坐着。",
+          "endMs": 12260,
+          "startMs": 11260,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "sitting"
+        },
+        {
+          "en": "The woman who lives upstairs says he's been in town",
+          "id": "ws_2026_elsbeth_s4_l7",
+          "zh": "住在楼上的女人说他进城了",
+          "endMs": 14060,
+          "startMs": 12260,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "upstairs"
+        },
+        {
+          "en": "about two months.",
+          "id": "ws_2026_elsbeth_s4_l8",
+          "zh": "大约两个月。",
+          "endMs": 15260,
+          "startMs": 14060,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "months"
+        },
+        {
+          "en": "He was watching the apartment for the guy who lives here.",
+          "id": "ws_2026_elsbeth_s4_l9",
+          "zh": "他正在监视住在这里的那个人的公寓。",
+          "endMs": 17900,
+          "startMs": 15260,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "apartment"
+        },
+        {
+          "en": "Apparently, that guy is walking the Camino.",
+          "id": "ws_2026_elsbeth_s4_l10",
+          "zh": "显然，那家伙正在走卡米诺。",
+          "endMs": 21100,
+          "startMs": 17900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Apparently"
+        },
+        {
+          "en": "We're going to need more detail.",
+          "id": "ws_2026_elsbeth_s4_l11",
+          "zh": "我们需要更多细节。",
+          "endMs": 22860,
+          "startMs": 21100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "detail"
+        },
+        {
+          "en": "It's a pilgrimage journey through Europe.",
+          "id": "ws_2026_elsbeth_s4_l12",
+          "zh": "这是一次穿越欧洲的朝圣之旅。",
+          "endMs": 25900,
+          "startMs": 22860,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "pilgrimage"
+        },
+        {
+          "en": "Some people walk the last part on your knees.",
+          "id": "ws_2026_elsbeth_s4_l13",
+          "zh": "有些人用膝盖走最后一段。",
+          "endMs": 29460,
+          "startMs": 25900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "people"
+        },
+        {
+          "en": "Or I guess you'd call that crawling.",
+          "id": "ws_2026_elsbeth_s4_l14",
+          "zh": "或者我猜你会称之为爬行。",
+          "endMs": 31100,
+          "startMs": 29460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "crawling"
+        },
+        {
+          "en": "Not the victim who found them.",
+          "id": "ws_2026_elsbeth_s4_l15",
+          "zh": "不是发现它们的受害者。",
+          "endMs": 33420,
+          "startMs": 31100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "victim"
+        },
+        {
+          "en": "I've been neighbor lady.",
+          "id": "ws_2026_elsbeth_s4_l16",
+          "zh": "我曾经是邻居女士。",
+          "endMs": 34500,
+          "startMs": 33420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "neighbor"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 4156380,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_elsbeth_s4.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_elsbeth_s4.mp4",
+      "sceneTitle": "2026 CBS 热门轻悬疑美剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 CBS 口碑神探美剧第 4 季 16 句机智俏皮现场推理对话，精准打磨美式自然连读与轻快语调。",
+      "titleEn": "Elsbeth Season 4 (2026)",
+      "titleZh": "奇思妙探 第四季 · 2026 纽约神探智斗",
+      "vocabCards": [
+        {
+          "id": "ws_2026_elsbeth_s4_v1",
+          "ipa": "/victim/",
+          "pos": "高频词",
+          "term": "victim",
+          "clipId": "ws_2026_elsbeth_s4",
+          "exampleEn": "Oh, is the victim a college student?",
+          "exampleZh": "哦，受害人是大学生吗？",
+          "meaningZh": "受害者",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_elsbeth_s4_v2",
+          "ipa": "/college/",
+          "pos": "高频词",
+          "term": "college",
+          "clipId": "ws_2026_elsbeth_s4",
+          "exampleEn": "Oh, is the victim a college student?",
+          "exampleZh": "哦，受害人是大学生吗？",
+          "meaningZh": "大学",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_elsbeth_s4_v3",
+          "ipa": "/student/",
+          "pos": "高频词",
+          "term": "student",
+          "clipId": "ws_2026_elsbeth_s4",
+          "exampleEn": "Oh, is the victim a college student?",
+          "exampleZh": "哦，受害人是大学生吗？",
+          "meaningZh": "学生",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_elsbeth_s4_v4",
+          "ipa": "/hardly/",
+          "pos": "高频词",
+          "term": "Hardly",
+          "clipId": "ws_2026_elsbeth_s4",
+          "exampleEn": "Hardly.",
+          "exampleZh": "几乎没有。",
+          "meaningZh": "几乎没有",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-e7ffad024fdbfd",
+      "watchishStartSec": 380,
+      "watchishTitle": "奇思妙探第四季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_ncis_ny_s1",
+      "imitationPrompt": {
+        "pattern": "in as far as we're close, served together in the teams",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "in as far as we're close, served together in the teams"
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "in as far as we're close, served together in the teams",
+          "id": "ws_2026_ncis_ny_s1_l1",
+          "zh": "就我们而言，在团队中一起服务",
+          "endMs": 3240,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "together"
+        },
+        {
+          "en": "of known Jack, his whole life, stood up at his wedding.",
+          "id": "ws_2026_ncis_ny_s1_l2",
+          "zh": "杰克一生中最知名的人在他的婚礼上站了起来。",
+          "endMs": 8600,
+          "startMs": 3240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wedding"
+        },
+        {
+          "en": "I'm very sorry for your loss.",
+          "id": "ws_2026_ncis_ny_s1_l3",
+          "zh": "我对你的损失感到非常抱歉。",
+          "endMs": 10320,
+          "startMs": 8600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "sorry"
+        },
+        {
+          "en": "So how can I help you?",
+          "id": "ws_2026_ncis_ny_s1_l4",
+          "zh": "那么我可以怎样帮助你呢？",
+          "endMs": 13280,
+          "startMs": 10320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "help"
+        },
+        {
+          "en": "I just want to make sure that this thing is",
+          "id": "ws_2026_ncis_ny_s1_l5",
+          "zh": "我只是想确保这件事是",
+          "endMs": 14880,
+          "startMs": 13280,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "thing"
+        },
+        {
+          "en": "handled correctly for his family.",
+          "id": "ws_2026_ncis_ny_s1_l6",
+          "zh": "为他的家人正确处理。",
+          "endMs": 17840,
+          "startMs": 14880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "correctly"
+        },
+        {
+          "en": "And my PDs think you're so sick.",
+          "id": "ws_2026_ncis_ny_s1_l7",
+          "zh": "我的警察认为你病得很厉害。",
+          "endMs": 20200,
+          "startMs": 17840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "you're"
+        },
+        {
+          "en": "Oh, bye, back.",
+          "id": "ws_2026_ncis_ny_s1_l8",
+          "zh": "噢，再见，回来了。",
+          "endMs": 21240,
+          "startMs": 20200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "back"
+        },
+        {
+          "en": "Now, we found the gun at the scene.",
+          "id": "ws_2026_ncis_ny_s1_l9",
+          "zh": "现在，我们在现场找到了这把枪。",
+          "endMs": 22920,
+          "startMs": 21240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "found"
+        },
+        {
+          "en": "He was expecting a baby at a good job, a good wife.",
+          "id": "ws_2026_ncis_ny_s1_l10",
+          "zh": "他期待着一个好工作、一个好妻子的孩子。",
+          "endMs": 26080,
+          "startMs": 22920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "expecting"
+        },
+        {
+          "en": "Everything was lining up for him.",
+          "id": "ws_2026_ncis_ny_s1_l11",
+          "zh": "一切都在为他准备着。",
+          "endMs": 28560,
+          "startMs": 26080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Everything"
+        },
+        {
+          "en": "So sad doesn't make sense to me.",
+          "id": "ws_2026_ncis_ny_s1_l12",
+          "zh": "所以悲伤对我来说没有意义。",
+          "endMs": 30200,
+          "startMs": 28560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "doesn't"
+        },
+        {
+          "en": "That is why we've opened a reciprocal investigation.",
+          "id": "ws_2026_ncis_ny_s1_l13",
+          "zh": "这就是我们展开相互调查的原因。",
+          "endMs": 33640,
+          "startMs": 30200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "investigation"
+        },
+        {
+          "en": "I reached out to forensics in DC for more now.",
+          "id": "ws_2026_ncis_ny_s1_l14",
+          "zh": "我现在向华盛顿特区的法医寻求更多信息。",
+          "endMs": 37000,
+          "startMs": 33640,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "forensics"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 2796898,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_ncis_ny_s1.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_ncis_ny_s1.mp4",
+      "sceneTitle": "2026 CBS 热门刑侦衍生新剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 CBS 全新纽约刑侦剧 14 句紧凑调查盘问与团队协作对白，标准美式职场/警探地道口语实战。",
+      "titleEn": "NCIS: New York Season 1 (2026)",
+      "titleZh": "海军罪案调查处：纽约 S1 · 2026 强节奏交锋",
+      "vocabCards": [
+        {
+          "id": "ws_2026_ncis_ny_s1_v1",
+          "ipa": "/close/",
+          "pos": "高频词",
+          "term": "close",
+          "clipId": "ws_2026_ncis_ny_s1",
+          "exampleEn": "in as far as we're close, served together in the teams",
+          "exampleZh": "就我们而言，在团队中一起服务",
+          "meaningZh": "关闭",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ncis_ny_s1_v2",
+          "ipa": "/served/",
+          "pos": "高频词",
+          "term": "served",
+          "clipId": "ws_2026_ncis_ny_s1",
+          "exampleEn": "in as far as we're close, served together in the teams",
+          "exampleZh": "就我们而言，在团队中一起服务",
+          "meaningZh": "服务",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ncis_ny_s1_v3",
+          "ipa": "/together/",
+          "pos": "高频词",
+          "term": "together",
+          "clipId": "ws_2026_ncis_ny_s1",
+          "exampleEn": "in as far as we're close, served together in the teams",
+          "exampleZh": "就我们而言，在团队中一起服务",
+          "meaningZh": "一起",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ncis_ny_s1_v4",
+          "ipa": "/teams/",
+          "pos": "高频词",
+          "term": "teams",
+          "clipId": "ws_2026_ncis_ny_s1",
+          "exampleEn": "in as far as we're close, served together in the teams",
+          "exampleZh": "就我们而言，在团队中一起服务",
+          "meaningZh": "团队",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-7eb7c5f76e57ea",
+      "watchishStartSec": 380,
+      "watchishTitle": "海军罪案调查处：纽约第一季"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_st_denis_s3",
+      "imitationPrompt": {
+        "pattern": "uh, unannounced, and one time she was wearing a 90.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "uh, unannounced, and one time she was wearing a 90."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "uh, unannounced, and one time she was wearing a 90.",
+          "id": "ws_2026_st_denis_s3_l1",
+          "zh": "呃，没有事先通知，有一次她穿着 90 号。",
+          "endMs": 3000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "unannounced"
+        },
+        {
+          "en": "Yeah, that's okay.",
+          "id": "ws_2026_st_denis_s3_l2",
+          "zh": "是的，没关系。",
+          "endMs": 5000,
+          "startMs": 3000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "that's"
+        },
+        {
+          "en": "Oh, also, I go to church with Holly on Sundays,",
+          "id": "ws_2026_st_denis_s3_l3",
+          "zh": "哦，还有，我周日和霍莉一起去教堂，",
+          "endMs": 7000,
+          "startMs": 5000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Sundays"
+        },
+        {
+          "en": "but that's fine, right?",
+          "id": "ws_2026_st_denis_s3_l4",
+          "zh": "但没关系，对吧？",
+          "endMs": 9000,
+          "startMs": 7000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "that's"
+        },
+        {
+          "en": "Holly? From, like here?",
+          "id": "ws_2026_st_denis_s3_l5",
+          "zh": "冬青？从，比如这里？",
+          "endMs": 11000,
+          "startMs": 9000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Holly"
+        },
+        {
+          "en": "Yes, I weird at all.",
+          "id": "ws_2026_st_denis_s3_l6",
+          "zh": "是的，我一点也不奇怪。",
+          "endMs": 12000,
+          "startMs": 11000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "weird"
+        },
+        {
+          "en": "No, uh, I don't think so. It's a church.",
+          "id": "ws_2026_st_denis_s3_l7",
+          "zh": "不，呃，我不这么认为。这是一座教堂。",
+          "endMs": 14000,
+          "startMs": 12000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "church"
+        },
+        {
+          "en": "Cool.",
+          "id": "ws_2026_st_denis_s3_l8",
+          "zh": "凉爽的。",
+          "endMs": 15000,
+          "startMs": 14000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Cool"
+        },
+        {
+          "en": "All right, well, I-I better get back.",
+          "id": "ws_2026_st_denis_s3_l9",
+          "zh": "好吧，好吧，我-我最好回去了。",
+          "endMs": 17000,
+          "startMs": 15000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "better"
+        },
+        {
+          "en": "See ya.",
+          "id": "ws_2026_st_denis_s3_l10",
+          "zh": "再见。",
+          "endMs": 18000,
+          "startMs": 17000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "See"
+        },
+        {
+          "en": "Look how perfect Keith's stock this.",
+          "id": "ws_2026_st_denis_s3_l11",
+          "zh": "看看基思的股票多么完美。",
+          "endMs": 22760,
+          "startMs": 18000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "perfect"
+        },
+        {
+          "en": "We are all one chain.",
+          "id": "ws_2026_st_denis_s3_l12",
+          "zh": "我们都是一根链条。",
+          "endMs": 24760,
+          "startMs": 22760,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "chain"
+        },
+        {
+          "en": "We thank you for being a Link brother.",
+          "id": "ws_2026_st_denis_s3_l13",
+          "zh": "我们感谢您成为林克兄弟。",
+          "endMs": 33270,
+          "startMs": 24760,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "brother"
+        },
+        {
+          "en": "Not a big Dr. Highland fan, huh?",
+          "id": "ws_2026_st_denis_s3_l14",
+          "zh": "不是高地博士的忠实粉丝，是吧？",
+          "endMs": 35270,
+          "startMs": 33270,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Highland"
+        },
+        {
+          "en": "No, I just-",
+          "id": "ws_2026_st_denis_s3_l15",
+          "zh": "不，我只是——",
+          "endMs": 36270,
+          "startMs": 35270,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "just"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 4455729,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_st_denis_s3.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_st_denis_s3.mp4",
+      "sceneTitle": "2026 NBC 爆笑医疗情景喜剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 NBC 爆火伪纪录片医疗喜剧 15 句高频日常吐槽与职场妙语，轻松突破快节奏情景喜剧听力。",
+      "titleEn": "St. Denis Medical Season 3 (2026)",
+      "titleZh": "圣丹尼斯医院 第三季 · 2026 伪纪录片医疗喜剧",
+      "vocabCards": [
+        {
+          "id": "ws_2026_st_denis_s3_v1",
+          "ipa": "/unannounced/",
+          "pos": "高频词",
+          "term": "unannounced",
+          "clipId": "ws_2026_st_denis_s3",
+          "exampleEn": "uh, unannounced, and one time she was wearing a 90.",
+          "exampleZh": "呃，没有事先通知，有一次她穿着 90 号。",
+          "meaningZh": "未宣布的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_st_denis_s3_v2",
+          "ipa": "/wearing/",
+          "pos": "高频词",
+          "term": "wearing",
+          "clipId": "ws_2026_st_denis_s3",
+          "exampleEn": "uh, unannounced, and one time she was wearing a 90.",
+          "exampleZh": "呃，没有事先通知，有一次她穿着 90 号。",
+          "meaningZh": "穿着",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_st_denis_s3_v3",
+          "ipa": "/church/",
+          "pos": "高频词",
+          "term": "church",
+          "clipId": "ws_2026_st_denis_s3",
+          "exampleEn": "Oh, also, I go to church with Holly on Sundays,",
+          "exampleZh": "哦，还有，我周日和霍莉一起去教堂，",
+          "meaningZh": "教会",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_st_denis_s3_v4",
+          "ipa": "/holly/",
+          "pos": "高频词",
+          "term": "Holly",
+          "clipId": "ws_2026_st_denis_s3",
+          "exampleEn": "Oh, also, I go to church with Holly on Sundays,",
+          "exampleZh": "哦，还有，我周日和霍莉一起去教堂，",
+          "meaningZh": "冬青",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-ae0ba1d614b873",
+      "watchishStartSec": 380,
+      "watchishTitle": "圣丹尼斯医院第三季"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_cupertino_s1",
+      "imitationPrompt": {
+        "pattern": "Hey, don't go there.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Hey, don't go there."
+      },
+      "level": "c1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Hey, don't go there.",
+          "id": "ws_2026_cupertino_s1_l1",
+          "zh": "嘿，别去那里。",
+          "endMs": 2300,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "OK.",
+          "id": "ws_2026_cupertino_s1_l2",
+          "zh": "好的。",
+          "endMs": 3800,
+          "startMs": 2300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "OK"
+        },
+        {
+          "en": "Here's the thing.",
+          "id": "ws_2026_cupertino_s1_l3",
+          "zh": "事情是这样的。",
+          "endMs": 4700,
+          "startMs": 3800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Here's"
+        },
+        {
+          "en": "My firm, this firm won't sue.",
+          "id": "ws_2026_cupertino_s1_l4",
+          "zh": "我的公司，这家公司不会起诉。",
+          "endMs": 9350,
+          "startMs": 4700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "won't"
+        },
+        {
+          "en": "OK.",
+          "id": "ws_2026_cupertino_s1_l5",
+          "zh": "好的。",
+          "endMs": 11550,
+          "startMs": 9350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "OK"
+        },
+        {
+          "en": "Guess I need another lawyer.",
+          "id": "ws_2026_cupertino_s1_l6",
+          "zh": "我想我需要另一位律师。",
+          "endMs": 12870,
+          "startMs": 11550,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "another"
+        },
+        {
+          "en": "No, no lawyer will take it.",
+          "id": "ws_2026_cupertino_s1_l7",
+          "zh": "不，没有律师会接受。",
+          "endMs": 14590,
+          "startMs": 12870,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "lawyer"
+        },
+        {
+          "en": "Michael, call them.",
+          "id": "ws_2026_cupertino_s1_l8",
+          "zh": "迈克尔，给他们打电话。",
+          "endMs": 15950,
+          "startMs": 14590,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Michael"
+        },
+        {
+          "en": "Lawyers don't make money here from suing people.",
+          "id": "ws_2026_cupertino_s1_l9",
+          "zh": "律师在这里不靠起诉人来赚钱。",
+          "endMs": 18070,
+          "startMs": 15950,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Lawyers"
+        },
+        {
+          "en": "They make money by getting a piece of a start-up.",
+          "id": "ws_2026_cupertino_s1_l10",
+          "zh": "他们通过获得初创企业的股份来赚钱。",
+          "endMs": 21470,
+          "startMs": 18070,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "getting"
+        },
+        {
+          "en": "You're in the gold rush?",
+          "id": "ws_2026_cupertino_s1_l11",
+          "zh": "你正处于淘金热之中吗？",
+          "endMs": 22670,
+          "startMs": 21470,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "You're"
+        },
+        {
+          "en": "Don't sue the gold mine.",
+          "id": "ws_2026_cupertino_s1_l12",
+          "zh": "不要起诉金矿。",
+          "endMs": 24510,
+          "startMs": 22670,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Don't"
+        },
+        {
+          "en": "Thanks for the advice, friend.",
+          "id": "ws_2026_cupertino_s1_l13",
+          "zh": "谢谢你的建议，朋友。",
+          "endMs": 26510,
+          "startMs": 24510,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Thanks"
+        },
+        {
+          "en": "I won't be needing your services anymore.",
+          "id": "ws_2026_cupertino_s1_l14",
+          "zh": "我不再需要你的服务了。",
+          "endMs": 28310,
+          "startMs": 26510,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "services"
+        },
+        {
+          "en": "Oh, come on.",
+          "id": "ws_2026_cupertino_s1_l15",
+          "zh": "哦，来吧。",
+          "endMs": 29370,
+          "startMs": 28310,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "come"
+        },
+        {
+          "en": "Michael, come on.",
+          "id": "ws_2026_cupertino_s1_l16",
+          "zh": "迈克尔，来吧。",
+          "endMs": 30350,
+          "startMs": 29370,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Michael"
+        },
+        {
+          "en": "Michael.",
+          "id": "ws_2026_cupertino_s1_l17",
+          "zh": "迈克尔.",
+          "endMs": 31350,
+          "startMs": 30350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Michael"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 3291763,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_cupertino_s1.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_cupertino_s1.mp4",
+      "sceneTitle": "2026 美国硅谷律政新剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 硅谷科技律政大剧 17 句犀利谈判与高阶商业对白，外企商务谈判与 C1 职场精听绝佳素材。",
+      "titleEn": "Cupertino (2026)",
+      "titleZh": "库比蒂诺 · 2026 硅谷科技律政风云",
+      "vocabCards": [
+        {
+          "id": "ws_2026_cupertino_s1_v1",
+          "ipa": "/guess/",
+          "pos": "高频词",
+          "term": "Guess",
+          "clipId": "ws_2026_cupertino_s1",
+          "exampleEn": "Guess I need another lawyer.",
+          "exampleZh": "我想我需要另一位律师。",
+          "meaningZh": "猜测",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_cupertino_s1_v2",
+          "ipa": "/another/",
+          "pos": "高频词",
+          "term": "another",
+          "clipId": "ws_2026_cupertino_s1",
+          "exampleEn": "Guess I need another lawyer.",
+          "exampleZh": "我想我需要另一位律师。",
+          "meaningZh": "其他",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_cupertino_s1_v3",
+          "ipa": "/lawyer/",
+          "pos": "高频词",
+          "term": "lawyer",
+          "clipId": "ws_2026_cupertino_s1",
+          "exampleEn": "Guess I need another lawyer.",
+          "exampleZh": "我想我需要另一位律师。",
+          "meaningZh": "律师",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_cupertino_s1_v4",
+          "ipa": "/michael/",
+          "pos": "高频词",
+          "term": "Michael",
+          "clipId": "ws_2026_cupertino_s1",
+          "exampleEn": "Michael, call them.",
+          "exampleZh": "迈克尔，给他们打电话。",
+          "meaningZh": "迈克尔",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-8c23db339fd757",
+      "watchishStartSec": 380,
+      "watchishTitle": "库比蒂诺"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_wentworth_halfway",
+      "imitationPrompt": {
+        "pattern": "The rental agreement is pretty standard, but that says that you would bring two",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "The rental agreement is pretty standard, but that says that you would bring two"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "The rental agreement is pretty standard, but that says that you would bring two",
+          "id": "ws_2026_wentworth_halfway_l1",
+          "zh": "租赁协议是相当标准的，但它说你会带两个",
+          "endMs": 5390,
+          "startMs": 1390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "agreement"
+        },
+        {
+          "en": "room inspections without notice or random drug tests if that's part of your",
+          "id": "ws_2026_wentworth_halfway_l2",
+          "zh": "未经通知的房间检查或随机药物测试（如果这是您的一部分）",
+          "endMs": 9190,
+          "startMs": 5390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "inspections"
+        },
+        {
+          "en": "parole conditions.",
+          "id": "ws_2026_wentworth_halfway_l3",
+          "zh": "假释条件。",
+          "endMs": 10390,
+          "startMs": 9190,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "conditions"
+        },
+        {
+          "en": "Yep. And these are my rules for the house. No negotiations, no warnings.",
+          "id": "ws_2026_wentworth_halfway_l4",
+          "zh": "是的。这些是我对房子的规则。没有谈判，没有警告。",
+          "endMs": 16390,
+          "startMs": 10390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "negotiations"
+        },
+        {
+          "en": "If you break them, you're done here.",
+          "id": "ws_2026_wentworth_halfway_l5",
+          "zh": "如果你打破了它们，你就完了。",
+          "endMs": 19390,
+          "startMs": 16390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "you're"
+        },
+        {
+          "en": "Oh, so you can just kick me out.",
+          "id": "ws_2026_wentworth_halfway_l6",
+          "zh": "哦，所以你可以把我踢出去。",
+          "endMs": 23390,
+          "startMs": 19390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "just"
+        },
+        {
+          "en": "Because I kind of need an address to keep my parole.",
+          "id": "ws_2026_wentworth_halfway_l7",
+          "zh": "因为我需要一个地址来保存我的假释。",
+          "endMs": 26390,
+          "startMs": 23390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Because"
+        },
+        {
+          "en": "Yeah, that's all we call an incentive.",
+          "id": "ws_2026_wentworth_halfway_l8",
+          "zh": "是的，这就是我们所说的激励。",
+          "endMs": 29390,
+          "startMs": 26390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "incentive"
+        },
+        {
+          "en": "To start, no drugs.",
+          "id": "ws_2026_wentworth_halfway_l9",
+          "zh": "首先，不吸毒。",
+          "endMs": 32390,
+          "startMs": 29390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "start"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 2998414,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_wentworth_halfway.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_wentworth_halfway.mp4",
+      "sceneTitle": "2026 英语口碑剧情衍生剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 高口碑英语剧情新作，情绪张力饱满、语速清晰适中，非常适合精雕重音与情感语调模仿。",
+      "titleEn": "Wentworth: Halfway House (2026)",
+      "titleZh": "温特沃斯：中途之家 · 2026 深度情感戏剧",
+      "vocabCards": [
+        {
+          "id": "ws_2026_wentworth_halfway_v1",
+          "ipa": "/rental/",
+          "pos": "高频词",
+          "term": "rental",
+          "clipId": "ws_2026_wentworth_halfway",
+          "exampleEn": "The rental agreement is pretty standard, but that says that you would bring two",
+          "exampleZh": "租赁协议是相当标准的，但它说你会带两个",
+          "meaningZh": "出租",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_wentworth_halfway_v2",
+          "ipa": "/agreement/",
+          "pos": "高频词",
+          "term": "agreement",
+          "clipId": "ws_2026_wentworth_halfway",
+          "exampleEn": "The rental agreement is pretty standard, but that says that you would bring two",
+          "exampleZh": "租赁协议是相当标准的，但它说你会带两个",
+          "meaningZh": "协议",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_wentworth_halfway_v3",
+          "ipa": "/standard/",
+          "pos": "高频词",
+          "term": "standard",
+          "clipId": "ws_2026_wentworth_halfway",
+          "exampleEn": "The rental agreement is pretty standard, but that says that you would bring two",
+          "exampleZh": "租赁协议是相当标准的，但它说你会带两个",
+          "meaningZh": "标准",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_wentworth_halfway_v4",
+          "ipa": "/bring/",
+          "pos": "高频词",
+          "term": "bring",
+          "clipId": "ws_2026_wentworth_halfway",
+          "exampleEn": "The rental agreement is pretty standard, but that says that you would bring two",
+          "exampleZh": "租赁协议是相当标准的，但它说你会带两个",
+          "meaningZh": "带来",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-ebed6aeaf9d9d1",
+      "watchishStartSec": 380,
+      "watchishTitle": "温特沃斯：中途之家"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_longhair_office",
+      "imitationPrompt": {
+        "pattern": "One segment, did you know that?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "One segment, did you know that?"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "One segment, did you know that?",
+          "id": "ws_2026_longhair_office_l1",
+          "zh": "一个片段，你知道吗？",
+          "endMs": 1990,
+          "startMs": 590,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "segment"
+        },
+        {
+          "en": "Great matter.",
+          "id": "ws_2026_longhair_office_l2",
+          "zh": "伟大的事情。",
+          "endMs": 2950,
+          "startMs": 1990,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "matter"
+        },
+        {
+          "en": "Regular map, did you know about this?",
+          "id": "ws_2026_longhair_office_l3",
+          "zh": "普通地图，你知道吗？",
+          "endMs": 4150,
+          "startMs": 2950,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Regular"
+        },
+        {
+          "en": "No, I'm all the emails.",
+          "id": "ws_2026_longhair_office_l4",
+          "zh": "不，我就是所有的电子邮件。",
+          "endMs": 5150,
+          "startMs": 4150,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "emails"
+        },
+        {
+          "en": "I didn't see that.",
+          "id": "ws_2026_longhair_office_l5",
+          "zh": "我没看到。",
+          "endMs": 6050,
+          "startMs": 5150,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "didn't"
+        },
+        {
+          "en": "Not in the body.",
+          "id": "ws_2026_longhair_office_l6",
+          "zh": "不在体内。",
+          "endMs": 6690,
+          "startMs": 5790,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "body"
+        },
+        {
+          "en": "Not in the body, not in the subject.",
+          "id": "ws_2026_longhair_office_l7",
+          "zh": "不在身体里，不在主题里。",
+          "endMs": 8189,
+          "startMs": 6630,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "subject"
+        },
+        {
+          "en": "Not even that's an attachment.",
+          "id": "ws_2026_longhair_office_l8",
+          "zh": "即使那也不是附件。",
+          "endMs": 9750,
+          "startMs": 8189,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "attachment"
+        },
+        {
+          "en": "Val, just jump in here, because we didn't see anything",
+          "id": "ws_2026_longhair_office_l9",
+          "zh": "瓦尔，跳到这里吧，因为我们什么也没看到",
+          "endMs": 12510,
+          "startMs": 9750,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "anything"
+        },
+        {
+          "en": "about this in the bodies of our emails.",
+          "id": "ws_2026_longhair_office_l10",
+          "zh": "关于这一点，请参阅我们电子邮件的正文。",
+          "endMs": 14430,
+          "startMs": 12510,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "bodies"
+        },
+        {
+          "en": "Are we talking the Marshall Torrance?",
+          "id": "ws_2026_longhair_office_l11",
+          "zh": "我们是在谈论马歇尔·托伦斯吗？",
+          "endMs": 17310,
+          "startMs": 14430,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Marshall"
+        },
+        {
+          "en": "Yep, from 4.70 under 70, 2016 through 2019.",
+          "id": "ws_2026_longhair_office_l12",
+          "zh": "是的，从 2016 年到 2019 年，70 岁以下人口为 4.70。",
+          "endMs": 21670,
+          "startMs": 17310,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "through"
+        },
+        {
+          "en": "And 2021.",
+          "id": "ws_2026_longhair_office_l13",
+          "zh": "还有2021年。",
+          "endMs": 22910,
+          "startMs": 21670,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "And"
+        },
+        {
+          "en": "That's right, Kyle.",
+          "id": "ws_2026_longhair_office_l14",
+          "zh": "没错，凯尔。",
+          "endMs": 24070,
+          "startMs": 22910,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "But don't worry, not much will change around here.",
+          "id": "ws_2026_longhair_office_l15",
+          "zh": "但别担心，这里不会有太大变化。",
+          "endMs": 26550,
+          "startMs": 24070,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "change"
+        },
+        {
+          "en": "Though Torrance will be installing some new tech on your machines.",
+          "id": "ws_2026_longhair_office_l16",
+          "zh": "尽管托兰斯将在您的机器上安装一些新技术。",
+          "endMs": 29030,
+          "startMs": 26550,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "installing"
+        },
+        {
+          "en": "But who couldn't use an upgrade from these dinosaur boxes",
+          "id": "ws_2026_longhair_office_l17",
+          "zh": "但谁不能使用这些恐龙盒子的升级",
+          "endMs": 31990,
+          "startMs": 29030,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "couldn't"
+        },
+        {
+          "en": "some of us are working on?",
+          "id": "ws_2026_longhair_office_l18",
+          "zh": "我们中的一些人正在做什么？",
+          "endMs": 32950,
+          "startMs": 31990,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "working"
+        },
+        {
+          "en": "I would think it's anything.",
+          "id": "ws_2026_longhair_office_l19",
+          "zh": "我会认为这是什么。",
+          "endMs": 34430,
+          "startMs": 32950,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "anything"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 2928523,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_longhair_office.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_longhair_office.mp4",
+      "sceneTitle": "2026 美国办公室喜剧电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美式会议室爆笑喜剧电影 19 句高密度口语交锋，一网打尽美国办公室俚语与幽默表达！",
+      "titleEn": "Long-Haired Office Comedy (2026)",
+      "titleZh": "长发职场男 · 2026 爆笑美国职场喜剧电影",
+      "vocabCards": [
+        {
+          "id": "ws_2026_longhair_office_v1",
+          "ipa": "/segment/",
+          "pos": "高频词",
+          "term": "segment",
+          "clipId": "ws_2026_longhair_office",
+          "exampleEn": "One segment, did you know that?",
+          "exampleZh": "一个片段，你知道吗？",
+          "meaningZh": "部分",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_longhair_office_v2",
+          "ipa": "/great/",
+          "pos": "高频词",
+          "term": "Great",
+          "clipId": "ws_2026_longhair_office",
+          "exampleEn": "Great matter.",
+          "exampleZh": "伟大的事情。",
+          "meaningZh": "伟大的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_longhair_office_v3",
+          "ipa": "/matter/",
+          "pos": "高频词",
+          "term": "matter",
+          "clipId": "ws_2026_longhair_office",
+          "exampleEn": "Great matter.",
+          "exampleZh": "伟大的事情。",
+          "meaningZh": "事情",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_longhair_office_v4",
+          "ipa": "/regular/",
+          "pos": "高频词",
+          "term": "Regular",
+          "clipId": "ws_2026_longhair_office",
+          "exampleEn": "Regular map, did you know about this?",
+          "exampleZh": "普通地图，你知道吗？",
+          "meaningZh": "常规的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-5bfafb5814eb04",
+      "watchishStartSec": 380,
+      "watchishTitle": "长发职场男"
     }
   ]
 }
