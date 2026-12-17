@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -6866,6 +6866,779 @@
       "watchishMediaId": "VOD-f6f099548696d9",
       "watchishStartSec": 360,
       "watchishTitle": "女巫猎人的万圣节"
+    },
+    {
+      "category": "animeWarmup",
+      "dayTag": "2026动画",
+      "durationLabel": "00:36",
+      "id": "ws_2026_stepsisters_anime",
+      "imitationPrompt": {
+        "pattern": "And let's go very much for bringing your stepsisters, Cinderella.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "And let's go very much for bringing your stepsisters, Cinderella."
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "And let's go very much for bringing your stepsisters, Cinderella.",
+          "id": "ws_2026_stepsisters_anime_l1",
+          "zh": "让我们非常努力地带上你的继姐妹，灰姑娘。",
+          "endMs": 23800,
+          "startMs": 1420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "stepsisters"
+        },
+        {
+          "en": "You should play the snake lady.",
+          "id": "ws_2026_stepsisters_anime_l2",
+          "zh": "你应该扮演蛇女。",
+          "endMs": 25800,
+          "startMs": 23800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "should"
+        },
+        {
+          "en": "Why do we all go explore your cave?",
+          "id": "ws_2026_stepsisters_anime_l3",
+          "zh": "为什么我们都要去探索你的洞穴？",
+          "endMs": 28800,
+          "startMs": 25800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "explore"
+        },
+        {
+          "en": "The storm train?",
+          "id": "ws_2026_stepsisters_anime_l4",
+          "zh": "风暴列车？",
+          "endMs": 30800,
+          "startMs": 28800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "storm"
+        },
+        {
+          "en": "That's perfect.",
+          "id": "ws_2026_stepsisters_anime_l5",
+          "zh": "那很完美。",
+          "endMs": 31800,
+          "startMs": 30800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "perfect"
+        },
+        {
+          "en": "You lead the way.",
+          "id": "ws_2026_stepsisters_anime_l6",
+          "zh": "你带路。",
+          "endMs": 33800,
+          "startMs": 31800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "lead"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 5829453,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_stepsisters_anime.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_stepsisters_anime.mp4",
+      "sceneTitle": "2026 美国奇幻 3D 动画 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 绚丽 3D 欧美童话动画，清晰生动角色配音与奇幻探险口语，极佳的 A2-B1 动画磨耳佳作。",
+      "titleEn": "Steps (2026 Animation)",
+      "titleZh": "童话继姐妹 · 2026 奇幻 3D 动画",
+      "vocabCards": [
+        {
+          "id": "ws_2026_stepsisters_anime_v1",
+          "ipa": "/bringing/",
+          "pos": "高频词",
+          "term": "bringing",
+          "clipId": "ws_2026_stepsisters_anime",
+          "exampleEn": "And let's go very much for bringing your stepsisters, Cinderella.",
+          "exampleZh": "让我们非常努力地带上你的继姐妹，灰姑娘。",
+          "meaningZh": "带来",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_stepsisters_anime_v2",
+          "ipa": "/stepsisters/",
+          "pos": "高频词",
+          "term": "stepsisters",
+          "clipId": "ws_2026_stepsisters_anime",
+          "exampleEn": "And let's go very much for bringing your stepsisters, Cinderella.",
+          "exampleZh": "让我们非常努力地带上你的继姐妹，灰姑娘。",
+          "meaningZh": "继姐妹",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_stepsisters_anime_v3",
+          "ipa": "/cinderella/",
+          "pos": "高频词",
+          "term": "Cinderella",
+          "clipId": "ws_2026_stepsisters_anime",
+          "exampleEn": "And let's go very much for bringing your stepsisters, Cinderella.",
+          "exampleZh": "让我们非常努力地带上你的继姐妹，灰姑娘。",
+          "meaningZh": "灰姑娘",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_stepsisters_anime_v4",
+          "ipa": "/snake/",
+          "pos": "高频词",
+          "term": "snake",
+          "clipId": "ws_2026_stepsisters_anime",
+          "exampleEn": "You should play the snake lady.",
+          "exampleZh": "你应该扮演蛇女。",
+          "meaningZh": "蛇",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-b52fb21c341c39",
+      "watchishStartSec": 370,
+      "watchishTitle": "童话继姐妹"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026纪录片",
+      "durationLabel": "00:36",
+      "id": "ws_2026_speechwriter_doc",
+      "imitationPrompt": {
+        "pattern": "I said, damn, I'm trapped.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I said, damn, I'm trapped."
+      },
+      "level": "c1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I said, damn, I'm trapped.",
+          "id": "ws_2026_speechwriter_doc_l1",
+          "zh": "我说，该死，我被困住了。",
+          "endMs": 3200,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "trapped"
+        },
+        {
+          "en": "Because standing in my door with a hat on,",
+          "id": "ws_2026_speechwriter_doc_l2",
+          "zh": "因为戴着帽子站在我家门口，",
+          "endMs": 6300,
+          "startMs": 3200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "standing"
+        },
+        {
+          "en": "is Dr. Martin Luther King, Jr.,",
+          "id": "ws_2026_speechwriter_doc_l3",
+          "zh": "是马丁·路德·金博士，",
+          "endMs": 8400,
+          "startMs": 6300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Martin"
+        },
+        {
+          "en": "he gets right to the point.",
+          "id": "ws_2026_speechwriter_doc_l4",
+          "zh": "他开门见山。",
+          "endMs": 9800,
+          "startMs": 8400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "He says, we have lots of young white lawyers",
+          "id": "ws_2026_speechwriter_doc_l5",
+          "zh": "他说，我们有很多年轻的白人律师",
+          "endMs": 12040,
+          "startMs": 9800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "lawyers"
+        },
+        {
+          "en": "to help us with our cause with the Jones.",
+          "id": "ws_2026_speechwriter_doc_l6",
+          "zh": "帮助我们完成琼斯家族的事业。",
+          "endMs": 13740,
+          "startMs": 12040,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "cause"
+        },
+        {
+          "en": "But we need young, equal lawyers like you.",
+          "id": "ws_2026_speechwriter_doc_l7",
+          "zh": "但我们需要像你这样年轻、平等的律师。",
+          "endMs": 17380,
+          "startMs": 13740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "lawyers"
+        },
+        {
+          "en": "I said, I cannot go to him.",
+          "id": "ws_2026_speechwriter_doc_l8",
+          "zh": "我说，我不能去找他。",
+          "endMs": 18680,
+          "startMs": 17380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "cannot"
+        },
+        {
+          "en": "I'm not coming out about my mother.",
+          "id": "ws_2026_speechwriter_doc_l9",
+          "zh": "我不会公开我母亲的事。",
+          "endMs": 19920,
+          "startMs": 18680,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "coming"
+        },
+        {
+          "en": "Martin looks at me.",
+          "id": "ws_2026_speechwriter_doc_l10",
+          "zh": "马丁看着我。",
+          "endMs": 21960,
+          "startMs": 19920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Martin"
+        },
+        {
+          "en": "What do you mean?",
+          "id": "ws_2026_speechwriter_doc_l11",
+          "zh": "你是什​​么意思？",
+          "endMs": 23280,
+          "startMs": 21960,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What"
+        },
+        {
+          "en": "So I tell him about my mother, the mystic servants,",
+          "id": "ws_2026_speechwriter_doc_l12",
+          "zh": "所以我告诉他我的母亲，神秘的仆人，",
+          "endMs": 27660,
+          "startMs": 23280,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "servants"
+        },
+        {
+          "en": "my father, silver, the nuns of days.",
+          "id": "ws_2026_speechwriter_doc_l13",
+          "zh": "我的父亲，银，时代的修女。",
+          "endMs": 30500,
+          "startMs": 27660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "father"
+        },
+        {
+          "en": "But just trying to quantify myself.",
+          "id": "ws_2026_speechwriter_doc_l14",
+          "zh": "但只是想量化自己。",
+          "endMs": 32700,
+          "startMs": 30500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "quantify"
+        },
+        {
+          "en": "That I also had a journey.",
+          "id": "ws_2026_speechwriter_doc_l15",
+          "zh": "原来我也有一段旅程。",
+          "endMs": 34700,
+          "startMs": 32700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "journey"
+        },
+        {
+          "en": "I mean, I had my own agenda.",
+          "id": "ws_2026_speechwriter_doc_l16",
+          "zh": "我的意思是，我有自己的议程。",
+          "endMs": 36900,
+          "startMs": 34700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "agenda"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 5629661,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_speechwriter_doc.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_speechwriter_doc.mp4",
+      "sceneTitle": "2026 美国深度人物纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国口碑纪录片 16 句极具表现力的亲历者叙述，掌握 get right to the point 等精准高级美语。",
+      "titleEn": "The Speechwriter (2026)",
+      "titleZh": "史上最狠的演讲撰稿人 · 2026 马丁路德金幕后",
+      "vocabCards": [
+        {
+          "id": "ws_2026_speechwriter_doc_v1",
+          "ipa": "/trapped/",
+          "pos": "高频词",
+          "term": "trapped",
+          "clipId": "ws_2026_speechwriter_doc",
+          "exampleEn": "I said, damn, I'm trapped.",
+          "exampleZh": "我说，该死，我被困住了。",
+          "meaningZh": "被困",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_speechwriter_doc_v2",
+          "ipa": "/standing/",
+          "pos": "高频词",
+          "term": "standing",
+          "clipId": "ws_2026_speechwriter_doc",
+          "exampleEn": "Because standing in my door with a hat on,",
+          "exampleZh": "因为戴着帽子站在我家门口，",
+          "meaningZh": "常设",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_speechwriter_doc_v3",
+          "ipa": "/martin/",
+          "pos": "高频词",
+          "term": "Martin",
+          "clipId": "ws_2026_speechwriter_doc",
+          "exampleEn": "is Dr. Martin Luther King, Jr.,",
+          "exampleZh": "是马丁·路德·金博士，",
+          "meaningZh": "马丁",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_speechwriter_doc_v4",
+          "ipa": "/luther/",
+          "pos": "高频词",
+          "term": "Luther",
+          "clipId": "ws_2026_speechwriter_doc",
+          "exampleEn": "is Dr. Martin Luther King, Jr.,",
+          "exampleZh": "是马丁·路德·金博士，",
+          "meaningZh": "路德",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-7f8ee958671016",
+      "watchishStartSec": 370,
+      "watchishTitle": "史上最狠的演讲撰稿人"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_fbi_s9",
+      "imitationPrompt": {
+        "pattern": "That's what I was doing.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "That's what I was doing."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "That's what I was doing.",
+          "id": "ws_2026_fbi_s9_l1",
+          "zh": "这就是我正在做的事情。",
+          "endMs": 1200,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "It's horrible.",
+          "id": "ws_2026_fbi_s9_l2",
+          "zh": "太可怕了。",
+          "endMs": 2100,
+          "startMs": 1200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "horrible"
+        },
+        {
+          "en": "She just turned 21.",
+          "id": "ws_2026_fbi_s9_l3",
+          "zh": "她刚满21岁。",
+          "endMs": 3480,
+          "startMs": 2080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "turned"
+        },
+        {
+          "en": "Any signs of sexual assault there?",
+          "id": "ws_2026_fbi_s9_l4",
+          "zh": "那里有性侵犯的迹象吗？",
+          "endMs": 5560,
+          "startMs": 3480,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "assault"
+        },
+        {
+          "en": "No.",
+          "id": "ws_2026_fbi_s9_l5",
+          "zh": "不。",
+          "endMs": 6460,
+          "startMs": 5560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "No"
+        },
+        {
+          "en": "And her wallet and keys are still on her body.",
+          "id": "ws_2026_fbi_s9_l6",
+          "zh": "而她的钱包和钥匙还留在身上。",
+          "endMs": 8160,
+          "startMs": 6240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wallet"
+        },
+        {
+          "en": "Her name is Clara Brooks.",
+          "id": "ws_2026_fbi_s9_l7",
+          "zh": "她的名字叫克拉拉·布鲁克斯。",
+          "endMs": 9720,
+          "startMs": 8160,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Brooks"
+        },
+        {
+          "en": "Ban is registered in her name.",
+          "id": "ws_2026_fbi_s9_l8",
+          "zh": "Ban是以她的名字注册的。",
+          "endMs": 11280,
+          "startMs": 9720,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "registered"
+        },
+        {
+          "en": "It's like she was just up here on a camping trip.",
+          "id": "ws_2026_fbi_s9_l9",
+          "zh": "就好像她刚刚来这里露营一样。",
+          "endMs": 15000,
+          "startMs": 11280,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "camping"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_fbi_s9_l10",
+          "zh": "是的。",
+          "endMs": 15960,
+          "startMs": 15000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "I'm vlogging all about it.",
+          "id": "ws_2026_fbi_s9_l11",
+          "zh": "我正在用视频博客记录这一切。",
+          "endMs": 19700,
+          "startMs": 15960,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "vlogging"
+        },
+        {
+          "en": "And welcome to my channel.",
+          "id": "ws_2026_fbi_s9_l12",
+          "zh": "欢迎来到我的频道。",
+          "endMs": 21900,
+          "startMs": 19700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "welcome"
+        },
+        {
+          "en": "I'm documenting my adventures because I just",
+          "id": "ws_2026_fbi_s9_l13",
+          "zh": "我正在记录我的冒险经历，因为我只是",
+          "endMs": 24620,
+          "startMs": 21900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "documenting"
+        },
+        {
+          "en": "love camping, nature, and I learned to love the outdoors",
+          "id": "ws_2026_fbi_s9_l14",
+          "zh": "热爱露营、大自然，我学会了热爱户外活动",
+          "endMs": 28860,
+          "startMs": 24620,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "outdoors"
+        },
+        {
+          "en": "from my mom and dad.",
+          "id": "ws_2026_fbi_s9_l15",
+          "zh": "来自我的妈妈和爸爸。",
+          "endMs": 29940,
+          "startMs": 28860,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "from"
+        },
+        {
+          "en": "So.",
+          "id": "ws_2026_fbi_s9_l16",
+          "zh": "所以。",
+          "endMs": 31660,
+          "startMs": 29940,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "So"
+        },
+        {
+          "en": "OK, so that's Clara Brooks.",
+          "id": "ws_2026_fbi_s9_l17",
+          "zh": "好的，这就是克拉拉·布鲁克斯。",
+          "endMs": 33020,
+          "startMs": 31660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "that's"
+        },
+        {
+          "en": "She was only 21 years old.",
+          "id": "ws_2026_fbi_s9_l18",
+          "zh": "她当时只有21岁。",
+          "endMs": 34820,
+          "startMs": 33020,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "years"
+        },
+        {
+          "en": "And her life was cut short.",
+          "id": "ws_2026_fbi_s9_l19",
+          "zh": "而她的生命也被缩短了。",
+          "endMs": 36020,
+          "startMs": 34820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "short"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 5620599,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_fbi_s9.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_fbi_s9.mp4",
+      "sceneTitle": "2026 CBS 热门刑侦美剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 CBS 王牌刑侦剧第 9 季 19 句紧凑破案交锋，高密度标准纽约美音现场对话特训。",
+      "titleEn": "FBI Season 9 (2026)",
+      "titleZh": "联邦调查局 FBI S9 · 2026 刑侦现场直击",
+      "vocabCards": [
+        {
+          "id": "ws_2026_fbi_s9_v1",
+          "ipa": "/horrible/",
+          "pos": "高频词",
+          "term": "horrible",
+          "clipId": "ws_2026_fbi_s9",
+          "exampleEn": "It's horrible.",
+          "exampleZh": "太可怕了。",
+          "meaningZh": "可怕",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_fbi_s9_v2",
+          "ipa": "/turned/",
+          "pos": "高频词",
+          "term": "turned",
+          "clipId": "ws_2026_fbi_s9",
+          "exampleEn": "She just turned 21.",
+          "exampleZh": "她刚满21岁。",
+          "meaningZh": "转身",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_fbi_s9_v3",
+          "ipa": "/signs/",
+          "pos": "高频词",
+          "term": "signs",
+          "clipId": "ws_2026_fbi_s9",
+          "exampleEn": "Any signs of sexual assault there?",
+          "exampleZh": "那里有性侵犯的迹象吗？",
+          "meaningZh": "迹象",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_fbi_s9_v4",
+          "ipa": "/sexual/",
+          "pos": "高频词",
+          "term": "sexual",
+          "clipId": "ws_2026_fbi_s9",
+          "exampleEn": "Any signs of sexual assault there?",
+          "exampleZh": "那里有性侵犯的迹象吗？",
+          "meaningZh": "性的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-6148b12b1f9600",
+      "watchishStartSec": 370,
+      "watchishTitle": "联邦调查局第九季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026英剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_galway_murders",
+      "imitationPrompt": {
+        "pattern": "Come with me.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Come with me."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Come with me.",
+          "id": "ws_2026_galway_murders_l1",
+          "zh": "跟我来吧。",
+          "endMs": 2730,
+          "startMs": 50,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Come"
+        },
+        {
+          "en": "It's only super great thought you were in charge, now.",
+          "id": "ws_2026_galway_murders_l2",
+          "zh": "现在你能负责，真是太棒了。",
+          "endMs": 4530,
+          "startMs": 2730,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "thought"
+        },
+        {
+          "en": "Go with daily years.",
+          "id": "ws_2026_galway_murders_l3",
+          "zh": "与日常岁月一起去。",
+          "endMs": 13420,
+          "startMs": 4530,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "daily"
+        },
+        {
+          "en": "Follow, isn't it?",
+          "id": "ws_2026_galway_murders_l4",
+          "zh": "追随吧？",
+          "endMs": 14500,
+          "startMs": 13420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Follow"
+        },
+        {
+          "en": "You're at the man that found a body.",
+          "id": "ws_2026_galway_murders_l5",
+          "zh": "你就在那个发现尸体的人身边。",
+          "endMs": 16100,
+          "startMs": 14500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "You're"
+        },
+        {
+          "en": "I am.",
+          "id": "ws_2026_galway_murders_l6",
+          "zh": "我是。",
+          "endMs": 17000,
+          "startMs": 16100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "am"
+        },
+        {
+          "en": "OK.",
+          "id": "ws_2026_galway_murders_l7",
+          "zh": "好的。",
+          "endMs": 17680,
+          "startMs": 16780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "OK"
+        },
+        {
+          "en": "Can you tell us exactly what happened?",
+          "id": "ws_2026_galway_murders_l8",
+          "zh": "你能告诉我们到底发生了什么吗？",
+          "endMs": 21420,
+          "startMs": 17420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "happened"
+        },
+        {
+          "en": "Well, I was on the lookout for fly tipping, dumping,",
+          "id": "ws_2026_galway_murders_l9",
+          "zh": "嗯，我一直在寻找非法倾倒、倾倒垃圾的情况，",
+          "endMs": 26940,
+          "startMs": 21420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "lookout"
+        },
+        {
+          "en": "like you wouldn't believe what people throw into the bog.",
+          "id": "ws_2026_galway_murders_l10",
+          "zh": "就像你不会相信人们把什么扔进沼泽里一样。",
+          "endMs": 30460,
+          "startMs": 26940,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wouldn't"
+        },
+        {
+          "en": "The body, follow me.",
+          "id": "ws_2026_galway_murders_l11",
+          "zh": "身体，跟着我。",
+          "endMs": 33700,
+          "startMs": 30460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "follow"
+        },
+        {
+          "en": "I started the walk.",
+          "id": "ws_2026_galway_murders_l12",
+          "zh": "我开始步行。",
+          "endMs": 35460,
+          "startMs": 33700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "started"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 4187807,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_galway_murders.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_galway_murders.mp4",
+      "sceneTitle": "2026 爱尔兰/英国悬疑探案剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 爱尔兰与英伦海湾探案剧 12 句真实语流，拓展英式与凯尔特风味多口音听力辨识力。",
+      "titleEn": "The Galway Bay Murders (2026)",
+      "titleZh": "高威湾谋杀案 · 2026 爱尔兰英伦探案",
+      "vocabCards": [
+        {
+          "id": "ws_2026_galway_murders_v1",
+          "ipa": "/super/",
+          "pos": "高频词",
+          "term": "super",
+          "clipId": "ws_2026_galway_murders",
+          "exampleEn": "It's only super great thought you were in charge, now.",
+          "exampleZh": "现在你能负责，真是太棒了。",
+          "meaningZh": "极好的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_galway_murders_v2",
+          "ipa": "/great/",
+          "pos": "高频词",
+          "term": "great",
+          "clipId": "ws_2026_galway_murders",
+          "exampleEn": "It's only super great thought you were in charge, now.",
+          "exampleZh": "现在你能负责，真是太棒了。",
+          "meaningZh": "伟大的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_galway_murders_v3",
+          "ipa": "/thought/",
+          "pos": "高频词",
+          "term": "thought",
+          "clipId": "ws_2026_galway_murders",
+          "exampleEn": "It's only super great thought you were in charge, now.",
+          "exampleZh": "现在你能负责，真是太棒了。",
+          "meaningZh": "想法",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_galway_murders_v4",
+          "ipa": "/charge/",
+          "pos": "高频词",
+          "term": "charge",
+          "clipId": "ws_2026_galway_murders",
+          "exampleEn": "It's only super great thought you were in charge, now.",
+          "exampleZh": "现在你能负责，真是太棒了。",
+          "meaningZh": "收费",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-3f0065298b566a",
+      "watchishStartSec": 370,
+      "watchishTitle": "高威湾谋杀案"
     }
   ]
 }

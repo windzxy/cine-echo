@@ -1,31 +1,31 @@
 {
-  "version": "18.0.0",
-  "buildNumber": 94,
+  "version": "19.0.0",
+  "buildNumber": 95,
   "releasedAt": "2026-12-17",
-  "title": "CineEcho 18.0（Echo Studio XVIII）：30秒微影评演讲、一键批量收词、同音词诊所、黑金打卡日签与 40 部 2025-26 纯净新片里程碑",
+  "title": "CineEcho 19.0（Echo Studio XIX）：数字金额盲听馆、电影语法透视镜、熟词僻义、礼貌三级梯、静音字母图鉴与 44 部纯净新片",
   "notes": [
-    "【30 秒即兴英文微影评演讲教练】影院百宝箱（O 键）自动生成「开场钩子 + 3 个原片核心词 + 升华收尾」结构化提词卡与 30 秒倒计时，让你每看完一部片都能脱口输出流利英文短评。",
-    "【智能台词高阶实词一键批量收词 + 25 组全能快捷键】影院百宝箱（W 键）自动萃取当前影片 6+ 字母核心实词，一键勾选批量写入个人生词本与艾宾浩斯复习队列；外接键盘快捷键扩容至 25 组。",
-    "【电影盲听致命同音词防坑诊所】首页工具带全新上线 Homophones 诊所，专测 weather/whether、brake/break、peace/piece、patience/patients 等 10 组真实盲听高频陷阱。",
-    "【美剧/英剧灵魂语气词词典 + 好莱坞习语起源故事馆】语料百宝箱收录 12 组地道情绪表达（Spot on / Fair play / Hang in there 等）与 8 则好莱坞习语文化起源故事（bite the bullet / spill the beans / break a leg）。",
-    "【全库 CEFR 四象限全景矩阵 + 每日黑金打卡日签 + Watchish 按台词密度排序】「我的」新增 A2/B1/B2/C1 全库掌握矩阵与可分享黑金日签卡；Watchish 中心支持「句数多」高密度片源排序。",
-    "【2025–2026 纯净 Watchish 原声片库历史性突破 40 部大关】重磅上新《芝加哥警署 S14》《设计师》《鲸口脱险（23 句高密）》《女巫猎人的万圣节》4 部零硬字幕原声新片（全库 40/40 Range 206 + 0 占位符精准双语），全仓 111/111 自动化测试全绿。"
+    "【电影数字、日期、金额与时间盲听特训馆】首页快捷工具带重磅上线，专攻十几 vs 几十（15/50）、美金千位（$1,480）、时间刻钟、折扣与年份等 10 大真实听力高危陷阱，支持 0.78x 慢速拆听。",
+    "【高频易错「静音字母」避坑图鉴】首页工具带收录 subtle / receipt / aisle / colonel / salmon / mortgage 等 12 个拼写与读音反差最大的电影高频词，附 IPA 音标与原声朗读。",
+    "【影片极速闪回精华小抄卡 + 电影语法结构透视镜】影院百宝箱新增 J 键（一屏汇总核心词 + 3 句必背长句 + 一键复制 Markdown 复盘）与 Y 键（在真实电影对白中透视完成时/情态推测/条件句），快捷键扩容至 27 组。",
+    "【电影高频「熟词僻义」解码馆 + 高情商「礼貌语气三级梯」】语料百宝箱全新收录 figure/charge/cover/run/spot 等 10 个美剧熟词活义，与 10 组“生硬直译 → 自然友好 → 优雅高情商”三阶英语升级对比。",
+    "【本周精听效率与月度预测 + 精听配置一屏体检 + Watchish 收藏筛选】「我的」新增本周 vs 上周效率对比与一屏配置体检；Watchish 中心支持「♥ 仅收藏」过滤与实时总句数统计。",
+    "【2025–2026 纯净 Watchish 原声片库扩容至 44 部】重磅上新《童话继姐妹 3D 动画》《史上最狠的演讲撰稿人 C1》《联邦调查局 FBI S9（19 句）》《高威湾谋杀案》4 部零硬字幕原声新片（全库 44/44 Range 206 + 0 占位符精准双语），全仓 117/117 自动化测试全绿。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "BFA4D06F5A051F92D09C1AC2A54DFAA0759FFDA37BAE1B3056F21A4456FC84F5",
-      "sizeBytes": 23917938
+      "sha256": "CAB4C92CD434C94DA727F4895F09525120755B8BC884BFA4F903EDFBFA139E69",
+      "sizeBytes": 23984266
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "7EBE0B8767D99528429FF89EED68D3EFAD15F3A3556A1AC5A0F61E46335BA09D",
-      "sizeBytes": 21791140
+      "sha256": "3AA6AB8E3EA0539B649F2B887366B80B8BE936AEC2483459200494841514F65E",
+      "sizeBytes": 21857468
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "43E74D1506AB241C924A0B1F7449A2FA530A6F0C6D579D5CEE8F56CBADAEE8CF",
-      "sizeBytes": 25351093
+      "sha256": "2BA34870D7C730859147AE0FC580877788114CCB78AB10C6E6BF23F894BDC00D",
+      "sizeBytes": 25482957
     }
   }
 }
