@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "updatedAt": "2026-12-17",
   "clips": [
     {
@@ -5428,6 +5428,662 @@
       "watchishMediaId": "VOD-3e4f46fd902670",
       "watchishStartSec": 340,
       "watchishTitle": "丢失的圣诞礼物"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_meet_parents_4",
+      "imitationPrompt": {
+        "pattern": "It's remained in the aisle.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "It's remained in the aisle."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "It's remained in the aisle.",
+          "id": "ws_2026_meet_parents_4_l1",
+          "zh": "它仍然留在过道上。",
+          "endMs": 1000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "remained"
+        },
+        {
+          "en": "I will consult with our senior poster.",
+          "id": "ws_2026_meet_parents_4_l2",
+          "zh": "我会咨询我们的资深发帖人。",
+          "endMs": 3400,
+          "startMs": 1000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "consult"
+        },
+        {
+          "en": "Thank you.",
+          "id": "ws_2026_meet_parents_4_l3",
+          "zh": "谢谢。",
+          "endMs": 4300,
+          "startMs": 3400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Thank"
+        },
+        {
+          "en": "Our senior poster has given me permission to fisk you.",
+          "id": "ws_2026_meet_parents_4_l4",
+          "zh": "我们的高级海报允许我对你进行搜查。",
+          "endMs": 16760,
+          "startMs": 13920,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "permission"
+        },
+        {
+          "en": "Shocking.",
+          "id": "ws_2026_meet_parents_4_l5",
+          "zh": "令人震惊。",
+          "endMs": 17660,
+          "startMs": 16760,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Shocking"
+        },
+        {
+          "en": "Arms up, sir.",
+          "id": "ws_2026_meet_parents_4_l6",
+          "zh": "举起双臂，先生。",
+          "endMs": 20000,
+          "startMs": 18640,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Arms"
+        },
+        {
+          "en": "Up, please.",
+          "id": "ws_2026_meet_parents_4_l7",
+          "zh": "请起来。",
+          "endMs": 21440,
+          "startMs": 20000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "please"
+        },
+        {
+          "en": "Give anything sharp in your pockets that might poke me.",
+          "id": "ws_2026_meet_parents_4_l8",
+          "zh": "把口袋里所有可能戳到我的尖锐物品都给我。",
+          "endMs": 24160,
+          "startMs": 21440,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "anything"
+        },
+        {
+          "en": "Besides the Bowie knife and that hypodermic needle,",
+          "id": "ws_2026_meet_parents_4_l9",
+          "zh": "除了鲍伊刀和皮下注射针之外",
+          "endMs": 26760,
+          "startMs": 24160,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hypodermic"
+        },
+        {
+          "en": "he's removed the Bowie knife and the hypodermic needle, sir.",
+          "id": "ws_2026_meet_parents_4_l10",
+          "zh": "先生，他已经取出了鲍伊刀和皮下注射针。",
+          "endMs": 29520,
+          "startMs": 26760,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hypodermic"
+        },
+        {
+          "en": "It's a joke.",
+          "id": "ws_2026_meet_parents_4_l11",
+          "zh": "这是一个笑话。",
+          "endMs": 30480,
+          "startMs": 29520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "It's"
+        },
+        {
+          "en": "I have a wallet.",
+          "id": "ws_2026_meet_parents_4_l12",
+          "zh": "我有一个钱包。",
+          "endMs": 31380,
+          "startMs": 30480,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wallet"
+        },
+        {
+          "en": "Things remove your wallet,",
+          "id": "ws_2026_meet_parents_4_l13",
+          "zh": "东西会夺走你的钱包，",
+          "endMs": 32680,
+          "startMs": 31360,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Things"
+        },
+        {
+          "en": "take some, please remove your wallet,",
+          "id": "ws_2026_meet_parents_4_l14",
+          "zh": "拿一些，请拿出你的钱包，",
+          "endMs": 33960,
+          "startMs": 32680,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "please"
+        },
+        {
+          "en": "keep it above your head.",
+          "id": "ws_2026_meet_parents_4_l15",
+          "zh": "将其置于头顶上方。",
+          "endMs": 34880,
+          "startMs": 33960,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "above"
+        },
+        {
+          "en": "Just turn it, make it apart.",
+          "id": "ws_2026_meet_parents_4_l16",
+          "zh": "只需转动它，将其分开即可。",
+          "endMs": 35880,
+          "startMs": 34880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "apart"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 3826335,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_meet_parents_4.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_meet_parents_4.mp4",
+      "sceneTitle": "2026 好莱坞热门喜剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 好莱坞爆笑喜剧机舱 16 句高频连珠对话，沉浸掌握机场客舱与幽默美式吐槽地道表达。",
+      "titleEn": "Focker In-Law / Meet the Parents 4 (2026)",
+      "titleZh": "拜见岳父大人 4 · 2026 客舱爆笑对峙",
+      "vocabCards": [
+        {
+          "id": "ws_2026_meet_parents_4_v1",
+          "ipa": "/remained/",
+          "pos": "高频词",
+          "term": "remained",
+          "clipId": "ws_2026_meet_parents_4",
+          "exampleEn": "It's remained in the aisle.",
+          "exampleZh": "它仍然留在过道上。",
+          "meaningZh": "留下来",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_meet_parents_4_v2",
+          "ipa": "/aisle/",
+          "pos": "高频词",
+          "term": "aisle",
+          "clipId": "ws_2026_meet_parents_4",
+          "exampleEn": "It's remained in the aisle.",
+          "exampleZh": "它仍然留在过道上。",
+          "meaningZh": "走道",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_meet_parents_4_v3",
+          "ipa": "/consult/",
+          "pos": "高频词",
+          "term": "consult",
+          "clipId": "ws_2026_meet_parents_4",
+          "exampleEn": "I will consult with our senior poster.",
+          "exampleZh": "我会咨询我们的资深发帖人。",
+          "meaningZh": "咨询",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_meet_parents_4_v4",
+          "ipa": "/senior/",
+          "pos": "高频词",
+          "term": "senior",
+          "clipId": "ws_2026_meet_parents_4",
+          "exampleEn": "I will consult with our senior poster.",
+          "exampleZh": "我会咨询我们的资深发帖人。",
+          "meaningZh": "高级的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-321e5a8b7111ca",
+      "watchishStartSec": 350,
+      "watchishTitle": "拜见岳父大人4"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026英剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_art_detectives",
+      "imitationPrompt": {
+        "pattern": "We could spend more time together.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "We could spend more time together."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "We could spend more time together.",
+          "id": "ws_2026_art_detectives_l1",
+          "zh": "我们可以花更多的时间在一起。",
+          "endMs": 1870,
+          "startMs": 110,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "together"
+        },
+        {
+          "en": "We could actually even go out together.",
+          "id": "ws_2026_art_detectives_l2",
+          "zh": "我们甚至可以一起出去。",
+          "endMs": 3510,
+          "startMs": 1870,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "actually"
+        },
+        {
+          "en": "You could move it.",
+          "id": "ws_2026_art_detectives_l3",
+          "zh": "你可以移动它。",
+          "endMs": 8350,
+          "startMs": 3510,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "could"
+        },
+        {
+          "en": "If we're doing the Kandinsky, we should probably get going.",
+          "id": "ws_2026_art_detectives_l4",
+          "zh": "如果我们要创作康定斯基的作品，我们也许就应该开始了。",
+          "endMs": 11670,
+          "startMs": 8350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Kandinsky"
+        },
+        {
+          "en": "Yeah, we could take these back off stairs.",
+          "id": "ws_2026_art_detectives_l5",
+          "zh": "是的，我们可以把它们从楼梯上拿下来。",
+          "endMs": 15630,
+          "startMs": 11670,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "stairs"
+        },
+        {
+          "en": "Or we could leave these downstairs.",
+          "id": "ws_2026_art_detectives_l6",
+          "zh": "或者我们可以把这些留在楼下。",
+          "endMs": 35570,
+          "startMs": 15630,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "downstairs"
+        },
+        {
+          "en": "Morning, sir.",
+          "id": "ws_2026_art_detectives_l7",
+          "zh": "早上好，先生。",
+          "endMs": 36470,
+          "startMs": 35570,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Morning"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 3574436,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_art_detectives.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_art_detectives.mp4",
+      "sceneTitle": "2026 英国探案剧集 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 英国高口碑探案剧圣诞特辑，优雅纯正英音生活与艺术展览对白，英音迷必刷精品。",
+      "titleEn": "Art Detectives: 2026 Christmas Special",
+      "titleZh": "艺术警探 2026 · 纯正英伦圣诞特辑",
+      "vocabCards": [
+        {
+          "id": "ws_2026_art_detectives_v1",
+          "ipa": "/spend/",
+          "pos": "高频词",
+          "term": "spend",
+          "clipId": "ws_2026_art_detectives",
+          "exampleEn": "We could spend more time together.",
+          "exampleZh": "我们可以花更多的时间在一起。",
+          "meaningZh": "花费",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_art_detectives_v2",
+          "ipa": "/together/",
+          "pos": "高频词",
+          "term": "together",
+          "clipId": "ws_2026_art_detectives",
+          "exampleEn": "We could spend more time together.",
+          "exampleZh": "我们可以花更多的时间在一起。",
+          "meaningZh": "一起",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_art_detectives_v3",
+          "ipa": "/actually/",
+          "pos": "高频词",
+          "term": "actually",
+          "clipId": "ws_2026_art_detectives",
+          "exampleEn": "We could actually even go out together.",
+          "exampleZh": "我们甚至可以一起出去。",
+          "meaningZh": "实际上",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_art_detectives_v4",
+          "ipa": "/kandinsky/",
+          "pos": "高频词",
+          "term": "Kandinsky",
+          "clipId": "ws_2026_art_detectives",
+          "exampleEn": "If we're doing the Kandinsky, we should probably get going.",
+          "exampleZh": "如果我们要创作康定斯基的作品，我们也许就应该开始了。",
+          "meaningZh": "康定斯基",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-a49a548fd16593",
+      "watchishStartSec": 350,
+      "watchishTitle": "艺术警探：2026圣诞特别篇"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026纪录片",
+      "durationLabel": "00:36",
+      "id": "ws_2026_14th_amendment",
+      "imitationPrompt": {
+        "pattern": "So you have all of these dead. You have everyone touched by the war.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "So you have all of these dead. You have everyone touched by the war."
+      },
+      "level": "c1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "So you have all of these dead. You have everyone touched by the war.",
+          "id": "ws_2026_14th_amendment_l1",
+          "zh": "所以你让所有这些都死了。你让每个人都被战争感动了。",
+          "endMs": 4400,
+          "startMs": 240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "everyone"
+        },
+        {
+          "en": "You have a planter society in the south",
+          "id": "ws_2026_14th_amendment_l2",
+          "zh": "南方有一个种植园主社会",
+          "endMs": 9400,
+          "startMs": 6480,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "planter"
+        },
+        {
+          "en": "that has enriched itself on free labor and now cannot do so.",
+          "id": "ws_2026_14th_amendment_l3",
+          "zh": "它靠免费劳动致富，但现在却做不到了。",
+          "endMs": 17820,
+          "startMs": 10280,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "enriched"
+        },
+        {
+          "en": "You have four million",
+          "id": "ws_2026_14th_amendment_l4",
+          "zh": "你有四百万",
+          "endMs": 22620,
+          "startMs": 20620,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "million"
+        },
+        {
+          "en": "formerly enslaved people who",
+          "id": "ws_2026_14th_amendment_l5",
+          "zh": "以前被奴役的人",
+          "endMs": 25460,
+          "startMs": 23460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "formerly"
+        },
+        {
+          "en": "by the 13th Amendment are now free and the question is how are they going to live?",
+          "id": "ws_2026_14th_amendment_l6",
+          "zh": "根据第十三修正案，现在他们是自由的，问题是他们将如何生活？",
+          "endMs": 33520,
+          "startMs": 26020,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Amendment"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 4671280,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_14th_amendment.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_14th_amendment.mp4",
+      "sceneTitle": "2026 美国历史深度纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国高阶纪录片精炼旁白与学者访谈，极佳的 C1 学术词汇与托福/雅思高分精听素材。",
+      "titleEn": "The 14th Amendment (2026)",
+      "titleZh": "第十四修正案 · 2026 历史纪录片 C1 精听",
+      "vocabCards": [
+        {
+          "id": "ws_2026_14th_amendment_v1",
+          "ipa": "/touched/",
+          "pos": "高频词",
+          "term": "touched",
+          "clipId": "ws_2026_14th_amendment",
+          "exampleEn": "So you have all of these dead. You have everyone touched by the war.",
+          "exampleZh": "所以你让所有这些都死了。你让每个人都被战争感动了。",
+          "meaningZh": "感动",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_14th_amendment_v2",
+          "ipa": "/planter/",
+          "pos": "高频词",
+          "term": "planter",
+          "clipId": "ws_2026_14th_amendment",
+          "exampleEn": "You have a planter society in the south",
+          "exampleZh": "南方有一个种植园主社会",
+          "meaningZh": "播种机",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_14th_amendment_v3",
+          "ipa": "/society/",
+          "pos": "高频词",
+          "term": "society",
+          "clipId": "ws_2026_14th_amendment",
+          "exampleEn": "You have a planter society in the south",
+          "exampleZh": "南方有一个种植园主社会",
+          "meaningZh": "社会",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_14th_amendment_v4",
+          "ipa": "/south/",
+          "pos": "高频词",
+          "term": "south",
+          "clipId": "ws_2026_14th_amendment",
+          "exampleEn": "You have a planter society in the south",
+          "exampleZh": "南方有一个种植园主社会",
+          "meaningZh": "南",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-609ef6317ab28d",
+      "watchishStartSec": 350,
+      "watchishTitle": "第十四修正案"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_xmas_neighbors",
+      "imitationPrompt": {
+        "pattern": "Ma'er.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Ma'er."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Ma'er.",
+          "id": "ws_2026_xmas_neighbors_l1",
+          "zh": "玛尔。",
+          "endMs": 8380,
+          "startMs": 7380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Ma'er"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_xmas_neighbors_l2",
+          "zh": "是的。",
+          "endMs": 9380,
+          "startMs": 8380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "Where are the movers?",
+          "id": "ws_2026_xmas_neighbors_l3",
+          "zh": "搬运工在哪里？",
+          "endMs": 11300,
+          "startMs": 9380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "movers"
+        },
+        {
+          "en": "So the movers don't get here until after Christmas.",
+          "id": "ws_2026_xmas_neighbors_l4",
+          "zh": "所以搬家工人要到圣诞节后才能到达这里。",
+          "endMs": 13700,
+          "startMs": 11300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Christmas"
+        },
+        {
+          "en": "What?",
+          "id": "ws_2026_xmas_neighbors_l5",
+          "zh": "什么？",
+          "endMs": 14700,
+          "startMs": 13700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_xmas_neighbors_l6",
+          "zh": "是的。",
+          "endMs": 15700,
+          "startMs": 14700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "But you knew that, and you didn't tell me?",
+          "id": "ws_2026_xmas_neighbors_l7",
+          "zh": "但你自己都知道，却不告诉我？",
+          "endMs": 17860,
+          "startMs": 15700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "didn't"
+        },
+        {
+          "en": "You were excited.",
+          "id": "ws_2026_xmas_neighbors_l8",
+          "zh": "你很兴奋。",
+          "endMs": 19380,
+          "startMs": 17860,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "excited"
+        },
+        {
+          "en": "I didn't want to spoil the trip for you.",
+          "id": "ws_2026_xmas_neighbors_l9",
+          "zh": "我不想破坏你的旅行。",
+          "endMs": 21660,
+          "startMs": 19380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "didn't"
+        },
+        {
+          "en": "Oh, that's nice.",
+          "id": "ws_2026_xmas_neighbors_l10",
+          "zh": "哦，那太好了。",
+          "endMs": 23180,
+          "startMs": 21660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "that's"
+        },
+        {
+          "en": "No, no, no.",
+          "id": "ws_2026_xmas_neighbors_l11",
+          "zh": "不，不，不。",
+          "endMs": 24380,
+          "startMs": 23180,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "No"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 2239642,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_xmas_neighbors.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_xmas_neighbors.mp4",
+      "sceneTitle": "2026 美国悬疑剧情片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国家庭搬迁 11 句自然生活口语，精准练习 movers、until after Christmas 等高频日常对话。",
+      "titleEn": "Christmas Neighbors (2026)",
+      "titleZh": "圣诞邪邻 · 2026 美国家庭搬家对话",
+      "vocabCards": [
+        {
+          "id": "ws_2026_xmas_neighbors_v1",
+          "ipa": "/movers/",
+          "pos": "高频词",
+          "term": "movers",
+          "clipId": "ws_2026_xmas_neighbors",
+          "exampleEn": "Where are the movers?",
+          "exampleZh": "搬运工在哪里？",
+          "meaningZh": "搬运工",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_xmas_neighbors_v2",
+          "ipa": "/until/",
+          "pos": "高频词",
+          "term": "until",
+          "clipId": "ws_2026_xmas_neighbors",
+          "exampleEn": "So the movers don't get here until after Christmas.",
+          "exampleZh": "所以搬家工人要到圣诞节后才能到达这里。",
+          "meaningZh": "直到",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_xmas_neighbors_v3",
+          "ipa": "/christmas/",
+          "pos": "高频词",
+          "term": "Christmas",
+          "clipId": "ws_2026_xmas_neighbors",
+          "exampleEn": "So the movers don't get here until after Christmas.",
+          "exampleZh": "所以搬家工人要到圣诞节后才能到达这里。",
+          "meaningZh": "圣诞节",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_xmas_neighbors_v4",
+          "ipa": "/excited/",
+          "pos": "高频词",
+          "term": "excited",
+          "clipId": "ws_2026_xmas_neighbors",
+          "exampleEn": "You were excited.",
+          "exampleZh": "你很兴奋。",
+          "meaningZh": "兴奋的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-9a277d96387b1c",
+      "watchishStartSec": 350,
+      "watchishTitle": "圣诞邪邻"
     }
   ]
 }
