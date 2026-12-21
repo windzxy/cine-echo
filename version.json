@@ -1,31 +1,31 @@
 {
-  "version": "53.0.0",
-  "buildNumber": 129,
+  "version": "54.0.0",
+  "buildNumber": 130,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho 53.0（Echo Studio LIII · 身体习语部位筛选、缩略词盲猜全称、影迷黑话打卡与动宾搭配盲填动词）：连续第 28 版纯 App 旗舰工艺更新",
+  "title": "CineEcho 54.0（Echo Studio LIV · 色彩天气隐喻筛选、易混词双词连播、外交英语盲练改写与过渡金句连播）：连续第 29 版纯 App 旗舰工艺更新",
   "notes": [
-    "【好莱坞身体部位习语馆 Pro 升级】新增部位 Emoji 筛选胶囊、关键词搜索、「遮义自测」模式、0.80x 慢听与一键导出 Markdown 习语笔记。",
-    "【美剧与职场高频缩略词典 Pro 升级】新增搜索栏、「盲猜全称」主动回忆模式（遮蔽英文全称与释义，轻触揭晓）、0.80x 慢听与 Markdown 速查导出。",
-    "【电影拟声词与影迷黑话趣味馆 Pro 升级】新增动态分类标签筛选、搜索栏、个人掌握度打卡与翡翠绿进度丝线、0.80x 慢听与 Markdown 导出。",
-    "【核心动词地道搭配词典 Pro 升级】新增搜索栏、「盲填动词」挖空回忆模式（`____ a point of doing`）、0.78x 慢听与一键「连播本组」顺序高亮跟读。",
-    "【全套 53.0 表现力与习语核心引擎】新增 `filterBodyIdioms`、`filterCinemaAcronyms`、`filterCinemaWordplay`、`filterCollocations` 与 `buildCollocationClozePrompt`。",
-    "【全仓 353 档零架构违规 & 269/269 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v53.0.0 全链路 Range 206 核验通过。"
+    "【电影「颜色与天气」高雅隐喻馆 Pro 升级】新增色彩/天气意象筛选胶囊、实时搜索、「遮义自测」模式、0.80x 慢听与一键导出 Markdown 隐喻笔记。",
+    "【影视高频易混淆词辨析 Pro 升级】新增关键词搜索、一键「A→B 双词连播」听辨细微发音差异、「遮口诀」自测模式与 Markdown 对照表导出。",
+    "【高情商「外交级英语」对比馆 Pro 升级】新增场景筛选胶囊、搜索栏、「盲练改写」主动回忆模式（仅看生硬句，轻触揭晓高情商表达）、一键「生硬→优雅连播对照」与 Markdown 手册导出。",
+    "【口语连接词与过渡金句兵器库 Pro 升级】新增全局搜索、0.78x 慢听开关、一键「连播本类金句」高亮顺序跟读与 Markdown 兵器库导出。",
+    "【全套 54.0 修辞与外交核心引擎】新增 `filterColorWeatherIdioms`、`filterConfusablePairs`、`filterDiplomaticPhrases`、`filterDiscourseMarkers` 及四套 Markdown 导出器。",
+    "【全仓 355 档零架构违规 & 273/273 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v54.0.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "1B0FDAA27FAD21D05CED14B41BF05E694F11C3CC06EF292E3DBB5120B10F2374",
+      "sha256": "A8D95C5976E987DD2FB52E978207C51C12BA4B7904D48808AC8CCE473B41A649",
       "sizeBytes": 24971866
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "1736D554BF34D9DAFDEA8863779E18AF5580B4D4A67DDFB68C5FFBB65BADC67F",
-      "sizeBytes": 22959752
+      "sha256": "912E893B64E67A8B5D88242629A622516E7BD8E95E80053B0036B3B29A98C667",
+      "sizeBytes": 22992520
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "F296E0155D47258029A72EDA31321C24D40DDAED366D08182DB2709473492632",
-      "sizeBytes": 26405017
+      "sha256": "54A67D6A4CD48493F7FD40A9C459ACF7F34DE6133E6E431423B4EA5A56E5C1ED",
+      "sizeBytes": 26470553
     }
   }
 }
