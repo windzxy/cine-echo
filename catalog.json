@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "updatedAt": "2026-12-21",
   "clips": [
     {
@@ -10423,6 +10423,748 @@
       "watchishMediaId": "VOD-81938af72467d2",
       "watchishStartSec": 400,
       "watchishTitle": "杰克·赖特的遗嘱第二季"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026纪录片",
+      "durationLabel": "00:36",
+      "id": "ws_2026_after_the_raid_doc",
+      "imitationPrompt": {
+        "pattern": "I know you're playing for the cameras there.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I know you're playing for the cameras there."
+      },
+      "level": "c1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I know you're playing for the cameras there.",
+          "id": "ws_2026_after_the_raid_doc_l1",
+          "zh": "我知道你在那里是为了给镜头表演。",
+          "endMs": 2320,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "playing"
+        },
+        {
+          "en": "She's not playing for the camera,",
+          "id": "ws_2026_after_the_raid_doc_l2",
+          "zh": "她不是在演戏给镜头看，",
+          "endMs": 3840,
+          "startMs": 2320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "playing"
+        },
+        {
+          "en": "and if you want me to block the camera,",
+          "id": "ws_2026_after_the_raid_doc_l3",
+          "zh": "如果您希望我遮挡摄像头，",
+          "endMs": 5440,
+          "startMs": 3840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "camera"
+        },
+        {
+          "en": "I will block the camera right now",
+          "id": "ws_2026_after_the_raid_doc_l4",
+          "zh": "我马上就要挡住摄像头了",
+          "endMs": 7120,
+          "startMs": 5440,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "camera"
+        },
+        {
+          "en": "so we can get a job done.",
+          "id": "ws_2026_after_the_raid_doc_l5",
+          "zh": "这样我们就能把事情办成。",
+          "endMs": 9160,
+          "startMs": 7120,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "done"
+        },
+        {
+          "en": "He's not interested.",
+          "id": "ws_2026_after_the_raid_doc_l6",
+          "zh": "他没兴趣。",
+          "endMs": 10160,
+          "startMs": 9160,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "interested"
+        },
+        {
+          "en": "He's not interested.",
+          "id": "ws_2026_after_the_raid_doc_l7",
+          "zh": "他没兴趣。",
+          "endMs": 12200,
+          "startMs": 10160,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "interested"
+        },
+        {
+          "en": "That's our mayor.",
+          "id": "ws_2026_after_the_raid_doc_l8",
+          "zh": "那是我们的市长。",
+          "endMs": 14000,
+          "startMs": 12200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "It's for you.",
+          "id": "ws_2026_after_the_raid_doc_l9",
+          "zh": "这是给你的。",
+          "endMs": 14900,
+          "startMs": 14000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "It's"
+        },
+        {
+          "en": "OK.",
+          "id": "ws_2026_after_the_raid_doc_l10",
+          "zh": "好吧",
+          "endMs": 16000,
+          "startMs": 14880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "OK"
+        },
+        {
+          "en": "There's history.",
+          "id": "ws_2026_after_the_raid_doc_l11",
+          "zh": "这里有历史。",
+          "endMs": 18000,
+          "startMs": 16000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "There's"
+        },
+        {
+          "en": "Things seem really tense between city council and the paper.",
+          "id": "ws_2026_after_the_raid_doc_l12",
+          "zh": "市议会和报社之间的关系似乎非常紧张。",
+          "endMs": 23560,
+          "startMs": 18000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "between"
+        },
+        {
+          "en": "So that's exciting.",
+          "id": "ws_2026_after_the_raid_doc_l13",
+          "zh": "所以这很令人兴奋，",
+          "endMs": 25360,
+          "startMs": 23560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "exciting"
+        },
+        {
+          "en": "It's dramatic, I guess.",
+          "id": "ws_2026_after_the_raid_doc_l14",
+          "zh": "我想这很戏剧性。",
+          "endMs": 27240,
+          "startMs": 25360,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "dramatic"
+        },
+        {
+          "en": "That was a fun first day.",
+          "id": "ws_2026_after_the_raid_doc_l15",
+          "zh": "第一天过得很愉快。",
+          "endMs": 28560,
+          "startMs": 27240,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "first"
+        },
+        {
+          "en": "Thank you, guys.",
+          "id": "ws_2026_after_the_raid_doc_l16",
+          "zh": "（ 掌聲 ） 謝謝",
+          "endMs": 29720,
+          "startMs": 28560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Thank"
+        },
+        {
+          "en": "OK.",
+          "id": "ws_2026_after_the_raid_doc_l17",
+          "zh": "好吧",
+          "endMs": 31080,
+          "startMs": 29720,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "OK"
+        },
+        {
+          "en": "I don't know what's what's what yet,",
+          "id": "ws_2026_after_the_raid_doc_l18",
+          "zh": "我还没弄清楚状况，",
+          "endMs": 32840,
+          "startMs": 31080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "what's"
+        },
+        {
+          "en": "so I need some time to figure it out.",
+          "id": "ws_2026_after_the_raid_doc_l19",
+          "zh": "所以我需要一些时间来弄清楚。",
+          "endMs": 35480,
+          "startMs": 32840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "figure"
+        },
+        {
+          "en": "Nice.",
+          "id": "ws_2026_after_the_raid_doc_l20",
+          "zh": "不错",
+          "endMs": 36380,
+          "startMs": 35480,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Nice"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 4732549,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_after_the_raid_doc.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_after_the_raid_doc.mp4",
+      "sceneTitle": "2026 美国纪实纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国纪实新闻现场 20 句高密度真实美语街头交锋，打磨毫无剧本的真实快速口语盲听辨识力！",
+      "titleEn": "After the Raid (2026 Doc)",
+      "titleZh": "突袭之后 · 2026 街头新闻纪实 20 句连珠炮",
+      "vocabCards": [
+        {
+          "id": "ws_2026_after_the_raid_doc_v1",
+          "ipa": "/playing/",
+          "pos": "高频词",
+          "term": "playing",
+          "clipId": "ws_2026_after_the_raid_doc",
+          "exampleEn": "I know you're playing for the cameras there.",
+          "exampleZh": "我知道你在那里是为了给镜头表演。",
+          "meaningZh": "玩",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_after_the_raid_doc_v2",
+          "ipa": "/cameras/",
+          "pos": "高频词",
+          "term": "cameras",
+          "clipId": "ws_2026_after_the_raid_doc",
+          "exampleEn": "I know you're playing for the cameras there.",
+          "exampleZh": "我知道你在那里是为了给镜头表演。",
+          "meaningZh": "摄像机",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_after_the_raid_doc_v3",
+          "ipa": "/camera/",
+          "pos": "高频词",
+          "term": "camera",
+          "clipId": "ws_2026_after_the_raid_doc",
+          "exampleEn": "She's not playing for the camera,",
+          "exampleZh": "她不是在演戏给镜头看，",
+          "meaningZh": "摄像机",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_after_the_raid_doc_v4",
+          "ipa": "/block/",
+          "pos": "高频词",
+          "term": "block",
+          "clipId": "ws_2026_after_the_raid_doc",
+          "exampleEn": "and if you want me to block the camera,",
+          "exampleZh": "如果您希望我遮挡摄像头，",
+          "meaningZh": "块",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-4f1020648a6220",
+      "watchishStartSec": 410,
+      "watchishTitle": "突袭之后"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_night_driver",
+      "imitationPrompt": {
+        "pattern": "Are you hurt bad?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Are you hurt bad?"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Are you hurt bad?",
+          "id": "ws_2026_night_driver_l1",
+          "zh": "你伤得重吗？",
+          "endMs": 9090,
+          "startMs": 7090,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hurt"
+        },
+        {
+          "en": "You got hit really hard. Do you live around here?",
+          "id": "ws_2026_night_driver_l2",
+          "zh": "你被撞得很重。你住在这附近吗？",
+          "endMs": 16980,
+          "startMs": 10390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "really"
+        },
+        {
+          "en": "Well, I'm headed home finally palm Dale actually",
+          "id": "ws_2026_night_driver_l3",
+          "zh": "好吧，我终于要回家了，其实是回帕姆代尔。",
+          "endMs": 23060,
+          "startMs": 18500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "actually"
+        },
+        {
+          "en": "But I got to stop a few more times to a few more appointments all the way",
+          "id": "ws_2026_night_driver_l4",
+          "zh": "不过，我一路上还要再停几次，去赴几场约会。",
+          "endMs": 28300,
+          "startMs": 23900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "appointments"
+        },
+        {
+          "en": "I mean sales pharmaceutical sales",
+          "id": "ws_2026_night_driver_l5",
+          "zh": "我的意思是医药销售",
+          "endMs": 34340,
+          "startMs": 29260,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "pharmaceutical"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 1694378,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_night_driver.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_night_driver.mp4",
+      "sceneTitle": "2026 美国剧情电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国午夜公路剧情片，车厢内真实克制的美式日常对话（headed home / appointments），B1 极佳磨耳材料。",
+      "titleEn": "Night Driver (2026)",
+      "titleZh": "夜行司机 · 2026 午夜车厢关切对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_night_driver_v1",
+          "ipa": "/headed/",
+          "pos": "高频词",
+          "term": "headed",
+          "clipId": "ws_2026_night_driver",
+          "exampleEn": "Well, I'm headed home finally palm Dale actually",
+          "exampleZh": "好吧，我终于要回家了，其实是回帕姆代尔。",
+          "meaningZh": "已发货",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_night_driver_v2",
+          "ipa": "/finally/",
+          "pos": "高频词",
+          "term": "finally",
+          "clipId": "ws_2026_night_driver",
+          "exampleEn": "Well, I'm headed home finally palm Dale actually",
+          "exampleZh": "好吧，我终于要回家了，其实是回帕姆代尔。",
+          "meaningZh": "最后",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_night_driver_v3",
+          "ipa": "/actually/",
+          "pos": "高频词",
+          "term": "actually",
+          "clipId": "ws_2026_night_driver",
+          "exampleEn": "Well, I'm headed home finally palm Dale actually",
+          "exampleZh": "好吧，我终于要回家了，其实是回帕姆代尔。",
+          "meaningZh": "实际上",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_night_driver_v4",
+          "ipa": "/times/",
+          "pos": "高频词",
+          "term": "times",
+          "clipId": "ws_2026_night_driver",
+          "exampleEn": "But I got to stop a few more times to a few more appointments all the way",
+          "exampleZh": "不过，我一路上还要再停几次，去赴几场约会。",
+          "meaningZh": "倍",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-952b928c73e3c6",
+      "watchishStartSec": 410,
+      "watchishTitle": "夜行司机"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_christmas_crush_2026",
+      "imitationPrompt": {
+        "pattern": "Okay, hang on, oh, what happened?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Okay, hang on, oh, what happened?"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Okay, hang on, oh, what happened?",
+          "id": "ws_2026_christmas_crush_2026_l1",
+          "zh": "好的，稍等一下，哦，怎么了？",
+          "endMs": 3540,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "happened"
+        },
+        {
+          "en": "A crocodile molar.",
+          "id": "ws_2026_christmas_crush_2026_l2",
+          "zh": "鳄鱼的臼齿。",
+          "endMs": 4460,
+          "startMs": 3540,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "crocodile"
+        },
+        {
+          "en": "What?",
+          "id": "ws_2026_christmas_crush_2026_l3",
+          "zh": "什么！",
+          "endMs": 5360,
+          "startMs": 4460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What"
+        },
+        {
+          "en": "No, I just baked those.",
+          "id": "ws_2026_christmas_crush_2026_l4",
+          "zh": "不，我刚烤好的。",
+          "endMs": 6840,
+          "startMs": 5300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "baked"
+        },
+        {
+          "en": "I'm fully victor we're here.",
+          "id": "ws_2026_christmas_crush_2026_l5",
+          "zh": "我完全相信我们能做到。",
+          "endMs": 8140,
+          "startMs": 6840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "victor"
+        },
+        {
+          "en": "He's an orthodontist.",
+          "id": "ws_2026_christmas_crush_2026_l6",
+          "zh": "他是一名正畸医生。",
+          "endMs": 9140,
+          "startMs": 8140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "orthodontist"
+        },
+        {
+          "en": "Just what I need, braces.",
+          "id": "ws_2026_christmas_crush_2026_l7",
+          "zh": "正是我需要的，牙箍。",
+          "endMs": 10660,
+          "startMs": 9140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "braces"
+        },
+        {
+          "en": "Oh, hey, Simon, while I'm down the top shelf.",
+          "id": "ws_2026_christmas_crush_2026_l8",
+          "zh": "哦，嘿，西蒙，我下来的时候，把最上面的架子拿下来。",
+          "endMs": 13460,
+          "startMs": 10660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Simon"
+        },
+        {
+          "en": "Sure, sure.",
+          "id": "ws_2026_christmas_crush_2026_l9",
+          "zh": "好啊好啊！",
+          "endMs": 14540,
+          "startMs": 13460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Sure"
+        },
+        {
+          "en": "Oh, my God, Simon, you've got to check too.",
+          "id": "ws_2026_christmas_crush_2026_l10",
+          "zh": "天哪，西蒙，你也得检查一下。",
+          "endMs": 17300,
+          "startMs": 14540,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "you've"
+        },
+        {
+          "en": "Yes, it's a shark.",
+          "id": "ws_2026_christmas_crush_2026_l11",
+          "zh": "是的，这是一条鲨鱼。",
+          "endMs": 19460,
+          "startMs": 17300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "shark"
+        },
+        {
+          "en": "It's a dolphin.",
+          "id": "ws_2026_christmas_crush_2026_l12",
+          "zh": "这是一只海豚。",
+          "endMs": 21300,
+          "startMs": 19460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "dolphin"
+        },
+        {
+          "en": "He wasn't wearing his readers when he picked it out.",
+          "id": "ws_2026_christmas_crush_2026_l13",
+          "zh": "他选这本书的时候没戴老花镜。",
+          "endMs": 23460,
+          "startMs": 21300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wearing"
+        },
+        {
+          "en": "When we're talking tattoos?",
+          "id": "ws_2026_christmas_crush_2026_l14",
+          "zh": "我们什么时候谈论纹身？",
+          "endMs": 27780,
+          "startMs": 26460,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "talking"
+        },
+        {
+          "en": "All right, all right, pop it up.",
+          "id": "ws_2026_christmas_crush_2026_l15",
+          "zh": "好了，好了，把它弹起来。",
+          "endMs": 29100,
+          "startMs": 27780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "Take it gander.",
+          "id": "ws_2026_christmas_crush_2026_l16",
+          "zh": "看一看吧。",
+          "endMs": 30000,
+          "startMs": 29100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "gander"
+        },
+        {
+          "en": "Oh, I'm down here.",
+          "id": "ws_2026_christmas_crush_2026_l17",
+          "zh": "哦，我在这儿。",
+          "endMs": 30780,
+          "startMs": 29780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "down"
+        },
+        {
+          "en": "I've already seen it.",
+          "id": "ws_2026_christmas_crush_2026_l18",
+          "zh": "我已经看过了。",
+          "endMs": 31780,
+          "startMs": 30780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "already"
+        },
+        {
+          "en": "Oh, no, please.",
+          "id": "ws_2026_christmas_crush_2026_l19",
+          "zh": "哦，不，拜托。",
+          "endMs": 32780,
+          "startMs": 31780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "please"
+        },
+        {
+          "en": "I've already seen it.",
+          "id": "ws_2026_christmas_crush_2026_l20",
+          "zh": "我已经看过了。",
+          "endMs": 33740,
+          "startMs": 32780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "already"
+        },
+        {
+          "en": "I still love nightmares.",
+          "id": "ws_2026_christmas_crush_2026_l21",
+          "zh": "我仍然喜欢噩梦。",
+          "endMs": 34940,
+          "startMs": 33740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "nightmares"
+        },
+        {
+          "en": "True loss.",
+          "id": "ws_2026_christmas_crush_2026_l22",
+          "zh": "真正的损失。",
+          "endMs": 35840,
+          "startMs": 34940,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "True"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_christmas_crush_2026_l23",
+          "zh": "没错没错。",
+          "endMs": 36780,
+          "startMs": 35660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 5359300,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_christmas_crush_2026.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_christmas_crush_2026.mp4",
+      "sceneTitle": "2026 美国浪漫喜剧电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 爆笑圣诞浪漫喜剧 23 句超高密度家庭厨房群戏！原汁原味快节奏美式生活口语与幽默接梗。",
+      "titleEn": "Back to Christmas Crush (2026)",
+      "titleZh": "重返心动圣诞 · 2026 爆笑厨房 23 句对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_christmas_crush_2026_v1",
+          "ipa": "/happened/",
+          "pos": "高频词",
+          "term": "happened",
+          "clipId": "ws_2026_christmas_crush_2026",
+          "exampleEn": "Okay, hang on, oh, what happened?",
+          "exampleZh": "好的，稍等一下，哦，怎么了？",
+          "meaningZh": "发生意外错误",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_christmas_crush_2026_v2",
+          "ipa": "/crocodile/",
+          "pos": "高频词",
+          "term": "crocodile",
+          "clipId": "ws_2026_christmas_crush_2026",
+          "exampleEn": "A crocodile molar.",
+          "exampleZh": "鳄鱼的臼齿。",
+          "meaningZh": "鱷魚",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_christmas_crush_2026_v3",
+          "ipa": "/molar/",
+          "pos": "高频词",
+          "term": "molar",
+          "clipId": "ws_2026_christmas_crush_2026",
+          "exampleEn": "A crocodile molar.",
+          "exampleZh": "鳄鱼的臼齿。",
+          "meaningZh": "摩尔",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_christmas_crush_2026_v4",
+          "ipa": "/baked/",
+          "pos": "高频词",
+          "term": "baked",
+          "clipId": "ws_2026_christmas_crush_2026",
+          "exampleEn": "No, I just baked those.",
+          "exampleZh": "不，我刚烤好的。",
+          "meaningZh": "烘焙的",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-3ad1ae44eb872b",
+      "watchishStartSec": 410,
+      "watchishTitle": "重返心动圣诞"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_love_hypothesis",
+      "imitationPrompt": {
+        "pattern": "Why did you do that?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Why did you do that?"
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Why did you do that?",
+          "id": "ws_2026_love_hypothesis_l1",
+          "zh": "你为什么那样做？",
+          "endMs": 2000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "that"
+        },
+        {
+          "en": "Why did you do that?",
+          "id": "ws_2026_love_hypothesis_l2",
+          "zh": "你为什么那样做？",
+          "endMs": 4000,
+          "startMs": 2000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "that"
+        },
+        {
+          "en": "Because she knew that I didn't have any family have my own.",
+          "id": "ws_2026_love_hypothesis_l3",
+          "zh": "因为她知道我没有自己的家人。",
+          "endMs": 7000,
+          "startMs": 4000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Because"
+        },
+        {
+          "en": "Absolutely for you.",
+          "id": "ws_2026_love_hypothesis_l4",
+          "zh": "当然是为您准备的。",
+          "endMs": 20420,
+          "startMs": 7000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Absolutely"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 2356199,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_love_hypothesis.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_love_hypothesis.mp4",
+      "sceneTitle": "2026 美国高分浪漫爱情电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 畅销小说改编口碑爱情电影，温情细腻的英语情感表白语流，适合 A2–B1 沉浸精听与柔美语调模仿。",
+      "titleEn": "The Love Hypothesis (2026)",
+      "titleZh": "爱情假说 · 2026 高甜情感坦白时刻",
+      "vocabCards": [
+        {
+          "id": "ws_2026_love_hypothesis_v1",
+          "ipa": "/family/",
+          "pos": "高频词",
+          "term": "family",
+          "clipId": "ws_2026_love_hypothesis",
+          "exampleEn": "Because she knew that I didn't have any family have my own.",
+          "exampleZh": "因为她知道我没有自己的家人。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_love_hypothesis_v2",
+          "ipa": "/absolutely/",
+          "pos": "高频词",
+          "term": "Absolutely",
+          "clipId": "ws_2026_love_hypothesis",
+          "exampleEn": "Absolutely for you.",
+          "exampleZh": "当然是为您准备的。",
+          "meaningZh": "绝对",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-ef203b8012c109",
+      "watchishStartSec": 410,
+      "watchishTitle": "爱情假说"
     }
   ]
 }
