@@ -1,31 +1,31 @@
 {
-  "version": "90.0.0",
-  "buildNumber": 166,
+  "version": "91.0.0",
+  "buildNumber": 167,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho 90.0（Grand Milestone XC · 90 版重磅大里程碑 & 连续第 65 版纯 App 精雕：雅思面试起手式、外企高管谈判、礼貌三级梯与硅谷黑话四大精英馆全面升级 & 420/420 测试全绿）",
+  "title": "CineEcho 91.0（Echo Studio XCI · 习语起源典故一键复制与全揭秘、灵魂语气助词情绪动态副标题与连播序号、应急锦囊与自由行口语盲说全揭晓）：连续第 66 版纯 App 精雕",
   "notes": [
-    "【雅思/面试高分口语起手式 Pro 升级】场景筛选胶囊升级实时动态数量，连播本组实时呈现「停止 · 第 X/Y 句」进度，盲练起手式支持一键「全部揭晓 / 重新遮罩」。",
-    "【外企职场/谈判黄金句型库 Pro 升级】顶部攻克计数升级精准百分比（`已攻克 X/Y 组 · Z%`），分类胶囊补齐动态数量，全部攻克触发 `mediumImpact` 庆祝震感。",
-    "【高情商「礼貌语气三级梯」Pro 升级】盲练升级模式新增两级升级实时揭晓进度与一键「全部揭晓 / 重新遮罩」，三级连播、复制与揭晓全线补齐触觉回馈。",
-    "【硅谷科技与外企商业黑话馆 Pro 升级】顶部掌握进度升级精准百分比（`已掌握 X/Y 组 · Z%`），分类标签实时显示条目数，全部掌握触发 `mediumImpact` 庆祝震感。",
-    "【全套 90.0 精英职场与考试口语核心引擎】新增 `computeExamStarterBlindProgressLabel`、`computeExecutiveMasteryBadge`、`computePolitenessBlindProgressLabel` 与 `computeTechSlangMasteryBadge`。",
-    "【90 版大里程碑 · 全仓 433 档零架构违规 & 420/420 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v90.0.0 全链路 Range 206 核验通过。"
+    "【习语起源故事馆 Pro 升级】「先猜典故」揭秘模式新增一键「全部揭秘 / 重新遮罩」计数胶囊，每张典故卡新增独立「复制典故笔记」快捷按钮并补齐触觉回馈。",
+    "【美剧/英剧灵魂语气助词库 Pro 升级】顶栏副标题实时呈现当前情绪筛选与组数，情绪胶囊补齐动态计数，连播本情绪实时显示「停止 · 第 X/Y 句」序号进度。",
+    "【4 大生活场景英语应急锦囊 Pro 升级】场景筛选胶囊升级实时动态数量，连播本组实时呈现当前序号进度，盲记口译新增一键「全部揭晓 / 重新遮罩」。",
+    "【出国自由行高能实景口语包 Pro 升级】航站楼/酒店/餐厅等地点筛选胶囊补齐动态数量，盲说抢答支持一键「全部揭晓 / 重新遮罩」，全操作补齐清脆触觉。",
+    "【全套 91.0 实战场景与典故揭秘核心引擎】新增 `computeIdiomOriginMysteryProgressLabel`、`computeSurvivalBlindRecallProgressLabel`、`computeTravelBlindSpeakProgressLabel` 与 `computeInterjectionMoodSubtitle`。",
+    "【core_kit 突破 400 项单元测试 & 全仓 424/424 一次全绿】435 档零架构违规，三架构正式签名双端发布与不可变标签 v91.0.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "3FED2D97B00A2FA21F8EC6DD21319B183E8165595CB960906B424AE5BF8C68B8",
+      "sha256": "D5BDAD85282AC1C1EE80F0402D5BA153B9D8502B5BC7EF0EFEC3583CE21EBD02",
       "sizeBytes": 25562614
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "716864FCF979B3ACF5FC73C6826A47C2A085AEEE3CF22DFD20FB5CE67678EAFF",
-      "sizeBytes": 23583268
+      "sha256": "7732A0995932D1985E00E2FA6E5A6645CEA48EE0929B8CB33BEEAD26684C9877",
+      "sizeBytes": 23583272
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "1F6BFE183A25894C69D682FE0DED2A222E8FE8F3714A7A113E2B87AE4C4B1C1A",
-      "sizeBytes": 26930229
+      "sha256": "365227D1ED2C213B310F5B71C9C6849214A4501CEF9992C80983BD0F1AC3F1CA",
+      "sizeBytes": 26995765
     }
   }
 }
