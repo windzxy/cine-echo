@@ -1,30 +1,30 @@
 {
-  "version": "1.0.2",
-  "buildNumber": 175,
+  "version": "1.1.0",
+  "buildNumber": 176,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho v1.0.2（同义转述/角色配音棚/情境接话/词序重组四大互动剧场全面升级 & 456/456 测试全绿）",
+  "title": "CineEcho v1.1.0（里程碑次版本 · CEFR 盲听摸底/全片考场/四阶倍速冲关/词义速配四大旗舰殿堂全面升级 & 460/460 测试大关）",
   "notes": [
-    "【同义转述 Paraphrase 工坊 Pro 升级】连播按钮实时显示当前进度（`停止 · 第 X/Y 句`），全部重述打卡触发 `mediumImpact` 通关震感，慢听/连播/试听/跳转与导出全线补齐触觉。",
-    "【角色配音棚 Pro 升级】杀青结算页新增一键「导出杀青证书」Markdown（完整保留角色、开口句数与脱稿挑战荣誉），脱稿开关与示范发音补齐触觉。",
-    "【AI 情境接话演练剧场 Pro 升级】结算页新增一键「导出战报」Markdown（含段位、连中纪录与盲听模式），末回合完成触发 `mediumImpact` 庆祝震感。",
-    "【台词词序重组挑战 Pro 升级】结算页新增一键「导出成绩单」Markdown（含语序评级、正确率与提示次数），完成终题触发 `mediumImpact` 庆祝震感。",
-    "【全套可测 v1.0.2 互动剧场核心引擎】新增 `computeParaphraseSequenceLabel`、`buildRolePlayWrapCertificateMarkdown`、`buildDialogueDrillReportMarkdown` 与 `buildScrambleScorecardMarkdown`。",
-    "【全仓 451 档零架构违规 & 456/456 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v1.0.2 全链路 Range 206 核验通过。"
+    "【CEFR 盲听分级摸底考 Pro 升级】顶栏副标题实时呈现当前命中率，一键导出升级为结构化 Markdown 评测证书（含语速、分层命中与进阶建议），终题完成触发 `mediumImpact` 庆祝震感。",
+    "【全片听力理解实战考场 Pro 升级】交卷页新增一键「导出考卷成绩单」Markdown（含段位、耗时与错题复盘清单或零错题通关勋章），交卷触发 `mediumImpact` 庆祝震感。",
+    "【四阶倍速极限冲关挑战器 Pro 升级】渐进连播按钮实时显示当前倍速档位（`停止 · 1.15x 连播中`），通关全部 4 阶（0.90x–1.35x）触发 `mediumImpact` 庆祝震感。",
+    "【词义速配消消乐 Pro 升级】结算卡新增一键「导出纪录卡」Markdown（含速配评级、均速与零失误勋章），最终一对配对成功触发 `mediumImpact` 胜利震感。",
+    "【全套可测 v1.1.0 旗舰测评与挑战核心引擎】新增 `computeCefrPlacementAccuracyLabel`、`buildCefrPlacementCertificateMarkdown`、`buildComprehensionExamReportMarkdown`、`computeSpeedLadderEscalationLabel` 与 `buildVocabMatchRecordMarkdown`。",
+    "【全仓 453 档零架构违规 & 460/460 自动化测试大关一次全绿】三架构正式签名双端发布与不可变标签 v1.1.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "0228AC84B524E4BF583B5F96A62C869B5C0E281BF331BE4AD979551185C83A3F",
-      "sizeBytes": 25628286
+      "sha256": "102EE22CDAF578339795DE5C4476E9D8C4E2309668570DBCDDE2C461D6A2DA3E",
+      "sizeBytes": 25628282
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "020FAD064D2183FFEBB243126AE56D7EA3F79E94C0F55CD592B7CF89C181F0A8",
-      "sizeBytes": 23665324
+      "sha256": "76FA658B282F50B28C07A27E8BE835D6B8BAD10C23EFCB16DF0D8BB93AFE5FDB",
+      "sizeBytes": 23681704
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "95D50F8CB22AC0372E51095B9C0CA44E78569446E1230BA5B77873E99A803821",
+      "sha256": "42CC8B79DF1369EEDEC3BF3B23B22F1491A30DF56C52735095011A2FC91C7F4D",
       "sizeBytes": 27061433
     }
   }
