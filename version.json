@@ -1,31 +1,31 @@
 {
-  "version": "91.0.0",
-  "buildNumber": 167,
+  "version": "92.0.0",
+  "buildNumber": 168,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho 91.0（Echo Studio XCI · 习语起源典故一键复制与全揭秘、灵魂语气助词情绪动态副标题与连播序号、应急锦囊与自由行口语盲说全揭晓）：连续第 66 版纯 App 精雕",
+  "title": "CineEcho 92.0（Echo Studio XCII · 词库馆全覆盖收官：词根词缀 Markdown 导出与遮义全揭晓、动名形词族百分比与全通关震感、7 日遗忘曲线日均负荷与闪卡 Markdown 复盘）：连续第 67 版纯 App 精雕",
   "notes": [
-    "【习语起源故事馆 Pro 升级】「先猜典故」揭秘模式新增一键「全部揭秘 / 重新遮罩」计数胶囊，每张典故卡新增独立「复制典故笔记」快捷按钮并补齐触觉回馈。",
-    "【美剧/英剧灵魂语气助词库 Pro 升级】顶栏副标题实时呈现当前情绪筛选与组数，情绪胶囊补齐动态计数，连播本情绪实时显示「停止 · 第 X/Y 句」序号进度。",
-    "【4 大生活场景英语应急锦囊 Pro 升级】场景筛选胶囊升级实时动态数量，连播本组实时呈现当前序号进度，盲记口译新增一键「全部揭晓 / 重新遮罩」。",
-    "【出国自由行高能实景口语包 Pro 升级】航站楼/酒店/餐厅等地点筛选胶囊补齐动态数量，盲说抢答支持一键「全部揭晓 / 重新遮罩」，全操作补齐清脆触觉。",
-    "【全套 91.0 实战场景与典故揭秘核心引擎】新增 `computeIdiomOriginMysteryProgressLabel`、`computeSurvivalBlindRecallProgressLabel`、`computeTravelBlindSpeakProgressLabel` 与 `computeInterjectionMoodSubtitle`。",
-    "【core_kit 突破 400 项单元测试 & 全仓 424/424 一次全绿】435 档零架构违规，三架构正式签名双端发布与不可变标签 v91.0.0 全链路 Range 206 核验通过。"
+    "【影视「动/名/形」词族拓词馆 Pro 升级】顶部攻克进度升级为精准百分比遥测（`已攻克 X/Y 族 · Z%`），全部攻克触发 `mediumImpact` 庆祝震感，三词连播与每个词性胶囊全线补齐触觉。",
+    "【影视核心词根解码馆 Pro 升级】顶栏新增一键「导出 Markdown 词根解码手册」，遮义自测新增衍生词实时揭晓进度条与「全部揭晓 / 重新遮罩」切换。",
+    "【未来 7 天遗忘曲线复习预报卡 Pro 升级】单日负荷摘要新增实时「7 日日均 X 词」遥测指标，复制 7 日 Markdown 复习计划触发 `mediumImpact` 确认震感。",
+    "【艾宾浩斯闪卡背面与清零复盘卡 Pro 升级】清零复盘分享升级为结构化 Markdown 战报，慢速/常速朗读、例句填空揭晓与星标返回全线补齐清脆触觉。",
+    "【全套 92.0 词根形态与艾宾浩斯复盘核心引擎】新增 `buildWordRootsMarkdown`、`computeWordFamilyMasteryBadge`、`computeWordRootsBlindProgressLabel` 与 `buildFlashcardSessionSummaryMarkdown`。",
+    "【全仓 437 档零架构违规 & 428/428 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v92.0.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "D5BDAD85282AC1C1EE80F0402D5BA153B9D8502B5BC7EF0EFEC3583CE21EBD02",
-      "sizeBytes": 25562614
+      "sha256": "373DDCC90551ACE6A10D1DC0D1FAF0C2DDC7A3A4E659F91460245E872D9B9468",
+      "sizeBytes": 25562686
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "7732A0995932D1985E00E2FA6E5A6645CEA48EE0929B8CB33BEEAD26684C9877",
-      "sizeBytes": 23583272
+      "sha256": "2C5FCFB98FE7D4A655A51F731FB3C78E9007E44286A84740DB047C88B17E3B0C",
+      "sizeBytes": 23599724
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "365227D1ED2C213B310F5B71C9C6849214A4501CEF9992C80983BD0F1AC3F1CA",
-      "sizeBytes": 26995765
+      "sha256": "6202C9CFEDBC9FA456D301F522EF4FBC209DD78DF726953AB4A55A2880B0F9E0",
+      "sizeBytes": 26995837
     }
   }
 }
