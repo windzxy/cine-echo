@@ -1,31 +1,31 @@
 {
-  "version": "31.0.0",
-  "buildNumber": 107,
+  "version": "32.0.0",
+  "buildNumber": 108,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho 31.0（Echo Studio XXXI · 拼图实时纠错、智能导入分级、测速可视条与缓存占比）：逐词着色引导、WPM 自动定级、延迟可视条与空间占比",
+  "title": "CineEcho 32.0（Echo Studio XXXII · 影院番茄钟 Pro、听写分项诊断、模板笔记与一键粘贴恢复）：专注目标、错词清单、结构化笔记与备份升级",
   "notes": [
-    "【单词拼图听写 Pro：实时逐词着色纠错 + 一键重新打乱】开启「实时纠错」后，点选词块按原句语序即时高亮翡翠绿 ✓ 或柔红提示，支持一键重排词块与分级震动反馈，单手通勤听写爽感倍增。",
-    "【本地 SRT / 剧集导入升级：WPM 自动推荐 CEFR 等级 + 前两句对齐预览】粘贴或导入字幕瞬间测算语速并生成「推荐分级 · 点击套用」胶囊，下方同步预览前 2 句中英对齐效果，生成课程前一眼确认无误。",
-    "【网络加速测速可视化升级：延迟速度条 + 极速/流畅/较慢分级】全面取代纯文字测速标签，每个节点直观展示相对速度条、延迟分级与毫秒数，点击任意可达节点秒切优选线路。",
-    "【存储缓存管理升级：三色分项百分比占比 + 零冗余清爽提示】影片缓存、跟读录音与更新安装包实时显示占比百分比，清空后呈现「零冗余 · 手机空间很清爽 ✓」暖心状态。",
-    "【全套 31.0 体验精雕核心引擎】新增 `evaluateWordBankPositions`、`recommendCefrFromWpm`、`computeMirrorLatencyTier` 与 `computeCacheSharePercents`。",
-    "【全仓 309 档零架构违规 & 181/181 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v31.0.0 全链路 Range 206 核验通过。"
+    "【影院沉浸番茄钟 Pro 升级】新增 4 项专注目标（盲听冲刺 / 跟读打磨 / 听写通关 / 自由磨耳）、5 分小休档位、±5 分钟快速微调、运行态琥珀金微光环与「🍅 累计番茄数」本地持久化。",
+    "【听写批改报告深度诊断升级】新增准确度进度丝线、「✓ 命中 · ~ 偏差 · ✕ 漏词」三项统计条与一键「复制错词」复习清单按钮，错漏复盘更精准。",
+    "【影片个人精听备忘录升级】内置 4 枚一键模板胶囊（📌 重点表达 / 🔊 连读难点 / ✍️ 仿写造句 / 🎬 精听心得）与实时字数统计，手机端记录结构化精听心得丝滑无阻。",
+    "【进度备份与恢复中心体验升级】弹窗新增「粘贴导入」一键从剪贴板载入备份 JSON 并自动核验摘要，标题栏实时展示 UTF-8 备份体积。",
+    "【全套 32.0 专注与诊断核心引擎】新增 `summarizeDictationReportTokens`、`computePomodoroPhase`、`buildNoteTemplateSnippet` 与 `measureBackupPayloadBytes`。",
+    "【全仓 311 档零架构违规 & 185/185 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v32.0.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "B1A1890D3B4F22BABE28EBF45D0CF4856A533A9210E37DFECA0AF6A907DB2C05",
-      "sizeBytes": 24512098
+      "sha256": "3160F7CA6C8909553293C586320F22BE936573F6FE12B43F3FEACD100440CDD7",
+      "sizeBytes": 24512122
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "2A977AE67AB83D8E4EA9BFB31A53DA1687B90D79E6DAECC53D0A7219FD0F1A32",
-      "sizeBytes": 22434448
+      "sha256": "2AF233802938B8E7224D8BDCF9B4BF5D5DC017AB819B7EF642EBAD096AE47182",
+      "sizeBytes": 22450856
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "F94933D2FAE354FDB51F537F9DC7D0B4B40277686FA78147B9C3AFA1B2076224",
-      "sizeBytes": 26010785
+      "sha256": "0674F75EB1160618A8879DD16F39A871A29FC448CF3C523E766F566B5CB5F34F",
+      "sizeBytes": 26010809
     }
   }
 }
