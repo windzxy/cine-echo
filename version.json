@@ -1,31 +1,31 @@
 {
-  "version": "73.0.0",
-  "buildNumber": 149,
+  "version": "74.0.0",
+  "buildNumber": 150,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho 73.0（Echo Studio LXXIII · 影院 39 工坊可搜索工具箱、今日任务清单导出、每日金句词数徽标与精学模式导览）：连续第 48 版纯 App 精雕",
+  "title": "CineEcho 74.0（Echo Studio LXXIV · 本机 SRT 试听校验、通勤电台实时语速与播单导出、详情连播开场 3 句与跟读计次徽标）：连续第 49 版纯 App 精雕",
   "notes": [
-    "【影院工坊 39 工具箱 Pro 升级】全新模块化弹窗 `StudioToolboxGridSheet`，支持即时关键词与快捷键字母搜索、实时命中计数与清脆触觉回馈，至此全 App 四大工具中心（首页 21 / 我的 23 / 词库 28 / 影院 39）全面统一极速搜索。",
-    "【今日三片任务进度条 Pro 升级】顶栏新增一键「复制今日三片任务清单（Markdown）」按钮；长按任意三片任务胶囊可即刻试听该片开场原声对白并触发细腻触觉。",
-    "【每日影院金句卡 Pro 升级】CEFR 分级旁新增实时英文词数徽标（`X 词`），收藏与朗读按钮全线补齐触觉点击反馈。",
-    "【精学三轨模式导览 Pro 升级】在「听·精解 / 说·跟读 / 写·听写」下方新增一行轻量微教练提示条，清晰提示每轨最佳操作动作。",
-    "【全套 73.0 影院工坊与任务核心引擎】新增 `filterStudioToolboxEntries`、`buildDailyMissionChecklistMarkdown`、`computeDailyQuoteWordCountTag`、`computeStudioModeHint`。",
-    "【全仓 398 档零架构违规 & 352/352 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v73.0.0 全链路 Range 206 核验通过。"
+    "【本机剧集 / SRT 导入 Pro 升级】解析预览区新增双语完整度徽标（`双语完整 (100%)` / `部分中译` / `纯英文对白`）与一键「试听首句」发音校验，导入前即可先验听感，全按钮补齐触觉回馈。",
+    "【通勤磨耳电台 Pro 升级】黑胶电台卡新增当前句实时语速徽标（`X WPM`），顶栏新增一键「复制本次通勤播放单（Markdown）」，模式/单句/随机/定时/播控全线补齐清脆触觉。",
+    "【剧院详情预览面板 Pro 升级】开场对白试听卡新增一键「连播开场 3 句」原声串听，收藏、Watchish 联动、SRT 复制与进入影院全面补齐分层触觉反馈。",
+    "【影子跟读实验室 Pro 升级】新增本轮录制遍数激励徽标（`本轮已录 X 遍` → `本轮精录 X 遍 · 语感拉满`），切句、原声示范、0.75x 慢读、回声播放、A/B 对比与直接打卡全线补齐触觉回馈。",
+    "【全套 74.0 影音导入、通勤电台与跟读计次核心引擎】新增 `computeSrtCompletenessLabel`、`estimateCommuteLineWpm`、`buildCommutePlaylistMarkdown`、`computeShadowingSessionTakesBadge`。",
+    "【全仓 400 档里程碑零架构违规 & 356/356 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v74.0.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "F5CD39D93267D79088180A494A593A71282C222B8BE65C609BAE8209776CF443",
+      "sha256": "2D9956C55401D00A72F2871312DBE9AD4A657AF74F4AF8C934B83E36B91C25AF",
       "sizeBytes": 25431470
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "4492A3FFBC88C2DBCEA40F3D093B83499B2349153D99CE14CFC3ADF0777E8139",
-      "sizeBytes": 23435744
+      "sha256": "11937FCE3DBDEC1A04BA8C0D304A27AA8943AB4D15EB5B6F0366D312D5C47B4E",
+      "sizeBytes": 23452128
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "A8AAA0C013F572956AD39EF5D6DD98B37C9EB4156E2357AC6A1C8139756FDAB9",
-      "sizeBytes": 26864621
+      "sha256": "45556FD668FB5F4AAA54374EEABB53D578DC643A935464959EDD2E42CFA4DA46",
+      "sizeBytes": 26864625
     }
   }
 }
