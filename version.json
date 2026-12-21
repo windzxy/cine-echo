@@ -1,30 +1,30 @@
 {
-  "version": "68.0.0",
-  "buildNumber": 144,
+  "version": "69.0.0",
+  "buildNumber": 145,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho 68.0（Echo Studio LXVIII · 字幕台单句 WPM 与 0.78x 慢听、语料 28 词典秒搜、网络测速战报与云同步资产护航）：连续第 43 版纯 App 精雕",
+  "title": "CineEcho 69.0（Echo Studio LXIX · 盲听词数框架与 0.78x 慢耳、听写连击大师与朗读已写、台词覆盖率条与词单连播电台）：连续第 44 版纯 App 精雕",
   "notes": [
-    "【零截断电影级字幕台 Pro 升级】角色名旁新增实时单句 WPM 语速胶囊（>=155 WPM 自动点亮琥珀金 `⚡WPM` 警示），底部操作带优雅拆出独立组件并新增一键「0.78x 慢听」直达胶囊。",
-    "【语料百宝箱（28 座专业词典宫格）Pro 升级】新增顶栏实时关键词检索框与动态命中计数，输入「外交 / 雅思 / 习语 / Anki / 介词」即可一秒锁定目标词典并附触觉点击。",
-    "【网络加速测速卡 Pro 升级】测速结果顶栏新增一键「复制测速诊断报告（Markdown）」快捷入口，节点切换、开始测速与一键套用全线补齐清脆触觉回馈。",
-    "【可选云端同步卡 Pro 升级】新增「本机资产护航条」，实时展示已沉淀的跟读、金句与自建词卡数量及离线守护状态，保障 100% 离线优先体验。",
-    "【全套 68.0 字幕台与语料中枢核心引擎】新增 `filterLexiconToolboxEntries`、`computeSubtitleDockWpmBadge`、`buildMirrorProbeSummaryReport`、`buildCloudSyncReadinessTip`。",
-    "【全仓 387 档零架构违规 & 332/332 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v68.0.0 全链路 Range 206 核验通过。"
+    "【盲听模式底部栏 Pro 升级】零剧透新增本句词数框架徽标（如 `8 词`）与一键「0.78x」慢速回放胶囊，并切换为自适应换行排版，窄屏零挤压。",
+    "【精听听写工坊 Pro 升级】连对徽标升级为三阶连击大师体系（`🔥 2连对 → ⚡ 5连击暴走 → 🏆 10连全胜大师`），输入框旁新增一键「朗读我当前写下的句子」听觉核对键。",
+    "【逐句台词精解面板 Pro 升级】顶栏下方新增实时双维掌握度进度条（`跟读 X/Y · 听写 Z/Y · 掌握 N%`），切句与慢听全线补齐清脆触觉点击反馈。",
+    "【语料中心「全部表达」Pro 升级】新增一键「连播词单」顺序磨耳电台（自动连播当前筛选的前 12 条地道表达并翡翠绿高亮当前在播词卡，随时可停）。",
+    "【全套 69.0 盲听与精听流核心引擎】新增 `computeBlindWordCountHint`、`computeDictationStreakBadge`、`computeScriptCoverageBadge`、`buildExpressionBankRadioQueue`。",
+    "【全仓 389 档零架构违规 & 336/336 自动化测试全绿】三架构正式签名双端发布与不可变标签 v69.0.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "3802550D0063C472DE3CF96AC969A09DFB59F8EDAD4F19CFE725B9A00695D2C0",
-      "sizeBytes": 25365938
+      "sha256": "E509EBEBDC37948562634C4D4F5D3E626445C664F6367B83540F25E5F699DA19",
+      "sizeBytes": 25365934
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "84BFA93C38142379B145A49607611A9F81C7BD7850C24AE5196E2A397F410A72",
+      "sha256": "09D7E249E838CD572E5386006914C5F53F60567931007C1AD5679B627BC46B65",
       "sizeBytes": 23402976
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "D9E3E130297BCCE3EC80DFDEEFFC45BF341C54FA0C6BA3B6D0B9E88409D8FCD6",
+      "sha256": "B6EE9A1618E0B3F0C098333B648292446D4F0C958F36CC8BB5EA8AA87D9F2559",
       "sizeBytes": 26864621
     }
   }
