@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "updatedAt": "2026-12-21",
   "clips": [
     {
@@ -9540,6 +9540,889 @@
       "watchishMediaId": "VOD-dea25a4006e7a3",
       "watchishStartSec": 390,
       "watchishTitle": "塔尔萨之王第四季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_marshals_s2",
+      "imitationPrompt": {
+        "pattern": "My father would never authorize threatening anyone, let alone Tate.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "My father would never authorize threatening anyone, let alone Tate."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "My father would never authorize threatening anyone, let alone Tate.",
+          "id": "ws_2026_marshals_s2_l1",
+          "zh": "我父亲绝不会授权任何人去威胁别人，更不用说泰特了。",
+          "endMs": 7890,
+          "startMs": 3890,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "threatening"
+        },
+        {
+          "en": "No one's gonna hurt the boy.",
+          "id": "ws_2026_marshals_s2_l2",
+          "zh": "没有人会伤害这个男孩。",
+          "endMs": 9890,
+          "startMs": 7890,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "one's"
+        },
+        {
+          "en": "Though fishing accidents have been known to happen.",
+          "id": "ws_2026_marshals_s2_l3",
+          "zh": "不过，据了解，曾发生过捕鱼事故。",
+          "endMs": 15650,
+          "startMs": 9890,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "accidents"
+        },
+        {
+          "en": "Tom wins.",
+          "id": "ws_2026_marshals_s2_l4",
+          "zh": "Tom赢了。",
+          "endMs": 17650,
+          "startMs": 15650,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "wins"
+        },
+        {
+          "en": "He's cancerous, just give me my son back.",
+          "id": "ws_2026_marshals_s2_l5",
+          "zh": "他得了癌症，把我的儿子还给我吧。",
+          "endMs": 19650,
+          "startMs": 17650,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "cancerous"
+        },
+        {
+          "en": "Sign and it's done.",
+          "id": "ws_2026_marshals_s2_l6",
+          "zh": "事就成了",
+          "endMs": 24110,
+          "startMs": 19650,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Sign"
+        },
+        {
+          "en": "Two conditions.",
+          "id": "ws_2026_marshals_s2_l7",
+          "zh": "有两个条件。",
+          "endMs": 26940,
+          "startMs": 24110,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "conditions"
+        },
+        {
+          "en": "I need to see the Tate's okay.",
+          "id": "ws_2026_marshals_s2_l8",
+          "zh": "我得看看泰特没事。",
+          "endMs": 31250,
+          "startMs": 26940,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Tate's"
+        },
+        {
+          "en": "Fine.",
+          "id": "ws_2026_marshals_s2_l9",
+          "zh": "好吧。",
+          "endMs": 32250,
+          "startMs": 31250,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Fine"
+        },
+        {
+          "en": "The other.",
+          "id": "ws_2026_marshals_s2_l10",
+          "zh": "一样的。",
+          "endMs": 34250,
+          "startMs": 32250,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "other"
+        },
+        {
+          "en": "Get these guns.",
+          "id": "ws_2026_marshals_s2_l11",
+          "zh": "拿上这些枪。",
+          "endMs": 35250,
+          "startMs": 34250,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "these"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 2830406,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_marshals_s2.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_marshals_s2.mp4",
+      "sceneTitle": "2026 美国西部警探剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国西部法警动作剧第 2 季 11 句低沉干脆交锋，感受地道美式南部与西部语调（let alone / gonna）。",
+      "titleEn": "Marshals Season 2 (2026)",
+      "titleZh": "法警小队 第二季 · 2026 西部硬派对峙",
+      "vocabCards": [
+        {
+          "id": "ws_2026_marshals_s2_v1",
+          "ipa": "/father/",
+          "pos": "高频词",
+          "term": "father",
+          "clipId": "ws_2026_marshals_s2",
+          "exampleEn": "My father would never authorize threatening anyone, let alone Tate.",
+          "exampleZh": "我父亲绝不会授权任何人去威胁别人，更不用说泰特了。",
+          "meaningZh": "父亲",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_marshals_s2_v2",
+          "ipa": "/authorize/",
+          "pos": "高频词",
+          "term": "authorize",
+          "clipId": "ws_2026_marshals_s2",
+          "exampleEn": "My father would never authorize threatening anyone, let alone Tate.",
+          "exampleZh": "我父亲绝不会授权任何人去威胁别人，更不用说泰特了。",
+          "meaningZh": "授权",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_marshals_s2_v3",
+          "ipa": "/threatening/",
+          "pos": "高频词",
+          "term": "threatening",
+          "clipId": "ws_2026_marshals_s2",
+          "exampleEn": "My father would never authorize threatening anyone, let alone Tate.",
+          "exampleZh": "我父亲绝不会授权任何人去威胁别人，更不用说泰特了。",
+          "meaningZh": "adj.威吓",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_marshals_s2_v4",
+          "ipa": "/anyone/",
+          "pos": "高频词",
+          "term": "anyone",
+          "clipId": "ws_2026_marshals_s2",
+          "exampleEn": "My father would never authorize threatening anyone, let alone Tate.",
+          "exampleZh": "我父亲绝不会授权任何人去威胁别人，更不用说泰特了。",
+          "meaningZh": "任何人 任何人 [ren4 he2 ren2]",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-83469c014b8521",
+      "watchishStartSec": 400,
+      "watchishTitle": "法警小队第二季"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026纪录片",
+      "durationLabel": "00:36",
+      "id": "ws_2026_anti_aging_doc",
+      "imitationPrompt": {
+        "pattern": "Conception water? I don't know. No, not this be a process.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Conception water? I don't know. No, not this be a process."
+      },
+      "level": "c1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Conception water? I don't know. No, not this be a process.",
+          "id": "ws_2026_anti_aging_doc_l1",
+          "zh": "受孕水？我不知道。不，这不是一个过程。",
+          "endMs": 3200,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Conception"
+        },
+        {
+          "en": "I like that they're giving that out. I did too. It was in the brochure. It was in those bags.",
+          "id": "ws_2026_anti_aging_doc_l2",
+          "zh": "我喜欢他们提供这个。我也是。这在宣传册里有写。它就在那些袋子里。",
+          "endMs": 9840,
+          "startMs": 5200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "brochure"
+        },
+        {
+          "en": "Yeah, in the bags registration. Right, right. So, uh, so I missed Suzanne Summers.",
+          "id": "ws_2026_anti_aging_doc_l3",
+          "zh": "是的，在行李登记处。对，对。所以，呃，我错过了Suzanne Summers。",
+          "endMs": 15600,
+          "startMs": 9840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "registration"
+        },
+        {
+          "en": "You did. I did. She missed a really good presentation. Chews the best.",
+          "id": "ws_2026_anti_aging_doc_l4",
+          "zh": "你做到了。我也做到了。她错过了一场非常精彩的演讲。Chews是最好的。",
+          "endMs": 19200,
+          "startMs": 15600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "presentation"
+        },
+        {
+          "en": "But I've seen her before. If everyone's connected to the cloud, does that mean we lose our",
+          "id": "ws_2026_anti_aging_doc_l5",
+          "zh": "但我以前见过她。如果每个人都连接到云端，这意味着我们会失去我们的",
+          "endMs": 27330,
+          "startMs": 20080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "everyone's"
+        },
+        {
+          "en": "individuality? I don't know. I think it",
+          "id": "ws_2026_anti_aging_doc_l6",
+          "zh": "个性？我不知道。我觉得",
+          "endMs": 33310,
+          "startMs": 27330,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "individuality"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 5686293,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_anti_aging_doc.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_anti_aging_doc.mp4",
+      "sceneTitle": "2026 美国前沿科技纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国前沿生命科学纪录片，棕榈庭院真实自然闲谈，磨炼真实美式访谈打断与附和节奏。",
+      "titleEn": "Revolution Against Aging (2026 Doc)",
+      "titleZh": "对抗死亡的革命 · 2026 硅谷长寿峰会实录",
+      "vocabCards": [
+        {
+          "id": "ws_2026_anti_aging_doc_v1",
+          "ipa": "/conception/",
+          "pos": "高频词",
+          "term": "Conception",
+          "clipId": "ws_2026_anti_aging_doc",
+          "exampleEn": "Conception water? I don't know. No, not this be a process.",
+          "exampleZh": "受孕水？我不知道。不，这不是一个过程。",
+          "meaningZh": "设想",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_anti_aging_doc_v2",
+          "ipa": "/water/",
+          "pos": "高频词",
+          "term": "water",
+          "clipId": "ws_2026_anti_aging_doc",
+          "exampleEn": "Conception water? I don't know. No, not this be a process.",
+          "exampleZh": "受孕水？我不知道。不，这不是一个过程。",
+          "meaningZh": "水",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_anti_aging_doc_v3",
+          "ipa": "/process/",
+          "pos": "高频词",
+          "term": "process",
+          "clipId": "ws_2026_anti_aging_doc",
+          "exampleEn": "Conception water? I don't know. No, not this be a process.",
+          "exampleZh": "受孕水？我不知道。不，这不是一个过程。",
+          "meaningZh": "过程",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_anti_aging_doc_v4",
+          "ipa": "/giving/",
+          "pos": "高频词",
+          "term": "giving",
+          "clipId": "ws_2026_anti_aging_doc",
+          "exampleEn": "I like that they're giving that out. I did too. It was in the brochure. It was in those bags.",
+          "exampleZh": "我喜欢他们提供这个。我也是。这在宣传册里有写。它就在那些袋子里。",
+          "meaningZh": "n.给予物",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-e79ceb68c94f4e",
+      "watchishStartSec": 400,
+      "watchishTitle": "对抗死亡的革命"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_white_dragon_legend",
+      "imitationPrompt": {
+        "pattern": "And yet, stories abound on the internet,",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "And yet, stories abound on the internet,"
+      },
+      "level": "c1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "And yet, stories abound on the internet,",
+          "id": "ws_2026_white_dragon_legend_l1",
+          "zh": "然而，互联网上充斥着各种故事，",
+          "endMs": 4010,
+          "startMs": 210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "internet"
+        },
+        {
+          "en": "alleging that he was not the only person there that day,",
+          "id": "ws_2026_white_dragon_legend_l2",
+          "zh": "他声称那天不止他一个人在那里，",
+          "endMs": 7650,
+          "startMs": 4010,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "alleging"
+        },
+        {
+          "en": "that in fact, there was another assailant on dark day.",
+          "id": "ws_2026_white_dragon_legend_l3",
+          "zh": "事实上，在黑暗的日子里还有另一个袭击者。",
+          "endMs": 10210,
+          "startMs": 7650,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "assailant"
+        },
+        {
+          "en": "And perhaps Eric Reid is simply a victim",
+          "id": "ws_2026_white_dragon_legend_l4",
+          "zh": "也许埃里克·里德只是一个受害者",
+          "endMs": 13050,
+          "startMs": 10210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "perhaps"
+        },
+        {
+          "en": "rather than a villain.",
+          "id": "ws_2026_white_dragon_legend_l5",
+          "zh": "而不是一个坏人。",
+          "endMs": 14090,
+          "startMs": 13050,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "villain"
+        },
+        {
+          "en": "Eric Reid is not a victim.",
+          "id": "ws_2026_white_dragon_legend_l6",
+          "zh": "埃里克·里德不是受害者。",
+          "endMs": 15690,
+          "startMs": 14090,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "victim"
+        },
+        {
+          "en": "He is a mass murderer, and he has caused",
+          "id": "ws_2026_white_dragon_legend_l7",
+          "zh": "他是个大屠杀犯，他造成了",
+          "endMs": 17370,
+          "startMs": 15690,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "murderer"
+        },
+        {
+          "en": "the city immense pain.",
+          "id": "ws_2026_white_dragon_legend_l8",
+          "zh": "这座城市承受着巨大的痛苦。",
+          "endMs": 18650,
+          "startMs": 17370,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "immense"
+        },
+        {
+          "en": "Without a doubt, an internet conspiracy theories",
+          "id": "ws_2026_white_dragon_legend_l9",
+          "zh": "毫无疑问，这是一种互联网阴谋论。",
+          "endMs": 20890,
+          "startMs": 18650,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "conspiracy"
+        },
+        {
+          "en": "lacks effect.",
+          "id": "ws_2026_white_dragon_legend_l10",
+          "zh": "效果不佳。",
+          "endMs": 21790,
+          "startMs": 20890,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "effect"
+        },
+        {
+          "en": "He is, of course, out of the more risks that we all are in.",
+          "id": "ws_2026_white_dragon_legend_l11",
+          "zh": "当然，他不受我们所有人面临的更多风险的影响。",
+          "endMs": 24450,
+          "startMs": 21730,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "course"
+        },
+        {
+          "en": "We have to bring him in.",
+          "id": "ws_2026_white_dragon_legend_l12",
+          "zh": "我们得把他带进来。",
+          "endMs": 25570,
+          "startMs": 24450,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "bring"
+        },
+        {
+          "en": "Do you hear me, Eric Reid?",
+          "id": "ws_2026_white_dragon_legend_l13",
+          "zh": "你听见了吗，埃里克·里德？",
+          "endMs": 26850,
+          "startMs": 25570,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hear"
+        },
+        {
+          "en": "You will pay for the crimes that you did,",
+          "id": "ws_2026_white_dragon_legend_l14",
+          "zh": "你将为自己所犯的罪行付出代价，",
+          "endMs": 28370,
+          "startMs": 26850,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "crimes"
+        },
+        {
+          "en": "and you will burn.",
+          "id": "ws_2026_white_dragon_legend_l15",
+          "zh": "你就会被烧死。",
+          "endMs": 29270,
+          "startMs": 28370,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "will"
+        },
+        {
+          "en": "Look, we will find him, and we will bring him to justice for him.",
+          "id": "ws_2026_white_dragon_legend_l16",
+          "zh": "听着，我们会找到他，我们会让他绳之以法。",
+          "endMs": 31810,
+          "startMs": 29210,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "justice"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 2490135,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_white_dragon_legend.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_white_dragon_legend.mp4",
+      "sceneTitle": "2026 美国悬疑动作电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国口碑新作 16 句清晰新闻调查旁白与高级长难句（stories abound / alleging that），C1 精听佳品！",
+      "titleEn": "Legend of the White Dragon (2026)",
+      "titleZh": "白龙传说 · 2026 调查记者悬疑独白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_white_dragon_legend_v1",
+          "ipa": "/stories/",
+          "pos": "高频词",
+          "term": "stories",
+          "clipId": "ws_2026_white_dragon_legend",
+          "exampleEn": "And yet, stories abound on the internet,",
+          "exampleZh": "然而，互联网上充斥着各种故事，",
+          "meaningZh": "故事",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_white_dragon_legend_v2",
+          "ipa": "/abound/",
+          "pos": "高频词",
+          "term": "abound",
+          "clipId": "ws_2026_white_dragon_legend",
+          "exampleEn": "And yet, stories abound on the internet,",
+          "exampleZh": "然而，互联网上充斥着各种故事，",
+          "meaningZh": "到处都是",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_white_dragon_legend_v3",
+          "ipa": "/internet/",
+          "pos": "高频词",
+          "term": "internet",
+          "clipId": "ws_2026_white_dragon_legend",
+          "exampleEn": "And yet, stories abound on the internet,",
+          "exampleZh": "然而，互联网上充斥着各种故事，",
+          "meaningZh": "互联网",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_white_dragon_legend_v4",
+          "ipa": "/alleging/",
+          "pos": "高频词",
+          "term": "alleging",
+          "clipId": "ws_2026_white_dragon_legend",
+          "exampleEn": "alleging that he was not the only person there that day,",
+          "exampleZh": "他声称那天不止他一个人在那里，",
+          "meaningZh": "声称",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-6489f117e5c72a",
+      "watchishStartSec": 400,
+      "watchishTitle": "白龙传说"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_pumpkin_regatta",
+      "imitationPrompt": {
+        "pattern": "So, all right, I'll see you later.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "So, all right, I'll see you later."
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "So, all right, I'll see you later.",
+          "id": "ws_2026_pumpkin_regatta_l1",
+          "zh": "好吧，回头见。",
+          "endMs": 5300,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "Don't work too hard.",
+          "id": "ws_2026_pumpkin_regatta_l2",
+          "zh": "别太辛苦了。",
+          "endMs": 6300,
+          "startMs": 5300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Don't"
+        },
+        {
+          "en": "Yeah, bar.",
+          "id": "ws_2026_pumpkin_regatta_l3",
+          "zh": "对，酒吧。",
+          "endMs": 7940,
+          "startMs": 6300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "At least somebody's working.",
+          "id": "ws_2026_pumpkin_regatta_l4",
+          "zh": "至少有人在工作。",
+          "endMs": 9500,
+          "startMs": 7940,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "somebody's"
+        },
+        {
+          "en": "Hello, lady.",
+          "id": "ws_2026_pumpkin_regatta_l5",
+          "zh": "您好，女士。",
+          "endMs": 16300,
+          "startMs": 9500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Hello"
+        },
+        {
+          "en": "I found.",
+          "id": "ws_2026_pumpkin_regatta_l6",
+          "zh": "就是我发现",
+          "endMs": 18300,
+          "startMs": 16300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "found"
+        },
+        {
+          "en": "So what's on the menu tonight?",
+          "id": "ws_2026_pumpkin_regatta_l7",
+          "zh": "那么，今晚的菜单上有什么？",
+          "endMs": 20300,
+          "startMs": 18300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "tonight"
+        },
+        {
+          "en": "Apple.",
+          "id": "ws_2026_pumpkin_regatta_l8",
+          "zh": "苹果",
+          "endMs": 21200,
+          "startMs": 20300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Apple"
+        },
+        {
+          "en": "The bar's also got the can.",
+          "id": "ws_2026_pumpkin_regatta_l9",
+          "zh": "酒吧里也有罐装啤酒。",
+          "endMs": 22300,
+          "startMs": 20900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "bar's"
+        },
+        {
+          "en": "Whatever floats your bow.",
+          "id": "ws_2026_pumpkin_regatta_l10",
+          "zh": "随你喜欢。",
+          "endMs": 23780,
+          "startMs": 22300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Whatever"
+        },
+        {
+          "en": "Yeah, pumpkin boat.",
+          "id": "ws_2026_pumpkin_regatta_l11",
+          "zh": "对，南瓜船。",
+          "endMs": 25300,
+          "startMs": 23780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "pumpkin"
+        },
+        {
+          "en": "Oh, nice.",
+          "id": "ws_2026_pumpkin_regatta_l12",
+          "zh": "哦，太好了。",
+          "endMs": 26820,
+          "startMs": 25300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "nice"
+        },
+        {
+          "en": "Apple sounds perfect.",
+          "id": "ws_2026_pumpkin_regatta_l13",
+          "zh": "苹果听起来很棒。",
+          "endMs": 28500,
+          "startMs": 26820,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "perfect"
+        },
+        {
+          "en": "And I'm sorry, but it doesn't look like there's going",
+          "id": "ws_2026_pumpkin_regatta_l14",
+          "zh": "很抱歉，但看起来",
+          "endMs": 30300,
+          "startMs": 28500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "doesn't"
+        },
+        {
+          "en": "to be any pumpkin boats in the near future.",
+          "id": "ws_2026_pumpkin_regatta_l15",
+          "zh": "在不久的将来，会有南瓜船。",
+          "endMs": 32299,
+          "startMs": 30300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "pumpkin"
+        },
+        {
+          "en": "Oh, your dad didn't bud.",
+          "id": "ws_2026_pumpkin_regatta_l16",
+          "zh": "哦，你爸爸没动摇。",
+          "endMs": 33500,
+          "startMs": 32299,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "didn't"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 4118343,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_pumpkin_regatta.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_pumpkin_regatta.mp4",
+      "sceneTitle": "2026 美国浪漫喜剧电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 温暖秋日浪漫轻喜剧 16 句高频地道日常寒暄与幽默调侃，A2–B1 日常英语磨耳绝佳素材！",
+      "titleEn": "Love at the Pumpkin Regatta (2026)",
+      "titleZh": "南瓜赛舟会之恋 · 2026 秋日小镇浪漫喜剧",
+      "vocabCards": [
+        {
+          "id": "ws_2026_pumpkin_regatta_v1",
+          "ipa": "/later/",
+          "pos": "高频词",
+          "term": "later",
+          "clipId": "ws_2026_pumpkin_regatta",
+          "exampleEn": "So, all right, I'll see you later.",
+          "exampleZh": "好吧，回头见。",
+          "meaningZh": "以后",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_pumpkin_regatta_v2",
+          "ipa": "/least/",
+          "pos": "高频词",
+          "term": "least",
+          "clipId": "ws_2026_pumpkin_regatta",
+          "exampleEn": "At least somebody's working.",
+          "exampleZh": "至少有人在工作。",
+          "meaningZh": "adj.最少",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_pumpkin_regatta_v3",
+          "ipa": "/somebody/",
+          "pos": "高频词",
+          "term": "somebody",
+          "clipId": "ws_2026_pumpkin_regatta",
+          "exampleEn": "At least somebody's working.",
+          "exampleZh": "至少有人在工作。",
+          "meaningZh": "人",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_pumpkin_regatta_v4",
+          "ipa": "/working/",
+          "pos": "高频词",
+          "term": "working",
+          "clipId": "ws_2026_pumpkin_regatta",
+          "exampleEn": "At least somebody's working.",
+          "exampleZh": "至少有人在工作。",
+          "meaningZh": "工作中",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-30af357e01a2ca",
+      "watchishStartSec": 400,
+      "watchishTitle": "南瓜赛舟会之恋"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026英剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_jack_wright_s2",
+      "imitationPrompt": {
+        "pattern": "That's why she got so much money.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "That's why she got so much money."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "That's why she got so much money.",
+          "id": "ws_2026_jack_wright_s2_l1",
+          "zh": "这就是她为什么有这么多钱的原因。",
+          "endMs": 2000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "I'm having him about what?",
+          "id": "ws_2026_jack_wright_s2_l2",
+          "zh": "我让他来做什么？",
+          "endMs": 5660,
+          "startMs": 2000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "having"
+        },
+        {
+          "en": "Black maning him about what?",
+          "id": "ws_2026_jack_wright_s2_l3",
+          "zh": "黑人警告他什么？",
+          "endMs": 12560,
+          "startMs": 5660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "maning"
+        },
+        {
+          "en": "Kyle said that Emma had made some allegations about me dad.",
+          "id": "ws_2026_jack_wright_s2_l4",
+          "zh": "凯尔说，艾玛对我爸爸提出了一些指控。",
+          "endMs": 22190,
+          "startMs": 12560,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "allegations"
+        },
+        {
+          "en": "Some historic allegations.",
+          "id": "ws_2026_jack_wright_s2_l5",
+          "zh": "一些历史指控。",
+          "endMs": 24190,
+          "startMs": 22190,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "allegations"
+        },
+        {
+          "en": "Well I'd say this Kyle, he's a snidey little post.",
+          "id": "ws_2026_jack_wright_s2_l6",
+          "zh": "我想说的是，Kyle是个尖酸刻薄的小人。",
+          "endMs": 29890,
+          "startMs": 24190,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "snidey"
+        },
+        {
+          "en": "What allegations?",
+          "id": "ws_2026_jack_wright_s2_l7",
+          "zh": "什么指控？",
+          "endMs": 31890,
+          "startMs": 29890,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "allegations"
+        },
+        {
+          "en": "What allegations?",
+          "id": "ws_2026_jack_wright_s2_l8",
+          "zh": "什么指控？",
+          "endMs": 33890,
+          "startMs": 31890,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "allegations"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 2028842,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_jack_wright_s2.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_jack_wright_s2.mp4",
+      "sceneTitle": "2026 英国高口碑悬疑剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 英国热播家族遗产悬疑剧第 2 季 8 句纯正伦敦英音审讯独白，深度拓展英式多口音听力版图。",
+      "titleEn": "I, Jack Wright Season 2 (2026 UK)",
+      "titleZh": "杰克·赖特的遗嘱 S2 · 2026 英伦家族悬疑",
+      "vocabCards": [
+        {
+          "id": "ws_2026_jack_wright_s2_v1",
+          "ipa": "/money/",
+          "pos": "高频词",
+          "term": "money",
+          "clipId": "ws_2026_jack_wright_s2",
+          "exampleEn": "That's why she got so much money.",
+          "exampleZh": "这就是她为什么有这么多钱的原因。",
+          "meaningZh": "钱",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_jack_wright_s2_v2",
+          "ipa": "/having/",
+          "pos": "高频词",
+          "term": "having",
+          "clipId": "ws_2026_jack_wright_s2",
+          "exampleEn": "I'm having him about what?",
+          "exampleZh": "我让他来做什么？",
+          "meaningZh": "存在",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_jack_wright_s2_v3",
+          "ipa": "/black/",
+          "pos": "高频词",
+          "term": "Black",
+          "clipId": "ws_2026_jack_wright_s2",
+          "exampleEn": "Black maning him about what?",
+          "exampleZh": "黑人警告他什么？",
+          "meaningZh": "黑色",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_jack_wright_s2_v4",
+          "ipa": "/maning/",
+          "pos": "高频词",
+          "term": "maning",
+          "clipId": "ws_2026_jack_wright_s2",
+          "exampleEn": "Black maning him about what?",
+          "exampleZh": "黑人警告他什么？",
+          "meaningZh": "管理",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-81938af72467d2",
+      "watchishStartSec": 400,
+      "watchishTitle": "杰克·赖特的遗嘱第二季"
     }
   ]
 }
