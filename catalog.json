@@ -1,6 +1,6 @@
 {
-  "version": 31,
-  "updatedAt": "2026-12-17",
+  "version": 32,
+  "updatedAt": "2026-12-21",
   "clips": [
     {
       "category": "kidsFamily",
@@ -8893,6 +8893,653 @@
       "watchishMediaId": "VOD-5bfafb5814eb04",
       "watchishStartSec": 380,
       "watchishTitle": "长发职场男"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_reggie_dinkins_s2",
+      "imitationPrompt": {
+        "pattern": "Mm-hmm.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Mm-hmm."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Mm-hmm.",
+          "id": "ws_2026_reggie_dinkins_s2_l1",
+          "zh": "嗯咳咳",
+          "endMs": 2750,
+          "startMs": 1550,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hmm"
+        },
+        {
+          "en": "Go eat caramelo.",
+          "id": "ws_2026_reggie_dinkins_s2_l2",
+          "zh": "去吃焦糖吧。",
+          "endMs": 4350,
+          "startMs": 2750,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "caramelo"
+        },
+        {
+          "en": "I don't know.",
+          "id": "ws_2026_reggie_dinkins_s2_l3",
+          "zh": "不知道呀。",
+          "endMs": 5350,
+          "startMs": 4350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "Quick talking head.",
+          "id": "ws_2026_reggie_dinkins_s2_l4",
+          "zh": "快速的谈话式视频。",
+          "endMs": 10880,
+          "startMs": 5350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "talking"
+        },
+        {
+          "en": "I think Carmelo may have his self-evilleau year, yeah.",
+          "id": "ws_2026_reggie_dinkins_s2_l5",
+          "zh": "我觉得卡梅罗可能正在经历他的自我反思之年，是的。",
+          "endMs": 14040,
+          "startMs": 10880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "evilleau"
+        },
+        {
+          "en": "A secret girlfriend.",
+          "id": "ws_2026_reggie_dinkins_s2_l6",
+          "zh": "一个秘密的女朋友。",
+          "endMs": 15080,
+          "startMs": 14040,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "girlfriend"
+        },
+        {
+          "en": "Oh, wow, right.",
+          "id": "ws_2026_reggie_dinkins_s2_l7",
+          "zh": "哦，哇，对。",
+          "endMs": 16880,
+          "startMs": 15080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "The family spotify is like all Kaylani now.",
+          "id": "ws_2026_reggie_dinkins_s2_l8",
+          "zh": "现在，全家人都像Kaylani一样喜欢用Spotify。",
+          "endMs": 20520,
+          "startMs": 16880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "spotify"
+        },
+        {
+          "en": "Air supply.",
+          "id": "ws_2026_reggie_dinkins_s2_l9",
+          "zh": "送风",
+          "endMs": 21420,
+          "startMs": 20520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "supply"
+        },
+        {
+          "en": "Oh, thank you.",
+          "id": "ws_2026_reggie_dinkins_s2_l10",
+          "zh": "哦 , 謝謝你們 .",
+          "endMs": 22220,
+          "startMs": 21320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "thank"
+        },
+        {
+          "en": "And based on the laundry, Carmelo started watching his ass.",
+          "id": "ws_2026_reggie_dinkins_s2_l11",
+          "zh": "根据洗衣房的监控录像，卡梅洛开始留意他的行踪。",
+          "endMs": 25360,
+          "startMs": 22080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "watching"
+        },
+        {
+          "en": "And so nobody in the family knows who this girl is?",
+          "id": "ws_2026_reggie_dinkins_s2_l12",
+          "zh": "所以家里没人知道这个女孩是谁？",
+          "endMs": 28360,
+          "startMs": 25360,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "nobody"
+        },
+        {
+          "en": "If I don't know, you know they don't.",
+          "id": "ws_2026_reggie_dinkins_s2_l13",
+          "zh": "如果我不知道，那他们肯定也不知道。",
+          "endMs": 30600,
+          "startMs": 28360,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "But I'm not going to cry, because I'm a cool step up.",
+          "id": "ws_2026_reggie_dinkins_s2_l14",
+          "zh": "但我不会哭，因为我是一个很酷的升级版。",
+          "endMs": 34840,
+          "startMs": 30600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "because"
+        },
+        {
+          "en": "Like, sure.",
+          "id": "ws_2026_reggie_dinkins_s2_l15",
+          "zh": "当然可以。",
+          "endMs": 36040,
+          "startMs": 34840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Like"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 3788363,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_reggie_dinkins_s2.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_reggie_dinkins_s2.mp4",
+      "sceneTitle": "2026 NBC 热门美式喜剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 NBC 爆笑伪纪录片喜剧第 2 季 15 句高密自然吐槽与访谈口语，畅快训练美式快节奏盲听反应。",
+      "titleEn": "The Fall and Rise of Reggie Dinkins S2 (2026)",
+      "titleZh": "雷吉·丁金斯的兴衰 S2 · 2026 爆笑伪纪录片",
+      "vocabCards": [
+        {
+          "id": "ws_2026_reggie_dinkins_s2_v1",
+          "ipa": "/caramelo/",
+          "pos": "高频词",
+          "term": "caramelo",
+          "clipId": "ws_2026_reggie_dinkins_s2",
+          "exampleEn": "Go eat caramelo.",
+          "exampleZh": "去吃焦糖吧。",
+          "meaningZh": "焦糖色",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_reggie_dinkins_s2_v2",
+          "ipa": "/quick/",
+          "pos": "高频词",
+          "term": "Quick",
+          "clipId": "ws_2026_reggie_dinkins_s2",
+          "exampleEn": "Quick talking head.",
+          "exampleZh": "快速的谈话式视频。",
+          "meaningZh": "便捷",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_reggie_dinkins_s2_v3",
+          "ipa": "/talking/",
+          "pos": "高频词",
+          "term": "talking",
+          "clipId": "ws_2026_reggie_dinkins_s2",
+          "exampleEn": "Quick talking head.",
+          "exampleZh": "快速的谈话式视频。",
+          "meaningZh": "说话",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_reggie_dinkins_s2_v4",
+          "ipa": "/carmelo/",
+          "pos": "高频词",
+          "term": "Carmelo",
+          "clipId": "ws_2026_reggie_dinkins_s2",
+          "exampleEn": "I think Carmelo may have his self-evilleau year, yeah.",
+          "exampleZh": "我觉得卡梅罗可能正在经历他的自我反思之年，是的。",
+          "meaningZh": "卡梅罗",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-d17851a02b3dea",
+      "watchishStartSec": 390,
+      "watchishTitle": "雷吉·丁金斯的兴衰第二季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_nocturne_s1",
+      "imitationPrompt": {
+        "pattern": "I got my hands okay. It's okay. Hey, hey, hey, it's all right. Hey, this is this is breathing, right?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I got my hands okay. It's okay. Hey, hey, hey, it's all right. Hey, this is this is breathing, right?"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I got my hands okay. It's okay. Hey, hey, hey, it's all right. Hey, this is this is breathing, right?",
+          "id": "ws_2026_nocturne_s1_l1",
+          "zh": "我的手没事。没事的。嘿，嘿，嘿，没事的。嘿，这是呼吸，对吧？",
+          "endMs": 7120,
+          "startMs": 400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "breathing"
+        },
+        {
+          "en": "It's deep breaths",
+          "id": "ws_2026_nocturne_s1_l2",
+          "zh": "这是深呼吸",
+          "endMs": 12340,
+          "startMs": 10340,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "breaths"
+        },
+        {
+          "en": "It's all right",
+          "id": "ws_2026_nocturne_s1_l3",
+          "zh": "没事的",
+          "endMs": 14420,
+          "startMs": 12420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "right"
+        },
+        {
+          "en": "It's gonna hurt you here, man, okay?",
+          "id": "ws_2026_nocturne_s1_l4",
+          "zh": "这会让你痛在这里，伙计，好吗？",
+          "endMs": 16420,
+          "startMs": 14420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "gonna"
+        },
+        {
+          "en": "Promise you, okay?",
+          "id": "ws_2026_nocturne_s1_l5",
+          "zh": "我向你保证，好吗？",
+          "endMs": 19220,
+          "startMs": 17220,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Promise"
+        },
+        {
+          "en": "You can't get them walk",
+          "id": "ws_2026_nocturne_s1_l6",
+          "zh": "你不能让他们走路。",
+          "endMs": 22100,
+          "startMs": 20100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "can't"
+        },
+        {
+          "en": "Yeah, I was walking this way",
+          "id": "ws_2026_nocturne_s1_l7",
+          "zh": "是的，我正朝这边走。",
+          "endMs": 25140,
+          "startMs": 23140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "walking"
+        },
+        {
+          "en": "Oh, it's got that. It's okay. It's okay. It's okay",
+          "id": "ws_2026_nocturne_s1_l8",
+          "zh": "哦，它有那个。没关系。没关系。没关系。",
+          "endMs": 28500,
+          "startMs": 25140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "it's"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 3243413,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_nocturne_s1.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_nocturne_s1.mp4",
+      "sceneTitle": "2026 美国紧张医疗剧情新剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国医疗剧情新作，真实急诊走廊安抚与救援短促对白，体验高情绪张力下的连读与安抚口语。",
+      "titleEn": "Nocturne (2026)",
+      "titleZh": "夜曲 2026 · 急诊走廊紧急救护现场",
+      "vocabCards": [
+        {
+          "id": "ws_2026_nocturne_s1_v1",
+          "ipa": "/hands/",
+          "pos": "高频词",
+          "term": "hands",
+          "clipId": "ws_2026_nocturne_s1",
+          "exampleEn": "I got my hands okay. It's okay. Hey, hey, hey, it's all right. Hey, this is this is breathing, right?",
+          "exampleZh": "我的手没事。没事的。嘿，嘿，嘿，没事的。嘿，这是呼吸，对吧？",
+          "meaningZh": "手",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_nocturne_s1_v2",
+          "ipa": "/breathing/",
+          "pos": "高频词",
+          "term": "breathing",
+          "clipId": "ws_2026_nocturne_s1",
+          "exampleEn": "I got my hands okay. It's okay. Hey, hey, hey, it's all right. Hey, this is this is breathing, right?",
+          "exampleZh": "我的手没事。没事的。嘿，嘿，嘿，没事的。嘿，这是呼吸，对吧？",
+          "meaningZh": "呼吸",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_nocturne_s1_v3",
+          "ipa": "/breaths/",
+          "pos": "高频词",
+          "term": "breaths",
+          "clipId": "ws_2026_nocturne_s1",
+          "exampleEn": "It's deep breaths",
+          "exampleZh": "这是深呼吸",
+          "meaningZh": "呼吸",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_nocturne_s1_v4",
+          "ipa": "/promise/",
+          "pos": "高频词",
+          "term": "Promise",
+          "clipId": "ws_2026_nocturne_s1",
+          "exampleEn": "Promise you, okay?",
+          "exampleZh": "我向你保证，好吗？",
+          "meaningZh": "责任",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-49035867caac37",
+      "watchishStartSec": 390,
+      "watchishTitle": "夜曲2026"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_best_medicine_s2",
+      "imitationPrompt": {
+        "pattern": "Now, just sell the boat and take up the marge on.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Now, just sell the boat and take up the marge on."
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Now, just sell the boat and take up the marge on.",
+          "id": "ws_2026_best_medicine_s2_l1",
+          "zh": "现在，把船卖掉，然后拿走保证金。",
+          "endMs": 3700,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "marge"
+        },
+        {
+          "en": "Too trendy.",
+          "id": "ws_2026_best_medicine_s2_l2",
+          "zh": "太潮",
+          "endMs": 9720,
+          "startMs": 3700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "trendy"
+        },
+        {
+          "en": "What is that?",
+          "id": "ws_2026_best_medicine_s2_l3",
+          "zh": "那是什么？",
+          "endMs": 11020,
+          "startMs": 9720,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What"
+        },
+        {
+          "en": "A person.",
+          "id": "ws_2026_best_medicine_s2_l4",
+          "zh": "一个人",
+          "endMs": 14680,
+          "startMs": 11020,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "person"
+        },
+        {
+          "en": "What?",
+          "id": "ws_2026_best_medicine_s2_l5",
+          "zh": "什么！",
+          "endMs": 15680,
+          "startMs": 14680,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What"
+        },
+        {
+          "en": "Hey, wait, Martin, Martin.",
+          "id": "ws_2026_best_medicine_s2_l6",
+          "zh": "嘿，等等，马丁，马丁。",
+          "endMs": 17980,
+          "startMs": 15680,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Martin"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 5172486,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_best_medicine_s2.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_best_medicine_s2.mp4",
+      "sceneTitle": "2026 美国海滨轻喜剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 海滨小镇轻喜剧第 2 季，阳光码头清晰日常对话，A2–B1 轻松过渡无字幕盲听与跟读节奏。",
+      "titleEn": "Best Medicine Season 2 (2026)",
+      "titleZh": "良药苦口 S2 · 2026 码头幽默生活对白",
+      "vocabCards": [
+        {
+          "id": "ws_2026_best_medicine_s2_v1",
+          "ipa": "/marge/",
+          "pos": "高频词",
+          "term": "marge",
+          "clipId": "ws_2026_best_medicine_s2",
+          "exampleEn": "Now, just sell the boat and take up the marge on.",
+          "exampleZh": "现在，把船卖掉，然后拿走保证金。",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_best_medicine_s2_v2",
+          "ipa": "/trendy/",
+          "pos": "高频词",
+          "term": "trendy",
+          "clipId": "ws_2026_best_medicine_s2",
+          "exampleEn": "Too trendy.",
+          "exampleZh": "太潮",
+          "meaningZh": "时尚",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_best_medicine_s2_v3",
+          "ipa": "/person/",
+          "pos": "高频词",
+          "term": "person",
+          "clipId": "ws_2026_best_medicine_s2",
+          "exampleEn": "A person.",
+          "exampleZh": "一个人",
+          "meaningZh": "用户",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_best_medicine_s2_v4",
+          "ipa": "/martin/",
+          "pos": "高频词",
+          "term": "Martin",
+          "clipId": "ws_2026_best_medicine_s2",
+          "exampleEn": "Hey, wait, Martin, Martin.",
+          "exampleZh": "嘿，等等，马丁，马丁。",
+          "meaningZh": "马丁",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-d377fa0e6a8bbf",
+      "watchishStartSec": 390,
+      "watchishTitle": "良药苦口第二季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_tulsa_king_s4",
+      "imitationPrompt": {
+        "pattern": "She seems fun.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "She seems fun."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "She seems fun.",
+          "id": "ws_2026_tulsa_king_s4_l1",
+          "zh": "她看起来很有趣。",
+          "endMs": 12260,
+          "startMs": 10420,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "seems"
+        },
+        {
+          "en": "She came with a furniture, a lot of humor in that one.",
+          "id": "ws_2026_tulsa_king_s4_l2",
+          "zh": "她带来了一件家具，这件家具很有趣。",
+          "endMs": 16540,
+          "startMs": 12260,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "furniture"
+        },
+        {
+          "en": "But her ambition as Lieutenant Governor",
+          "id": "ws_2026_tulsa_king_s4_l3",
+          "zh": "但她作为副州长的雄心壮志",
+          "endMs": 18300,
+          "startMs": 16540,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Lieutenant"
+        },
+        {
+          "en": "frees me up to handle other business.",
+          "id": "ws_2026_tulsa_king_s4_l4",
+          "zh": "让我有空处理其他事务。",
+          "endMs": 20740,
+          "startMs": 18300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "business"
+        },
+        {
+          "en": "Speaking of wicks?",
+          "id": "ws_2026_tulsa_king_s4_l5",
+          "zh": "说到灯芯？",
+          "endMs": 22700,
+          "startMs": 20740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Speaking"
+        },
+        {
+          "en": "The finaria ranch.",
+          "id": "ws_2026_tulsa_king_s4_l6",
+          "zh": "菲纳里亚牧场。",
+          "endMs": 24700,
+          "startMs": 22700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "finaria"
+        },
+        {
+          "en": "You read my mind.",
+          "id": "ws_2026_tulsa_king_s4_l7",
+          "zh": "你读懂了我的心思。",
+          "endMs": 26100,
+          "startMs": 24700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "read"
+        },
+        {
+          "en": "True to my word, I've instructed my attorney",
+          "id": "ws_2026_tulsa_king_s4_l8",
+          "zh": "我言出必行，我已经指示我的律师",
+          "endMs": 28020,
+          "startMs": 26100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "instructed"
+        },
+        {
+          "en": "to draw papers effectively transferring the property",
+          "id": "ws_2026_tulsa_king_s4_l9",
+          "zh": "起草有效转移财产的文件",
+          "endMs": 30660,
+          "startMs": 28020,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "transferring"
+        },
+        {
+          "en": "back to you for the cola.",
+          "id": "ws_2026_tulsa_king_s4_l10",
+          "zh": "把可乐还给你。",
+          "endMs": 32140,
+          "startMs": 30660,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "back"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 2567733,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_tulsa_king_s4.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_tulsa_king_s4.mp4",
+      "sceneTitle": "2026 Paramount+ 王牌美剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 史泰龙主演口碑王牌美剧第 4 季 10 句老辣政商谈吐与高级反讽，精炼 B2–C1 职场权谋地道表达。",
+      "titleEn": "Tulsa King Season 4 (2026)",
+      "titleZh": "塔尔萨之王 第四季 · 2026 史泰龙政商交锋",
+      "vocabCards": [
+        {
+          "id": "ws_2026_tulsa_king_s4_v1",
+          "ipa": "/seems/",
+          "pos": "高频词",
+          "term": "seems",
+          "clipId": "ws_2026_tulsa_king_s4",
+          "exampleEn": "She seems fun.",
+          "exampleZh": "她看起来很有趣。",
+          "meaningZh": "看样子",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_tulsa_king_s4_v2",
+          "ipa": "/furniture/",
+          "pos": "高频词",
+          "term": "furniture",
+          "clipId": "ws_2026_tulsa_king_s4",
+          "exampleEn": "She came with a furniture, a lot of humor in that one.",
+          "exampleZh": "她带来了一件家具，这件家具很有趣。",
+          "meaningZh": "家具",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_tulsa_king_s4_v3",
+          "ipa": "/humor/",
+          "pos": "高频词",
+          "term": "humor",
+          "clipId": "ws_2026_tulsa_king_s4",
+          "exampleEn": "She came with a furniture, a lot of humor in that one.",
+          "exampleZh": "她带来了一件家具，这件家具很有趣。",
+          "meaningZh": "幽默",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_tulsa_king_s4_v4",
+          "ipa": "/ambition/",
+          "pos": "高频词",
+          "term": "ambition",
+          "clipId": "ws_2026_tulsa_king_s4",
+          "exampleEn": "But her ambition as Lieutenant Governor",
+          "exampleZh": "但她作为副州长的雄心壮志",
+          "meaningZh": "进取心",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-dea25a4006e7a3",
+      "watchishStartSec": 390,
+      "watchishTitle": "塔尔萨之王第四季"
     }
   ]
 }

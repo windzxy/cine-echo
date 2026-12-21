@@ -1,31 +1,31 @@
 {
-  "version": "20.0.0",
-  "buildNumber": 96,
-  "releasedAt": "2026-12-17",
-  "title": "CineEcho 20.0（Echo Studio XX · 50 部纯净片库大里程碑）：3 拍影子跟读节拍器、词汇分级透视、缩写连音诊所、雅思/面试起手式、易混介词雷达与荣誉名人堂",
+  "version": "21.0.0",
+  "buildNumber": 97,
+  "releasedAt": "2026-12-21",
+  "title": "CineEcho 21.0（Echo Studio XXI · 54 部纯净片库）：长难句从句拆解工坊、极速听译翻卡、单词重音诊所、告别 Very 高级词库、美剧缩略词典、12 枚黑金成就勋章与全库热力墙",
   "notes": [
-    "【50/50 2025–2026 纯净 Watchish 原声片库历史大里程碑】重磅上新《奇思妙探 第四季》《海军罪案调查处：纽约 S1》《圣丹尼斯医院 第三季》《库比蒂诺 C1》《温特沃斯：中途之家》《长发职场男》6 部 2026 零硬字幕原声新片，全库 50/50 Range 206 + 0 占位符精准双语！",
-    "【影子跟读 3 拍循环节拍器 (Z)】影院百宝箱全新上线：① 听原声 → ② 默读蓄力停顿（1s/2s/3s 可调）→ ③ 开口同步跟读，自动步进全片台词并支持盲跟隐藏字幕，快捷键扩容至 28 组。",
-    "【本片词汇分级透视镜】影院百宝箱智能拆解当前电影 A1-A2 基础词 / B1-B2 进阶词 / C1+ 高阶宝藏长词占比，轻点宝藏词实时发音并一键收藏入个人词库。",
-    "【电影缩写与连音听辨诊所】首页工具带专攻 I'd better / He's been / would've / won't / can't / y'all / ain't 等 10 组美剧极易误听缩读互动小测与原声例句试听。",
-    "【雅思 / 托福 / 外企面试高分起手式 + 高频易混介词雷达】语料百宝箱双弹齐发：12 组流利口语开场框架（支持分类筛选）+ 12 组最易踩坑介词实景辨析（in/on time、arrive in/at、look forward to 等）。",
-    "【黑金荣誉名人堂认证证书 + AI 下一步行动教练 + Watchish 50+ 里程碑未学盲盒】「我的」重构功能矩阵并新增名人堂黑金分享证书与 P1/P2/P3 智能行动排优；Watchish 中枢升级「未学盲盒播」与已精听进度追踪，全仓 123/123 自动化测试全绿。"
+    "【54/54 2025–2026 纯净 Watchish 原声片库再扩容】重磅上新《雷吉·丁金斯的兴衰 S2》《夜曲 2026》《良药苦口 S2》《塔尔萨之王 第四季》4 部 2026 零硬字幕原声美剧，全库 54/54 Range 206 + 612 句 0 占位符精准双语！",
+    "【长难句从句拆解工坊 ([) + 极速听译翻卡训练 (])】影院百宝箱双核升级：自动按主干与从句意群拆解长难句并高亮引导词，一键跳转原片单句精听；配合极速盲听翻卡实时统计瞬时听懂率。",
+    "【单词重音位置辨音诊所】首页工具带专攻 PREsent/preSENT、REcord/reCORD、PROject/proJECT 等 10 组「前名后动」重音换义听音测验与 IPA 对比。",
+    "【告别 Very · 电影高级替换词库 (14 组) + 美剧职场缩略词典 (14 组)】语料百宝箱双弹上新：用 wiped out / furious / thrilled / swamped 升级口语表达，一网打尽 ASAP / ETA / FYI / POV / FOMO / GOAT。",
+    "【12 枚黑金成就勋章墙 + 全库 54 部精听进度热力墙】在「我的」一屏纵览刷片/通关/跟读/听写/连胜/Watchish 联播 12 枚里程碑勋章进度，以及全库每部影片三遍通关热力方格。",
+    "【Watchish 联动中枢新增 CEFR 等级直筛 + 30 组外接键盘快捷键 + 129/129 全绿】Watchish 中枢一键按 A2/B1/B2/C1 筛选联动正片，全仓 249 文件零架构违规。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "07DA2EEEA32808904CC8CD173449267471B94AADF8A9D4099F0F3F648AC738E4",
-      "sizeBytes": 24050226
+      "sha256": "9F2289ECD5A7081135FBF4B3089EA287D80EAD496E2DD7D87889EC28C0A904F8",
+      "sizeBytes": 24181434
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "A270D7EC3C44EB0B569CC1F43901F2655FA83EF01892930AFAD8F3B36D413ADB",
-      "sizeBytes": 21939808
+      "sha256": "61EF8C35FF41023FAA2719CC3F3372BBAB05D36375830B89A5A0B7DF00AEB239",
+      "sizeBytes": 22021868
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "B2CB1514871CB508F6D001A05BD26610FDA9DCC69A7F660327C727B7ADA6231E",
-      "sizeBytes": 25483377
+      "sha256": "ADC8185FE9D91EA651E2FB593CF68E972F6F5F41B66409B1F21E0BE20147368B",
+      "sizeBytes": 25614585
     }
   }
 }
