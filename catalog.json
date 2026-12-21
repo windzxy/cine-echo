@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "updatedAt": "2026-12-21",
   "clips": [
     {
@@ -12383,6 +12383,590 @@
       "watchishMediaId": "VOD-e10fc43c31238d",
       "watchishStartSec": 420,
       "watchishTitle": "蓝色星球第三季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2025电影",
+      "durationLabel": "00:36",
+      "id": "ws_2025_childhood_shadow",
+      "imitationPrompt": {
+        "pattern": "is a healer connected to the divine.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "is a healer connected to the divine."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "is a healer connected to the divine.",
+          "id": "ws_2025_childhood_shadow_l1",
+          "zh": "是一位与神灵相通的治愈者。",
+          "endMs": 4500,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "connected"
+        },
+        {
+          "en": "He knows in all people that good and evil walk hand in hand.",
+          "id": "ws_2025_childhood_shadow_l2",
+          "zh": "他知道在所有的人身上，善与恶是并存的。",
+          "endMs": 11180,
+          "startMs": 4500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "people"
+        },
+        {
+          "en": "In the hand, goodness must sleep away.",
+          "id": "ws_2025_childhood_shadow_l3",
+          "zh": "一旦落入凡人之手，善良就必将消逝。",
+          "endMs": 20970,
+          "startMs": 11180,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "goodness"
+        },
+        {
+          "en": "A dream about those etchies don't ever lose that imagination.",
+          "id": "ws_2025_childhood_shadow_l4",
+          "zh": "关于那些蚀刻的梦想，永远不要失去这种想象力。",
+          "endMs": 27080,
+          "startMs": 20970,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "imagination"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 1669254,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2025_childhood_shadow.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2025_childhood_shadow.mp4",
+      "sceneTitle": "2025 美国口碑剧情电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2025 美国细腻奇幻剧情片，温暖克制的抒情独白（walk hand in hand / imagination），B1 极佳语调跟读素材。",
+      "titleEn": "Shadow of Childhood (2025)",
+      "titleZh": "童年阴影 · 2025 奇幻叙事独白",
+      "vocabCards": [
+        {
+          "id": "ws_2025_childhood_shadow_v1",
+          "ipa": "/healer/",
+          "pos": "高频词",
+          "term": "healer",
+          "clipId": "ws_2025_childhood_shadow",
+          "exampleEn": "is a healer connected to the divine.",
+          "exampleZh": "是一位与神灵相通的治愈者。",
+          "meaningZh": "治愈者",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_childhood_shadow_v2",
+          "ipa": "/connected/",
+          "pos": "高频词",
+          "term": "connected",
+          "clipId": "ws_2025_childhood_shadow",
+          "exampleEn": "is a healer connected to the divine.",
+          "exampleZh": "是一位与神灵相通的治愈者。",
+          "meaningZh": "已连接",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_childhood_shadow_v3",
+          "ipa": "/divine/",
+          "pos": "高频词",
+          "term": "divine",
+          "clipId": "ws_2025_childhood_shadow",
+          "exampleEn": "is a healer connected to the divine.",
+          "exampleZh": "是一位与神灵相通的治愈者。",
+          "meaningZh": "神性",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2025_childhood_shadow_v4",
+          "ipa": "/knows/",
+          "pos": "高频词",
+          "term": "knows",
+          "clipId": "ws_2025_childhood_shadow",
+          "exampleEn": "He knows in all people that good and evil walk hand in hand.",
+          "exampleZh": "他知道在所有的人身上，善与恶是并存的。",
+          "meaningZh": "知识",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-53dba0ac85718f",
+      "watchishStartSec": 430,
+      "watchishTitle": "童年阴影"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_forget_me_not",
+      "imitationPrompt": {
+        "pattern": "You should probably stay to finish your drink though.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "You should probably stay to finish your drink though."
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "You should probably stay to finish your drink though.",
+          "id": "ws_2026_forget_me_not_l1",
+          "zh": "不过，你可能还是应该留下来喝完你的酒。",
+          "endMs": 3980,
+          "startMs": 980,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "probably"
+        },
+        {
+          "en": "Do you smoke?",
+          "id": "ws_2026_forget_me_not_l2",
+          "zh": "您抽烟吗？",
+          "endMs": 27290,
+          "startMs": 3980,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "smoke"
+        },
+        {
+          "en": "The guy...",
+          "id": "ws_2026_forget_me_not_l3",
+          "zh": "那个人……",
+          "endMs": 28290,
+          "startMs": 27290,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "The"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 1667449,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_forget_me_not.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_forget_me_not.mp4",
+      "sceneTitle": "2026 美国独立剧情电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国深夜咖啡馆生活戏，自然松弛的美式口语语气词（probably / though），A2–B1 沉浸精听佳作。",
+      "titleEn": "Do Not Miss Me (2026)",
+      "titleZh": "勿念 · 2026 深夜咖啡馆轻声对谈",
+      "vocabCards": [
+        {
+          "id": "ws_2026_forget_me_not_v1",
+          "ipa": "/probably/",
+          "pos": "高频词",
+          "term": "probably",
+          "clipId": "ws_2026_forget_me_not",
+          "exampleEn": "You should probably stay to finish your drink though.",
+          "exampleZh": "不过，你可能还是应该留下来喝完你的酒。",
+          "meaningZh": "大概是始於",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_forget_me_not_v2",
+          "ipa": "/finish/",
+          "pos": "高频词",
+          "term": "finish",
+          "clipId": "ws_2026_forget_me_not",
+          "exampleEn": "You should probably stay to finish your drink though.",
+          "exampleZh": "不过，你可能还是应该留下来喝完你的酒。",
+          "meaningZh": "完成",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_forget_me_not_v3",
+          "ipa": "/drink/",
+          "pos": "高频词",
+          "term": "drink",
+          "clipId": "ws_2026_forget_me_not",
+          "exampleEn": "You should probably stay to finish your drink though.",
+          "exampleZh": "不过，你可能还是应该留下来喝完你的酒。",
+          "meaningZh": "喝",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_forget_me_not_v4",
+          "ipa": "/though/",
+          "pos": "高频词",
+          "term": "though",
+          "clipId": "ws_2026_forget_me_not",
+          "exampleEn": "You should probably stay to finish your drink though.",
+          "exampleZh": "不过，你可能还是应该留下来喝完你的酒。",
+          "meaningZh": "矛盾",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-342da17d556ab6",
+      "watchishStartSec": 430,
+      "watchishTitle": "勿念"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026纪录片",
+      "durationLabel": "00:36",
+      "id": "ws_2026_dance_symphony_doc",
+      "imitationPrompt": {
+        "pattern": "Just appreciation from afar.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Just appreciation from afar."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Just appreciation from afar.",
+          "id": "ws_2026_dance_symphony_doc_l1",
+          "zh": "只是远观欣赏。",
+          "endMs": 2380,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "appreciation"
+        },
+        {
+          "en": "What else?",
+          "id": "ws_2026_dance_symphony_doc_l2",
+          "zh": "还有什么？",
+          "endMs": 3280,
+          "startMs": 2380,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "What"
+        },
+        {
+          "en": "Julian.",
+          "id": "ws_2026_dance_symphony_doc_l3",
+          "zh": "朱利安.",
+          "endMs": 4100,
+          "startMs": 3200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Julian"
+        },
+        {
+          "en": "Julian.",
+          "id": "ws_2026_dance_symphony_doc_l4",
+          "zh": "朱利安.",
+          "endMs": 4700,
+          "startMs": 3800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Julian"
+        },
+        {
+          "en": "Just being like, whoa.",
+          "id": "ws_2026_dance_symphony_doc_l5",
+          "zh": "就是那种感觉，哇。",
+          "endMs": 6600,
+          "startMs": 4300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "being"
+        },
+        {
+          "en": "You know what I mean?",
+          "id": "ws_2026_dance_symphony_doc_l6",
+          "zh": "你懂我的意思吗？",
+          "endMs": 7500,
+          "startMs": 6600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "know"
+        },
+        {
+          "en": "Wow.",
+          "id": "ws_2026_dance_symphony_doc_l7",
+          "zh": "哇哦~~",
+          "endMs": 9950,
+          "startMs": 7400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Wow"
+        },
+        {
+          "en": "That's cool.",
+          "id": "ws_2026_dance_symphony_doc_l8",
+          "zh": "好主意。",
+          "endMs": 10950,
+          "startMs": 9950,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "So fun.",
+          "id": "ws_2026_dance_symphony_doc_l9",
+          "zh": "真好玩〜",
+          "endMs": 12650,
+          "startMs": 10950,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "fun"
+        },
+        {
+          "en": "He literally love best kids.",
+          "id": "ws_2026_dance_symphony_doc_l10",
+          "zh": "他真的最喜欢小孩子。",
+          "endMs": 17250,
+          "startMs": 12650,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "literally"
+        },
+        {
+          "en": "It's kind of wild.",
+          "id": "ws_2026_dance_symphony_doc_l11",
+          "zh": "有点疯狂。",
+          "endMs": 18350,
+          "startMs": 17250,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "It's"
+        },
+        {
+          "en": "It was a slow burn where I was like, do we like each other?",
+          "id": "ws_2026_dance_symphony_doc_l12",
+          "zh": "那是一种缓慢的燃烧，我当时想，我们是不是喜欢对方？",
+          "endMs": 23050,
+          "startMs": 18350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "where"
+        },
+        {
+          "en": "You know, are we into this?",
+          "id": "ws_2026_dance_symphony_doc_l13",
+          "zh": "你知道吗？我们真的要这么做吗？",
+          "endMs": 24250,
+          "startMs": 23050,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "know"
+        },
+        {
+          "en": "Because you know, she was kind of like, you know,",
+          "id": "ws_2026_dance_symphony_doc_l14",
+          "zh": "因为你知道，她有点像，你知道，",
+          "endMs": 25550,
+          "startMs": 24250,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Because"
+        },
+        {
+          "en": "independent.",
+          "id": "ws_2026_dance_symphony_doc_l15",
+          "zh": "独立",
+          "endMs": 27450,
+          "startMs": 25550,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "independent"
+        },
+        {
+          "en": "I got my whole thing going on, and I'm strong,",
+          "id": "ws_2026_dance_symphony_doc_l16",
+          "zh": "我一切顺利，而且我很坚强，",
+          "endMs": 29450,
+          "startMs": 27450,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "strong"
+        },
+        {
+          "en": "and I'm this.",
+          "id": "ws_2026_dance_symphony_doc_l17",
+          "zh": "我 已經 準備就緒 了",
+          "endMs": 30650,
+          "startMs": 29450,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "this"
+        },
+        {
+          "en": "I mean, he's dark up.",
+          "id": "ws_2026_dance_symphony_doc_l18",
+          "zh": "我的意思是，他情绪低落。",
+          "endMs": 32250,
+          "startMs": 30650,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "mean"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 3027526,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_dance_symphony_doc.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_dance_symphony_doc.mp4",
+      "sceneTitle": "2026 美国高分艺术纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国舞台艺术纪录片 18 句高密度深度专访与排练纪实（appreciation from afar），B2–C1 艺术审美英语特训！",
+      "titleEn": "Symphony of Dance (2026 Doc)",
+      "titleZh": "舞蹈交响诗 · 2026 艺术纪录片 18 句深度专访",
+      "vocabCards": [
+        {
+          "id": "ws_2026_dance_symphony_doc_v1",
+          "ipa": "/appreciation/",
+          "pos": "高频词",
+          "term": "appreciation",
+          "clipId": "ws_2026_dance_symphony_doc",
+          "exampleEn": "Just appreciation from afar.",
+          "exampleZh": "只是远观欣赏。",
+          "meaningZh": "谨致谢忱",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dance_symphony_doc_v2",
+          "ipa": "/julian/",
+          "pos": "高频词",
+          "term": "Julian",
+          "clipId": "ws_2026_dance_symphony_doc",
+          "exampleEn": "Julian.",
+          "exampleZh": "朱利安.",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dance_symphony_doc_v3",
+          "ipa": "/literally/",
+          "pos": "高频词",
+          "term": "literally",
+          "clipId": "ws_2026_dance_symphony_doc",
+          "exampleEn": "He literally love best kids.",
+          "exampleZh": "他真的最喜欢小孩子。",
+          "meaningZh": "从字面上看",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_dance_symphony_doc_v4",
+          "ipa": "/independent/",
+          "pos": "高频词",
+          "term": "independent",
+          "clipId": "ws_2026_dance_symphony_doc",
+          "exampleEn": "independent.",
+          "exampleZh": "独立",
+          "meaningZh": "独立",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-424bad5ea2c537",
+      "watchishStartSec": 430,
+      "watchishTitle": "舞蹈交响诗"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_ancient_spirit",
+      "imitationPrompt": {
+        "pattern": "Well, how do you do, partner?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Well, how do you do, partner?"
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Well, how do you do, partner?",
+          "id": "ws_2026_ancient_spirit_l1",
+          "zh": "嗨，你好啊，搭档。",
+          "endMs": 13010,
+          "startMs": 9010,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "partner"
+        },
+        {
+          "en": "Jesus.",
+          "id": "ws_2026_ancient_spirit_l2",
+          "zh": "天哪。",
+          "endMs": 15010,
+          "startMs": 14010,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Jesus"
+        },
+        {
+          "en": "I guess you must be Eva.",
+          "id": "ws_2026_ancient_spirit_l3",
+          "zh": "我想你一定是伊娃。",
+          "endMs": 19010,
+          "startMs": 16010,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "guess"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_ancient_spirit_l4",
+          "zh": "没错没错。",
+          "endMs": 21010,
+          "startMs": 20010,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "Nice to meet you, Lucian.",
+          "id": "ws_2026_ancient_spirit_l5",
+          "zh": "很高兴认识你，卢西安。",
+          "endMs": 24010,
+          "startMs": 22010,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Lucian"
+        },
+        {
+          "en": "Sorry.",
+          "id": "ws_2026_ancient_spirit_l6",
+          "zh": "抱歉！為了防範濫發郵件，評論或留言中不允許有 URL 和電郵 Id",
+          "endMs": 26010,
+          "startMs": 25010,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Sorry"
+        },
+        {
+          "en": "I can't do New Yorker, but again...",
+          "id": "ws_2026_ancient_spirit_l7",
+          "zh": "我演不了《纽约客》，但还是那句话……",
+          "endMs": 29010,
+          "startMs": 26010,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yorker"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 1913168,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_ancient_spirit.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_ancient_spirit.mp4",
+      "sceneTitle": "2026 美国悬疑剧情电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 复古庄园悬疑新片 7 句地道美式招呼与推演口语（how do you do, partner? / I guess you must be），趣味盎然。",
+      "titleEn": "Ancient Spirit (2026)",
+      "titleZh": "古灵 · 2026 复古庄园悬疑会面",
+      "vocabCards": [
+        {
+          "id": "ws_2026_ancient_spirit_v1",
+          "ipa": "/partner/",
+          "pos": "高频词",
+          "term": "partner",
+          "clipId": "ws_2026_ancient_spirit",
+          "exampleEn": "Well, how do you do, partner?",
+          "exampleZh": "嗨，你好啊，搭档。",
+          "meaningZh": "伙伴",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ancient_spirit_v2",
+          "ipa": "/jesus/",
+          "pos": "高频词",
+          "term": "Jesus",
+          "clipId": "ws_2026_ancient_spirit",
+          "exampleEn": "Jesus.",
+          "exampleZh": "天哪。",
+          "meaningZh": "耶稣",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ancient_spirit_v3",
+          "ipa": "/guess/",
+          "pos": "高频词",
+          "term": "guess",
+          "clipId": "ws_2026_ancient_spirit",
+          "exampleEn": "I guess you must be Eva.",
+          "exampleZh": "我想你一定是伊娃。",
+          "meaningZh": "猜",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ancient_spirit_v4",
+          "ipa": "/lucian/",
+          "pos": "高频词",
+          "term": "Lucian",
+          "clipId": "ws_2026_ancient_spirit",
+          "exampleEn": "Nice to meet you, Lucian.",
+          "exampleZh": "很高兴认识你，卢西安。",
+          "meaningZh": "琉善",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-d5efe12344ea4f",
+      "watchishStartSec": 430,
+      "watchishTitle": "古灵"
     }
   ]
 }
