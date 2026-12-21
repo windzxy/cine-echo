@@ -1,31 +1,31 @@
 {
-  "version": "92.0.0",
-  "buildNumber": 168,
+  "version": "93.0.0",
+  "buildNumber": 169,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho 92.0（Echo Studio XCII · 词库馆全覆盖收官：词根词缀 Markdown 导出与遮义全揭晓、动名形词族百分比与全通关震感、7 日遗忘曲线日均负荷与闪卡 Markdown 复盘）：连续第 67 版纯 App 精雕",
+  "title": "CineEcho 93.0（Echo Studio XCIII · 语音诊所系列首发：三口音对照 Markdown 指南与连比高亮、Flap T & 重音诊所实时正确率与战报导出、静音字母盲猜全揭晓）：连续第 68 版纯 App 精雕",
   "notes": [
-    "【影视「动/名/形」词族拓词馆 Pro 升级】顶部攻克进度升级为精准百分比遥测（`已攻克 X/Y 族 · Z%`），全部攻克触发 `mediumImpact` 庆祝震感，三词连播与每个词性胶囊全线补齐触觉。",
-    "【影视核心词根解码馆 Pro 升级】顶栏新增一键「导出 Markdown 词根解码手册」，遮义自测新增衍生词实时揭晓进度条与「全部揭晓 / 重新遮罩」切换。",
-    "【未来 7 天遗忘曲线复习预报卡 Pro 升级】单日负荷摘要新增实时「7 日日均 X 词」遥测指标，复制 7 日 Markdown 复习计划触发 `mediumImpact` 确认震感。",
-    "【艾宾浩斯闪卡背面与清零复盘卡 Pro 升级】清零复盘分享升级为结构化 Markdown 战报，慢速/常速朗读、例句填空揭晓与星标返回全线补齐清脆触觉。",
-    "【全套 92.0 词根形态与艾宾浩斯复盘核心引擎】新增 `buildWordRootsMarkdown`、`computeWordFamilyMasteryBadge`、`computeWordRootsBlindProgressLabel` 与 `buildFlashcardSessionSummaryMarkdown`。",
-    "【全仓 437 档零架构违规 & 428/428 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v92.0.0 全链路 Range 206 核验通过。"
+    "【美/英/澳三口音听辨诊所 Pro 升级】顶栏新增一键「导出 Markdown 三口音对照指南」，播放任意口音时实时高亮当前卡片金框并切换「连比中…」动效状态。",
+    "【美式 Flap T & H 省音诊所 Pro 升级】顶栏副标题实时展示当前正确率（`正确率 X%`），通关横幅新增一键复制 Markdown 诊断战报，最后一题触发 `mediumImpact` 庆祝震感。",
+    "【电影静音字母发音避坑图鉴 Pro 升级】盲猜静音字母模式新增一键「全部揭晓 / 重新遮罩」实时计数胶囊，全交互补齐清脆触觉回馈。",
+    "【单词重音位置辨音诊所 Pro 升级】顶栏实时显示正确率，通关横幅新增一键复制 Markdown 战报，全按键与通关均补齐触觉回馈。",
+    "【全套 93.0 语音诊所战报与正确率核心引擎】新增 `buildAccentTrioClinicMarkdown`、`buildClinicScorecardMarkdown`、`computeSilentLettersBlindProgressLabel` 与 `computeClinicAccuracyBadge`。",
+    "【全仓 439 档零架构违规 & 432/432 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v93.0.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "373DDCC90551ACE6A10D1DC0D1FAF0C2DDC7A3A4E659F91460245E872D9B9468",
+      "sha256": "A418BD6A3E199D3A71E6EA17ABA3DD5F51FEB6CFADD1EB804D4CE489F775A7C1",
       "sizeBytes": 25562686
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "2C5FCFB98FE7D4A655A51F731FB3C78E9007E44286A84740DB047C88B17E3B0C",
+      "sha256": "04ACD520013DF4EAFE5CA6F1A8E6450C68300F844FF913A234667AA3F7815D09",
       "sizeBytes": 23599724
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "6202C9CFEDBC9FA456D301F522EF4FBC209DD78DF726953AB4A55A2880B0F9E0",
-      "sizeBytes": 26995837
+      "sha256": "EAF4F4D037AC0CEDAFE50177502AA6F8C3FAD892BD150DB2AA63E6941DDE283E",
+      "sizeBytes": 27061373
     }
   }
 }
