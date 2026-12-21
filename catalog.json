@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "updatedAt": "2026-12-21",
   "clips": [
     {
@@ -11165,6 +11165,1224 @@
       "watchishMediaId": "VOD-ef203b8012c109",
       "watchishStartSec": 410,
       "watchishTitle": "爱情假说"
+    },
+    {
+      "category": "animeWarmup",
+      "dayTag": "2026动画",
+      "durationLabel": "00:36",
+      "id": "ws_2026_reindeer_xmas_anime",
+      "imitationPrompt": {
+        "pattern": "Let's fly!",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Let's fly!"
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Let's fly!",
+          "id": "ws_2026_reindeer_xmas_anime_l1",
+          "zh": "让我们飞起来！",
+          "endMs": 3940,
+          "startMs": 2740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Let's"
+        },
+        {
+          "en": "Ladies and gentlemen, welcome to J.P. Finnigons Circus!",
+          "id": "ws_2026_reindeer_xmas_anime_l2",
+          "zh": "女士们，先生们，欢迎来到J.P. Finnigons马戏团！",
+          "endMs": 11740,
+          "startMs": 3940,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "gentlemen"
+        },
+        {
+          "en": "One day I'll get to play on our show in the big top, just like my potha. J.P. Finnigon and Sun!",
+          "id": "ws_2026_reindeer_xmas_anime_l3",
+          "zh": "总有一天，我也会像我的祖父一样，在大帐篷里的演出中表演。J.P. Finnigon和Sun！",
+          "endMs": 20000,
+          "startMs": 11740,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Finnigon"
+        },
+        {
+          "en": "Starring? The Amazing!",
+          "id": "ws_2026_reindeer_xmas_anime_l4",
+          "zh": "主演？太棒了！",
+          "endMs": 22400,
+          "startMs": 20000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Starring"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 4744740,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_reindeer_xmas_anime.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_reindeer_xmas_anime.mp4",
+      "sceneTitle": "2026 美国 3D 圣诞动画 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 绚丽 3D 圣诞马戏团动画，活泼清晰的童声与舞台开场播报，极佳的 A2 动画盲听磨耳佳作！",
+      "titleEn": "Reindeer Dash: Christmas Special (2026 Animation)",
+      "titleZh": "飞奔小鹿：圣诞特辑 · 2026 绚丽 3D 奇幻动画",
+      "vocabCards": [
+        {
+          "id": "ws_2026_reindeer_xmas_anime_v1",
+          "ipa": "/ladies/",
+          "pos": "高频词",
+          "term": "Ladies",
+          "clipId": "ws_2026_reindeer_xmas_anime",
+          "exampleEn": "Ladies and gentlemen, welcome to J.P. Finnigons Circus!",
+          "exampleZh": "女士们，先生们，欢迎来到J.P. Finnigons马戏团！",
+          "meaningZh": "女士",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_reindeer_xmas_anime_v2",
+          "ipa": "/gentlemen/",
+          "pos": "高频词",
+          "term": "gentlemen",
+          "clipId": "ws_2026_reindeer_xmas_anime",
+          "exampleEn": "Ladies and gentlemen, welcome to J.P. Finnigons Circus!",
+          "exampleZh": "女士们，先生们，欢迎来到J.P. Finnigons马戏团！",
+          "meaningZh": "诸位大人",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_reindeer_xmas_anime_v3",
+          "ipa": "/welcome/",
+          "pos": "高频词",
+          "term": "welcome",
+          "clipId": "ws_2026_reindeer_xmas_anime",
+          "exampleEn": "Ladies and gentlemen, welcome to J.P. Finnigons Circus!",
+          "exampleZh": "女士们，先生们，欢迎来到J.P. Finnigons马戏团！",
+          "meaningZh": "欢迎",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_reindeer_xmas_anime_v4",
+          "ipa": "/finnigons/",
+          "pos": "高频词",
+          "term": "Finnigons",
+          "clipId": "ws_2026_reindeer_xmas_anime",
+          "exampleEn": "Ladies and gentlemen, welcome to J.P. Finnigons Circus!",
+          "exampleZh": "女士们，先生们，欢迎来到J.P. Finnigons马戏团！",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-98909f000fa4bb",
+      "watchishStartSec": 420,
+      "watchishTitle": "飞奔小鹿：圣诞特辑"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026纪录片",
+      "durationLabel": "00:36",
+      "id": "ws_2026_lightest_touch_doc",
+      "imitationPrompt": {
+        "pattern": "I got really fit to a last job, and I ran a marathon at the end of that job.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "I got really fit to a last job, and I ran a marathon at the end of that job."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "I got really fit to a last job, and I ran a marathon at the end of that job.",
+          "id": "ws_2026_lightest_touch_doc_l1",
+          "zh": "我上一份工作时身体非常健硕，在那份工作结束时还跑了一场马拉松。",
+          "endMs": 5000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "marathon"
+        },
+        {
+          "en": "For the last six months, I've been slacking Rachel.",
+          "id": "ws_2026_lightest_touch_doc_l2",
+          "zh": "过去六个月里，我一直对瑞秋很懈怠。",
+          "endMs": 13140,
+          "startMs": 5000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "slacking"
+        },
+        {
+          "en": "You start off with best intentions and a little bit of discipline.",
+          "id": "ws_2026_lightest_touch_doc_l3",
+          "zh": "您一开始怀着最好的意愿，并稍加自律。",
+          "endMs": 18140,
+          "startMs": 13140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "intentions"
+        },
+        {
+          "en": "And then as the shoot continues, you find that your energy is dropping a little bit,",
+          "id": "ws_2026_lightest_touch_doc_l4",
+          "zh": "然后，随着拍摄的进行，您会发现自己的精力有所下降，",
+          "endMs": 24140,
+          "startMs": 18140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "continues"
+        },
+        {
+          "en": "and you need it all for the throw it into the work, you know, and then it's my excuse anyway.",
+          "id": "ws_2026_lightest_touch_doc_l5",
+          "zh": "你需要把所有这些都投入到工作中，你知道的，反正这就是我的借口。",
+          "endMs": 29140,
+          "startMs": 24140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "excuse"
+        },
+        {
+          "en": "So to paint myself as a focused actor, and that's why I haven't been running.",
+          "id": "ws_2026_lightest_touch_doc_l6",
+          "zh": "所以，为了把自己塑造成一个专注的演员，我一直没有参加竞选。",
+          "endMs": 32140,
+          "startMs": 29140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "focused"
+        },
+        {
+          "en": "My level of diligence.",
+          "id": "ws_2026_lightest_touch_doc_l7",
+          "zh": "我的勤奋程度。",
+          "endMs": 35140,
+          "startMs": 32140,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "diligence"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 4305179,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_lightest_touch_doc.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_lightest_touch_doc.mp4",
+      "sceneTitle": "2026 美国深度人物纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 深度访谈纪录片，畅聊自律、马拉松与片场精力管理（best intentions / slacking），极具魅力的爱尔兰美语语流！",
+      "titleEn": "The Lightest Touch (2026 Doc)",
+      "titleZh": "最轻的触碰 · 2026 科林·法瑞尔人物深度访谈",
+      "vocabCards": [
+        {
+          "id": "ws_2026_lightest_touch_doc_v1",
+          "ipa": "/marathon/",
+          "pos": "高频词",
+          "term": "marathon",
+          "clipId": "ws_2026_lightest_touch_doc",
+          "exampleEn": "I got really fit to a last job, and I ran a marathon at the end of that job.",
+          "exampleZh": "我上一份工作时身体非常健硕，在那份工作结束时还跑了一场马拉松。",
+          "meaningZh": "马拉松",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_lightest_touch_doc_v2",
+          "ipa": "/months/",
+          "pos": "高频词",
+          "term": "months",
+          "clipId": "ws_2026_lightest_touch_doc",
+          "exampleEn": "For the last six months, I've been slacking Rachel.",
+          "exampleZh": "过去六个月里，我一直对瑞秋很懈怠。",
+          "meaningZh": "百萬港元",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_lightest_touch_doc_v3",
+          "ipa": "/slacking/",
+          "pos": "高频词",
+          "term": "slacking",
+          "clipId": "ws_2026_lightest_touch_doc",
+          "exampleEn": "For the last six months, I've been slacking Rachel.",
+          "exampleZh": "过去六个月里，我一直对瑞秋很懈怠。",
+          "meaningZh": "摸鱼",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_lightest_touch_doc_v4",
+          "ipa": "/rachel/",
+          "pos": "高频词",
+          "term": "Rachel",
+          "clipId": "ws_2026_lightest_touch_doc",
+          "exampleEn": "For the last six months, I've been slacking Rachel.",
+          "exampleZh": "过去六个月里，我一直对瑞秋很懈怠。",
+          "meaningZh": "瑞秋",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-8b58512e8da3ec",
+      "watchishStartSec": 420,
+      "watchishTitle": "最轻的触碰"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_second_holiday_chance",
+      "imitationPrompt": {
+        "pattern": "He's too nice",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "He's too nice"
+      },
+      "level": "a2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "He's too nice",
+          "id": "ws_2026_second_holiday_chance_l1",
+          "zh": "他太好了",
+          "endMs": 4640,
+          "startMs": 2640,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "He's"
+        },
+        {
+          "en": "Tall do you know what this pretty?",
+          "id": "ws_2026_second_holiday_chance_l2",
+          "zh": "你知道这个漂亮的东西是什么吗？",
+          "endMs": 12080,
+          "startMs": 4960,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "pretty"
+        },
+        {
+          "en": "Deon oh",
+          "id": "ws_2026_second_holiday_chance_l3",
+          "zh": "Deon，哦。",
+          "endMs": 14080,
+          "startMs": 12080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Deon"
+        },
+        {
+          "en": "Hey",
+          "id": "ws_2026_second_holiday_chance_l4",
+          "zh": "欸（用力）",
+          "endMs": 18350,
+          "startMs": 14080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Hey"
+        },
+        {
+          "en": "As if I would let you take a taxi to this princess",
+          "id": "ws_2026_second_holiday_chance_l5",
+          "zh": "我怎么会让你坐出租车来见这位公主呢？",
+          "endMs": 23310,
+          "startMs": 20750,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "princess"
+        },
+        {
+          "en": "OMG is this",
+          "id": "ws_2026_second_holiday_chance_l6",
+          "zh": "天哪，这是",
+          "endMs": 28030,
+          "startMs": 26030,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "this"
+        },
+        {
+          "en": "Evan",
+          "id": "ws_2026_second_holiday_chance_l7",
+          "zh": "依万",
+          "endMs": 30190,
+          "startMs": 28750,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Evan"
+        },
+        {
+          "en": "Yes, it is it's an absolute pleasure",
+          "id": "ws_2026_second_holiday_chance_l8",
+          "zh": "是的，非常荣幸。",
+          "endMs": 32430,
+          "startMs": 30190,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "absolute"
+        }
+      ],
+      "palette": "amberHighway",
+      "remoteSizeBytes": 3758227,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_second_holiday_chance.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_second_holiday_chance.mp4",
+      "sceneTitle": "2026 美国浪漫喜剧电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 暖心冬日浪漫喜剧，轻松自然的街头日常对话，适合 A2–B1 轻松跟读与日常寒暄积累。",
+      "titleEn": "Second Chance Holiday (2026)",
+      "titleZh": "佳节二次缘 · 2026 冬日小镇暖心浪漫",
+      "vocabCards": [
+        {
+          "id": "ws_2026_second_holiday_chance_v1",
+          "ipa": "/princess/",
+          "pos": "高频词",
+          "term": "princess",
+          "clipId": "ws_2026_second_holiday_chance",
+          "exampleEn": "As if I would let you take a taxi to this princess",
+          "exampleZh": "我怎么会让你坐出租车来见这位公主呢？",
+          "meaningZh": "高频地道表达",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_second_holiday_chance_v2",
+          "ipa": "/absolute/",
+          "pos": "高频词",
+          "term": "absolute",
+          "clipId": "ws_2026_second_holiday_chance",
+          "exampleEn": "Yes, it is it's an absolute pleasure",
+          "exampleZh": "是的，非常荣幸。",
+          "meaningZh": "绝对",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_second_holiday_chance_v3",
+          "ipa": "/pleasure/",
+          "pos": "高频词",
+          "term": "pleasure",
+          "clipId": "ws_2026_second_holiday_chance",
+          "exampleEn": "Yes, it is it's an absolute pleasure",
+          "exampleZh": "是的，非常荣幸。",
+          "meaningZh": "愉快",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-e9f6b61c6099b0",
+      "watchishStartSec": 420,
+      "watchishTitle": "佳节二次缘"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_ncis_origins_s3",
+      "imitationPrompt": {
+        "pattern": "Mm, watch your step, we're over.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Mm, watch your step, we're over."
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Mm, watch your step, we're over.",
+          "id": "ws_2026_ncis_origins_s3_l1",
+          "zh": "嗯，小心脚下，我们到了。",
+          "endMs": 3260,
+          "startMs": 780,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "watch"
+        },
+        {
+          "en": "Mm-hmm, mmm, hammered.",
+          "id": "ws_2026_ncis_origins_s3_l2",
+          "zh": "嗯……嗯……喝得烂醉。",
+          "endMs": 7080,
+          "startMs": 3260,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "hammered"
+        },
+        {
+          "en": "You gears are not bad, but another shirt though.",
+          "id": "ws_2026_ncis_origins_s3_l3",
+          "zh": "你的装备不错，不过换件衬衫吧。",
+          "endMs": 14390,
+          "startMs": 7080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "another"
+        },
+        {
+          "en": "Yeah, I can't.",
+          "id": "ws_2026_ncis_origins_s3_l4",
+          "zh": "是的，我不能。",
+          "endMs": 16590,
+          "startMs": 14390,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "can't"
+        },
+        {
+          "en": "You broke the buttons when we were ripped it off.",
+          "id": "ws_2026_ncis_origins_s3_l5",
+          "zh": "我们扯下来的时候，你把纽扣扯坏了。",
+          "endMs": 20190,
+          "startMs": 16590,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "buttons"
+        },
+        {
+          "en": "Okay, we'll then sip up your stick jacket.",
+          "id": "ws_2026_ncis_origins_s3_l6",
+          "zh": "好的，接下来我们把您的西装外套穿上。",
+          "endMs": 22230,
+          "startMs": 20190,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "jacket"
+        },
+        {
+          "en": "I know what rings last, but it's not even notice.",
+          "id": "ws_2026_ncis_origins_s3_l7",
+          "zh": "我知道哪些戒指最耐用，但这甚至都不算建议。",
+          "endMs": 24870,
+          "startMs": 22230,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "notice"
+        },
+        {
+          "en": "Oh, wait, where the hell you been?",
+          "id": "ws_2026_ncis_origins_s3_l8",
+          "zh": "哦，等等，你到底去哪儿了？",
+          "endMs": 26870,
+          "startMs": 24870,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "where"
+        },
+        {
+          "en": "Why are you dressed like a Cuban dope dealer?",
+          "id": "ws_2026_ncis_origins_s3_l9",
+          "zh": "你为什么打扮得像个古巴毒贩？",
+          "endMs": 29070,
+          "startMs": 26870,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "dressed"
+        },
+        {
+          "en": "Oh, man.",
+          "id": "ws_2026_ncis_origins_s3_l10",
+          "zh": "哦，伙计。",
+          "endMs": 30070,
+          "startMs": 29070,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "man"
+        },
+        {
+          "en": "Button's broke.",
+          "id": "ws_2026_ncis_origins_s3_l11",
+          "zh": "纽扣坏了。",
+          "endMs": 31070,
+          "startMs": 30070,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Button's"
+        },
+        {
+          "en": "Yeah.",
+          "id": "ws_2026_ncis_origins_s3_l12",
+          "zh": "没错没错。",
+          "endMs": 32070,
+          "startMs": 31070,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Yeah"
+        },
+        {
+          "en": "How the hell did that happen?",
+          "id": "ws_2026_ncis_origins_s3_l13",
+          "zh": "这到底是怎么回事？",
+          "endMs": 33470,
+          "startMs": 32070,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "happen"
+        },
+        {
+          "en": "They got caught in m-m-m-m.",
+          "id": "ws_2026_ncis_origins_s3_l14",
+          "zh": "他们被困在m-m-m-m。",
+          "endMs": 36030,
+          "startMs": 33470,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "caught"
+        }
+      ],
+      "palette": "spotlightStage",
+      "remoteSizeBytes": 4683300,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_ncis_origins_s3.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_ncis_origins_s3.mp4",
+      "sceneTitle": "2026 CBS 热门刑侦前传美剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 CBS 刑侦热剧第 3 季 14 句紧凑夜色交锋，沉浸式体验真实美式警探口语连读与弱读。",
+      "titleEn": "NCIS: Origins Season 3 (2026)",
+      "titleZh": "海军罪案调查处：溯源 S3 · 2026 暗夜探案现场",
+      "vocabCards": [
+        {
+          "id": "ws_2026_ncis_origins_s3_v1",
+          "ipa": "/watch/",
+          "pos": "高频词",
+          "term": "watch",
+          "clipId": "ws_2026_ncis_origins_s3",
+          "exampleEn": "Mm, watch your step, we're over.",
+          "exampleZh": "嗯，小心脚下，我们到了。",
+          "meaningZh": "观看",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ncis_origins_s3_v2",
+          "ipa": "/hammered/",
+          "pos": "高频词",
+          "term": "hammered",
+          "clipId": "ws_2026_ncis_origins_s3",
+          "exampleEn": "Mm-hmm, mmm, hammered.",
+          "exampleZh": "嗯……嗯……喝得烂醉。",
+          "meaningZh": "喝得烂醉",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ncis_origins_s3_v3",
+          "ipa": "/gears/",
+          "pos": "高频词",
+          "term": "gears",
+          "clipId": "ws_2026_ncis_origins_s3",
+          "exampleEn": "You gears are not bad, but another shirt though.",
+          "exampleZh": "你的装备不错，不过换件衬衫吧。",
+          "meaningZh": "齿轮",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_ncis_origins_s3_v4",
+          "ipa": "/another/",
+          "pos": "高频词",
+          "term": "another",
+          "clipId": "ws_2026_ncis_origins_s3",
+          "exampleEn": "You gears are not bad, but another shirt though.",
+          "exampleZh": "你的装备不错，不过换件衬衫吧。",
+          "meaningZh": "其他",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-5cf83ece3f75df",
+      "watchishStartSec": 420,
+      "watchishTitle": "海军罪案调查处：溯源第三季"
+    },
+    {
+      "category": "hollywoodClassic",
+      "dayTag": "2026美剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_law_order_s26",
+      "imitationPrompt": {
+        "pattern": "and we're looking for it, right?",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "and we're looking for it, right?"
+      },
+      "level": "b2",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "and we're looking for it, right?",
+          "id": "ws_2026_law_order_s26_l1",
+          "zh": "而我们正在寻找它，对吧？",
+          "endMs": 1400,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "looking"
+        },
+        {
+          "en": "Why are you looking for him?",
+          "id": "ws_2026_law_order_s26_l2",
+          "zh": "你为什么找他？",
+          "endMs": 3000,
+          "startMs": 1400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "looking"
+        },
+        {
+          "en": "He killed someone.",
+          "id": "ws_2026_law_order_s26_l3",
+          "zh": "杀了人。",
+          "endMs": 4200,
+          "startMs": 3000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "someone"
+        },
+        {
+          "en": "That's what I need the video of the sale",
+          "id": "ws_2026_law_order_s26_l4",
+          "zh": "这就是我需要销售视频的原因。",
+          "endMs": 6000,
+          "startMs": 4200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "and the credit card number for the purchase that there was one.",
+          "id": "ws_2026_law_order_s26_l5",
+          "zh": "以及用于购买的信用卡号（如果有）。",
+          "endMs": 8700,
+          "startMs": 6000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "purchase"
+        },
+        {
+          "en": "Yeah, I think I'll pass.",
+          "id": "ws_2026_law_order_s26_l6",
+          "zh": "嗯，我想我还是算了。",
+          "endMs": 10400,
+          "startMs": 8700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "think"
+        },
+        {
+          "en": "Excuse me?",
+          "id": "ws_2026_law_order_s26_l7",
+          "zh": "打扰一下？",
+          "endMs": 11300,
+          "startMs": 10400,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Excuse"
+        },
+        {
+          "en": "I believe in safeguarding my customer's privacy.",
+          "id": "ws_2026_law_order_s26_l8",
+          "zh": "我相信要保护客户的隐私。",
+          "endMs": 13700,
+          "startMs": 11200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "safeguarding"
+        },
+        {
+          "en": "And I don't like cops.",
+          "id": "ws_2026_law_order_s26_l9",
+          "zh": "我不喜欢警察。",
+          "endMs": 14800,
+          "startMs": 13700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "don't"
+        },
+        {
+          "en": "And I don't like killers.",
+          "id": "ws_2026_law_order_s26_l10",
+          "zh": "我不喜欢杀人犯。",
+          "endMs": 15800,
+          "startMs": 14800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "killers"
+        },
+        {
+          "en": "So we're even.",
+          "id": "ws_2026_law_order_s26_l11",
+          "zh": "所以我们扯平了。",
+          "endMs": 17900,
+          "startMs": 15800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "we're"
+        },
+        {
+          "en": "San Luis is a legal, my man.",
+          "id": "ws_2026_law_order_s26_l12",
+          "zh": "圣路易斯是合法的，兄弟。",
+          "endMs": 20500,
+          "startMs": 17900,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "legal"
+        },
+        {
+          "en": "That's a $300 fine right there.",
+          "id": "ws_2026_law_order_s26_l13",
+          "zh": "这就要罚款300美元。",
+          "endMs": 22700,
+          "startMs": 20500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "That's"
+        },
+        {
+          "en": "Been fine, me.",
+          "id": "ws_2026_law_order_s26_l14",
+          "zh": "我挺好的。",
+          "endMs": 23600,
+          "startMs": 22700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Been"
+        },
+        {
+          "en": "Per offense, dumbass.",
+          "id": "ws_2026_law_order_s26_l15",
+          "zh": "每次违规，蠢货。",
+          "endMs": 24800,
+          "startMs": 23600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "offense"
+        },
+        {
+          "en": "The number goes up the more offenses there are.",
+          "id": "ws_2026_law_order_s26_l16",
+          "zh": "违规行为越多，分数就越高。",
+          "endMs": 27200,
+          "startMs": 24800,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "offenses"
+        },
+        {
+          "en": "And I'm guessing when we seize that footage,",
+          "id": "ws_2026_law_order_s26_l17",
+          "zh": "我猜，当我们拿到这段录像时，",
+          "endMs": 28600,
+          "startMs": 27200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "guessing"
+        },
+        {
+          "en": "we're going to see a whole lot of those loosings",
+          "id": "ws_2026_law_order_s26_l18",
+          "zh": "我们将看到很多这样的松弛",
+          "endMs": 30100,
+          "startMs": 28600,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "loosings"
+        },
+        {
+          "en": "walking out the door.",
+          "id": "ws_2026_law_order_s26_l19",
+          "zh": "走出大门。",
+          "endMs": 31000,
+          "startMs": 30100,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "walking"
+        },
+        {
+          "en": "What do you think?",
+          "id": "ws_2026_law_order_s26_l20",
+          "zh": "您觉得如何？",
+          "endMs": 31600,
+          "startMs": 30700,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "think"
+        },
+        {
+          "en": "Yeah, we're talking who knows.",
+          "id": "ws_2026_law_order_s26_l21",
+          "zh": "是的，我们正在谈论谁知道。",
+          "endMs": 32500,
+          "startMs": 31300,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "talking"
+        },
+        {
+          "en": "100, maybe 200 grand.",
+          "id": "ws_2026_law_order_s26_l22",
+          "zh": "10万，也许20万。",
+          "endMs": 34200,
+          "startMs": 32500,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "maybe"
+        },
+        {
+          "en": "That's nothing to a big hitter like you.",
+          "id": "ws_2026_law_order_s26_l23",
+          "zh": "这对像你这样的大佬来说不算什么。",
+          "endMs": 35800,
+          "startMs": 34200,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "nothing"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 3853590,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_law_order_s26.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_law_order_s26.mp4",
+      "sceneTitle": "2026 NBC 王牌长青刑侦律政剧 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 NBC 殿堂级律政刑侦美剧 23 句超高密度便利店排查对白！标准纽约美音极速交锋特训。",
+      "titleEn": "Law & Order Season 26 (2026)",
+      "titleZh": "法律与秩序 第26季 · 2026 纽约警探 23 句盘问",
+      "vocabCards": [
+        {
+          "id": "ws_2026_law_order_s26_v1",
+          "ipa": "/looking/",
+          "pos": "高频词",
+          "term": "looking",
+          "clipId": "ws_2026_law_order_s26",
+          "exampleEn": "and we're looking for it, right?",
+          "exampleZh": "而我们正在寻找它，对吧？",
+          "meaningZh": "查找",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_law_order_s26_v2",
+          "ipa": "/killed/",
+          "pos": "高频词",
+          "term": "killed",
+          "clipId": "ws_2026_law_order_s26",
+          "exampleEn": "He killed someone.",
+          "exampleZh": "杀了人。",
+          "meaningZh": "脱氧",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_law_order_s26_v3",
+          "ipa": "/video/",
+          "pos": "高频词",
+          "term": "video",
+          "clipId": "ws_2026_law_order_s26",
+          "exampleEn": "That's what I need the video of the sale",
+          "exampleZh": "这就是我需要销售视频的原因。",
+          "meaningZh": "视频",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_law_order_s26_v4",
+          "ipa": "/credit/",
+          "pos": "高频词",
+          "term": "credit",
+          "clipId": "ws_2026_law_order_s26",
+          "exampleEn": "and the credit card number for the purchase that there was one.",
+          "exampleZh": "以及用于购买的信用卡号（如果有）。",
+          "meaningZh": "信用卡",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-fdad7b1ea97004",
+      "watchishStartSec": 420,
+      "watchishTitle": "法律与秩序第二十六季"
+    },
+    {
+      "category": "dailySitcom",
+      "dayTag": "2026电影",
+      "durationLabel": "00:36",
+      "id": "ws_2026_forgotten_holiday",
+      "imitationPrompt": {
+        "pattern": "Catherine, uh, it's my mom.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "Catherine, uh, it's my mom."
+      },
+      "level": "b1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "Catherine, uh, it's my mom.",
+          "id": "ws_2026_forgotten_holiday_l1",
+          "zh": "凯瑟琳，呃，是我妈妈。",
+          "endMs": 2840,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Catherine"
+        },
+        {
+          "en": "Judge, uh, Schwer.",
+          "id": "ws_2026_forgotten_holiday_l2",
+          "zh": "施韦尔法官。",
+          "endMs": 4640,
+          "startMs": 2840,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Schwer"
+        },
+        {
+          "en": "Retired.",
+          "id": "ws_2026_forgotten_holiday_l3",
+          "zh": "退休。",
+          "endMs": 5540,
+          "startMs": 4640,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Retired"
+        },
+        {
+          "en": "Now, like my husband,",
+          "id": "ws_2026_forgotten_holiday_l4",
+          "zh": "现在，就像我丈夫一样，",
+          "endMs": 7080,
+          "startMs": 5480,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "husband"
+        },
+        {
+          "en": "Merrill is fine.",
+          "id": "ws_2026_forgotten_holiday_l5",
+          "zh": "Merrill很好。",
+          "endMs": 8080,
+          "startMs": 7080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Merrill"
+        },
+        {
+          "en": "Nice of you to help us out tonight.",
+          "id": "ws_2026_forgotten_holiday_l6",
+          "zh": "谢谢你今晚来帮我们。",
+          "endMs": 9880,
+          "startMs": 8080,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "tonight"
+        },
+        {
+          "en": "Of course. Thank you for having me.",
+          "id": "ws_2026_forgotten_holiday_l7",
+          "zh": "当然。谢谢你邀请我。",
+          "endMs": 11520,
+          "startMs": 9880,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "course"
+        },
+        {
+          "en": "Uh, this is for you.",
+          "id": "ws_2026_forgotten_holiday_l8",
+          "zh": "这个送给你。",
+          "endMs": 12520,
+          "startMs": 11520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "this"
+        },
+        {
+          "en": "Oh, that's so sweet of you.",
+          "id": "ws_2026_forgotten_holiday_l9",
+          "zh": "哦，你真好。",
+          "endMs": 13720,
+          "startMs": 12520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "that's"
+        },
+        {
+          "en": "Thank you.",
+          "id": "ws_2026_forgotten_holiday_l10",
+          "zh": "谢谢。",
+          "endMs": 14620,
+          "startMs": 13720,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Thank"
+        },
+        {
+          "en": "Um, okay.",
+          "id": "ws_2026_forgotten_holiday_l11",
+          "zh": "嗯，好的。",
+          "endMs": 15320,
+          "startMs": 14320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "okay"
+        },
+        {
+          "en": "Well, we've got a lot to do",
+          "id": "ws_2026_forgotten_holiday_l12",
+          "zh": "好吧，我们有很多事情要做。",
+          "endMs": 16320,
+          "startMs": 15320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "we've"
+        },
+        {
+          "en": "and we're already behind.",
+          "id": "ws_2026_forgotten_holiday_l13",
+          "zh": "我们已经落后了。",
+          "endMs": 17320,
+          "startMs": 16320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "already"
+        },
+        {
+          "en": "So, excuse me.",
+          "id": "ws_2026_forgotten_holiday_l14",
+          "zh": "所以，不好意思。",
+          "endMs": 18320,
+          "startMs": 17320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "excuse"
+        },
+        {
+          "en": "Hey, hey.",
+          "id": "ws_2026_forgotten_holiday_l15",
+          "zh": "嘿 嘿",
+          "endMs": 19520,
+          "startMs": 18320,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Hey"
+        },
+        {
+          "en": "I got that.",
+          "id": "ws_2026_forgotten_holiday_l16",
+          "zh": "我明白了。",
+          "endMs": 20720,
+          "startMs": 19520,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "that"
+        },
+        {
+          "en": "Oh, yes.",
+          "id": "ws_2026_forgotten_holiday_l17",
+          "zh": "哦，对。",
+          "endMs": 24750,
+          "startMs": 20720,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "yes"
+        },
+        {
+          "en": "Here we go.",
+          "id": "ws_2026_forgotten_holiday_l18",
+          "zh": "可以了。",
+          "endMs": 25950,
+          "startMs": 24750,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "Here"
+        },
+        {
+          "en": "You'll be rolling out the dough.",
+          "id": "ws_2026_forgotten_holiday_l19",
+          "zh": "你要擀面团。",
+          "endMs": 28350,
+          "startMs": 25950,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "rolling"
+        },
+        {
+          "en": "Prep it for cutting, then you can pass it.",
+          "id": "ws_2026_forgotten_holiday_l20",
+          "zh": "准备好切割，然后就可以递过去了。",
+          "endMs": 31390,
+          "startMs": 28350,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "cutting"
+        }
+      ],
+      "palette": "warmLoft",
+      "remoteSizeBytes": 4418233,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_forgotten_holiday.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_forgotten_holiday.mp4",
+      "sceneTitle": "2026 美国圣诞家庭喜剧电影 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 美国家庭圣诞派对 20 句高密真实客厅寒暄与自我介绍，一举攻克多角色交替对话盲听！",
+      "titleEn": "Forgotten Holiday (2026)",
+      "titleZh": "遗忘假期 · 2026 圣诞派对 20 句家庭群戏",
+      "vocabCards": [
+        {
+          "id": "ws_2026_forgotten_holiday_v1",
+          "ipa": "/catherine/",
+          "pos": "高频词",
+          "term": "Catherine",
+          "clipId": "ws_2026_forgotten_holiday",
+          "exampleEn": "Catherine, uh, it's my mom.",
+          "exampleZh": "凯瑟琳，呃，是我妈妈。",
+          "meaningZh": "凯瑟琳",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_forgotten_holiday_v2",
+          "ipa": "/judge/",
+          "pos": "高频词",
+          "term": "Judge",
+          "clipId": "ws_2026_forgotten_holiday",
+          "exampleEn": "Judge, uh, Schwer.",
+          "exampleZh": "施韦尔法官。",
+          "meaningZh": "判",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_forgotten_holiday_v3",
+          "ipa": "/schwer/",
+          "pos": "高频词",
+          "term": "Schwer",
+          "clipId": "ws_2026_forgotten_holiday",
+          "exampleEn": "Judge, uh, Schwer.",
+          "exampleZh": "施韦尔法官。",
+          "meaningZh": "施韦尔",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_forgotten_holiday_v4",
+          "ipa": "/retired/",
+          "pos": "高频词",
+          "term": "Retired",
+          "clipId": "ws_2026_forgotten_holiday",
+          "exampleEn": "Retired.",
+          "exampleZh": "退休。",
+          "meaningZh": "退休",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-b74de0a8dd04e4",
+      "watchishStartSec": 420,
+      "watchishTitle": "遗忘假期"
+    },
+    {
+      "category": "realLifeVlog",
+      "dayTag": "2026英剧",
+      "durationLabel": "00:36",
+      "id": "ws_2026_blue_planet_s3",
+      "imitationPrompt": {
+        "pattern": "the fish out of water and onto the beach.",
+        "scenarioZh": "模仿本片段原声节奏与语调，替换场景造句。",
+        "modelAnswer": "the fish out of water and onto the beach."
+      },
+      "level": "c1",
+      "licenseAttribution": "Private Cloud Library",
+      "lines": [
+        {
+          "en": "the fish out of water and onto the beach.",
+          "id": "ws_2026_blue_planet_s3_l1",
+          "zh": "把鱼从水里捞出来，放到沙滩上。",
+          "endMs": 5000,
+          "startMs": 0,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "water"
+        },
+        {
+          "en": "They can now suck them in by the mouthful.",
+          "id": "ws_2026_blue_planet_s3_l2",
+          "zh": "现在，他们可以一口一口地吸入这些物质。",
+          "endMs": 33610,
+          "startMs": 5000,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "mouthful"
+        },
+        {
+          "en": "This is one of the only places...",
+          "id": "ws_2026_blue_planet_s3_l3",
+          "zh": "这是为数不多的几个地方之一……",
+          "endMs": 36610,
+          "startMs": 33610,
+          "linkingTip": "注意实词重读与弱读连读，建议先盲听再 0.85x 跟读。",
+          "clozeTarget": "places"
+        }
+      ],
+      "palette": "ceruleanStudio",
+      "remoteSizeBytes": 21883329,
+      "remoteThumbnailUrl": "http://81.71.96.14:81/api/v1/media/thumbs/ws_2026_blue_planet_s3.jpg",
+      "remoteVideoUrl": "http://81.71.96.14:81/api/v1/media/clips/ws_2026_blue_planet_s3.mp4",
+      "sceneTitle": "2026 BBC 英国自然史诗纪录片 · Watchish 原片联动（零硬字幕认证）",
+      "summaryZh": "2026 BBC 顶级自然纪录片纯正英伦 RP 播音腔解说海豚冲滩奇观，极致的 C1 英音精听与语调典范！",
+      "titleEn": "Blue Planet III (2026 BBC UK)",
+      "titleZh": "蓝色星球 第三季 · 2026 BBC 殿堂级英音纪录片",
+      "vocabCards": [
+        {
+          "id": "ws_2026_blue_planet_s3_v1",
+          "ipa": "/water/",
+          "pos": "高频词",
+          "term": "water",
+          "clipId": "ws_2026_blue_planet_s3",
+          "exampleEn": "the fish out of water and onto the beach.",
+          "exampleZh": "把鱼从水里捞出来，放到沙滩上。",
+          "meaningZh": "水",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_blue_planet_s3_v2",
+          "ipa": "/beach/",
+          "pos": "高频词",
+          "term": "beach",
+          "clipId": "ws_2026_blue_planet_s3",
+          "exampleEn": "the fish out of water and onto the beach.",
+          "exampleZh": "把鱼从水里捞出来，放到沙滩上。",
+          "meaningZh": "海滩",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_blue_planet_s3_v3",
+          "ipa": "/mouthful/",
+          "pos": "高频词",
+          "term": "mouthful",
+          "clipId": "ws_2026_blue_planet_s3",
+          "exampleEn": "They can now suck them in by the mouthful.",
+          "exampleZh": "现在，他们可以一口一口地吸入这些物质。",
+          "meaningZh": "文袋子",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        },
+        {
+          "id": "ws_2026_blue_planet_s3_v4",
+          "ipa": "/places/",
+          "pos": "高频词",
+          "term": "places",
+          "clipId": "ws_2026_blue_planet_s3",
+          "exampleEn": "This is one of the only places...",
+          "exampleZh": "这是为数不多的几个地方之一……",
+          "meaningZh": "地方",
+          "collocationNote": "源自 2026 原声片段高频词，结合例句跟读记忆。"
+        }
+      ],
+      "watchishEpisode": 1,
+      "watchishLineId": "",
+      "watchishMediaId": "VOD-e10fc43c31238d",
+      "watchishStartSec": 420,
+      "watchishTitle": "蓝色星球第三季"
     }
   ]
 }
