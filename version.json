@@ -1,31 +1,31 @@
 {
-  "version": "58.0.0",
-  "buildNumber": 134,
+  "version": "59.0.0",
+  "buildNumber": 135,
   "releasedAt": "2026-12-21",
-  "title": "CineEcho 58.0（Echo Studio LVIII · 心情选片实时预览试听、四阶倍速渐进连播、助眠电台四频道与字幕三态即时预览）：连续第 33 版纯 App 旗舰工艺更新",
+  "title": "CineEcho 59.0（Echo Studio LIX · 动词短语连播自测、句型仿写骨架回看、备忘录实时统计与连读宝典慢快对照）：连续第 34 版纯 App 旗舰工艺更新",
   "notes": [
-    "【此刻心情智能选片师 Pro 升级】选定心情即弹出实时推荐预览卡（CEFR 等级、WPM 语速、掌握度与开场金句），支持一键「试听首句」（英伦心情自动切纯正 en-GB）、一键「换一部」未学优先轮换再进入影院。",
-    "【四阶倍速极限冲关挑战器 Pro 升级】新增「前 3 句 / 中段 3 句 / 随机挑句」选段切换、顶部翡翠绿通关进度丝线、一键「四阶渐进连播」（0.90x→1.00x→1.15x→1.35x 金边高亮递增磨耳）、重置挑战与 Markdown 战绩报告导出。",
-    "【睡前电影原声助眠电台 Pro 升级】新增 4 大精选助眠频道（全部片库 / 温和动画 / 地道短句 / 高能原声）、上一句/重听/下一句/随机切句控台、「闭眼盲听 vs 微光双语」护眼切换与 10/20/30/45 分钟倒计时进度丝线。",
-    "【影院字幕外观工坊 Pro 升级】新增 3 组实景电影台词切换（快语速连读 / 英伦戏剧 / 日常金句）、「盲听 / 纯英 / 双语」三态即时预览、可读性诊断徽标与舞台内一键原声试听。",
-    "【全套 58.0 影院沉浸核心引擎】新增 `buildMoodCandidatePool`、`buildSpeedLadderReportMarkdown`、`buildSleepRadioPlaylist`、`computeSubtitleReadabilitySummary`。",
-    "【全仓 363 档零架构违规 & 289/289 自动化测试全绿】三架构正式签名双端发布与不可变标签 v58.0.0 全链路 Range 206 核验通过。"
+    "【动词短语（Phrasal Verbs）雷达 Pro 升级】新增实时搜索、「遮义自测」主动回忆模式、0.78x 慢听、一键「连播原句」金边高亮跟读、单条复制与 Markdown 笔记导出。",
+    "【地道句型仿写教练 Pro 升级】新增句型直选胶囊、原片与迁移示范双发音、一键「填入骨架」快速改写、本片已存造句实时回看朗读与 Markdown 句型讲义导出。",
+    "【影片个人精听备忘录 Pro 升级】新增实时字数/行数/要点统计徽标、「未保存 / 已同步」状态胶囊、一键插入首句台词与日期时间戳、清空撤销与富格式 Markdown 笔记导出。",
+    "【电影连读弱读发音宝典 Pro 升级】独创单卡一键「0.72x 慢拆 → 0.98x 原速」对照连播听穿语流融音，新增「连播全部 5 大规则」导览、翡翠绿掌握勾选进度丝线与 Markdown 导出。",
+    "【全套 59.0 影院精学工艺核心引擎】新增 `filterPhrasalVerbHits`、`buildPhrasalVerbsMarkdown`、`buildPatternCoachHandoutMarkdown`、`computeNoteStats`、`buildClipNoteRichMarkdown`、`buildPhoneticsGuideMarkdown`。",
+    "【全仓 365 档零架构违规 & 293/293 自动化测试一次全绿】三架构正式签名双端发布与不可变标签 v59.0.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "78DC474CE4C6A117EED463CBE0140315991A37868DBC58DBCDE616EC2696C472",
+      "sha256": "7B422D22372B1C035D6BA9EDEF880DA6F81EA432EFC7007D2FC0595922928AFA",
       "sizeBytes": 25168922
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "42B036472C4E1C8678FBBD172E6E83BE0A1F3685747408E39C2E25B17C3DD96A",
-      "sizeBytes": 23140424
+      "sha256": "134F37F10D708974D414FE79FDB67B31F7FC532950044B569F33B9747CA967D0",
+      "sizeBytes": 23189576
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "A3CA29514701AD2BF3E5C4826FC990052EBCEC2EBD47B11AE885FAECF33280FD",
-      "sizeBytes": 26602073
+      "sha256": "4D47620770EEC528A41926272FDEABB111B1450D0D4C017DE89B01E890CBF227",
+      "sizeBytes": 26667609
     }
   }
 }
