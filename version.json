@@ -1,30 +1,30 @@
 {
-  "version": "1.6.3",
-  "buildNumber": 204,
+  "version": "1.6.4",
+  "buildNumber": 205,
   "releasedAt": "2026-12-29",
-  "title": "CineEcho v1.6.3（字幕点词首尾引号/连字号真实 Bug 修复/全屏全手势分级触觉与纯逻辑引擎/剧照平滑淡入/原生播放边界防护 & 572/572 全绿）",
+  "title": "CineEcho v1.6.4（四大实战竞技场实时命中率遥测/全屏进度条与防剧透复制引擎化/通关庆祝震感 & 576/576 全绿）",
   "notes": [
-    "【字幕点词真实 Bug 修复】新增 `normalizeTappedSubtitleWord` 剥离首尾多余引号与连字号（如 `'hello'`、`--wait--`、`don't-`），同时保留词中合法缩写与复合连字符，并补齐点词 `selectionClick` 触觉反馈。",
-    "【全屏影院全手势分级触觉闭环】双击左右 ±3s、横滑提交、锁屏提示、2.0x 松手配 `selectionClick`；双击暂停/播放、中央播放钮、全屏书签配 `lightImpact`；长按 2.0x 起步配 `mediumImpact`。",
-    "【全屏拖拽与快闪引擎化】新增 `computeFullscreenDragSeekLabel` 与 `computeFullscreenSeekFlashLabel`，彻底消除全屏叠加层内联文案拼接。",
-    "【电影剧照多源镜像平滑淡入】`MirrorNetworkImage` 接入 `gaplessPlayback: true` 与 220ms `AnimatedSwitcher` 缓出淡入，彻底消除裂图闪白与生硬弹入。",
-    "【原生硬解视频桥接防御边界】`NativeVideoController` 与 `NativeVideoPlayerSurface` 接入 `clampNativePlaybackRate`（0.5..2.5）与 `clampNativeSeekPositionMs`（>=0）安全钳制。",
-    "【全套可测 v1.6.3 引擎 & 572/572 全绿】新增 `cinema_v1_gesture_engine.dart` 与 4 项单元测试，全仓 516 档零告警，三架构签名双端发布校验通过。"
+    "【四大影院实战竞技场实时命中率遥测】挖空剧场、全片听力理解考场与 AI 情境接话演练全面接入 `computeArenaLiveAccuracyLabel`，作答过程中实时展示命中率。",
+    "【考场计时器与角色配音杀青引擎化】接入 `formatArenaElapsedClock`（防御负秒）与 `computeRolePlayWrapSubtitle`，消除内联计时与结案字符串拼接。",
+    "【四大竞技场收尾与切句全触觉闭环】补齐挖空返回工坊、考场完成交卷、配音棚切对手句与收工返回、情境演练返回影院全部 `selectionClick` 震感。",
+    "【全屏影院播控条滑杆定位震感与防剧透台词复制】全屏 `Slider.onChangeEnd` 补齐 `selectionClick`，台词复制接入 `computeFullscreenSubtitleCopyPayload` 严防盲听剧透与空译文。",
+    "【主舞台书签与三遍通关庆祝震感统一】主舞台字幕书签与全屏统一为 `lightImpact`，通关庆祝弹窗弹出同步触发 `mediumImpact` 仪式感。",
+    "【全套可测 v1.6.4 引擎 & 576/576 全绿】新增 `cinema_v1_arena_engine.dart` 与 4 项单元测试，`core_kit` 突破 550/550，三架构签名双端发布校验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "E0ACC9F08789DEBD3C5DD0CD3323A962B0D0698670AEBA33D8ACD57E46BE7D7B",
+      "sha256": "F10CF0D758AAF59668C464A5D128429941FBE1F39F3B8E13361B63997E80C813",
       "sizeBytes": 25628282
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "6248466FC9D8F86450DB64C45E28A00E5AC8E94574EE81BA2C849EFE8C93C633",
-      "sizeBytes": 23714476
+      "sha256": "6ECAB78274D650F249B0DBE6743AA57A66B52B7D84D22946EE84BF2F442BD852",
+      "sizeBytes": 23730860
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "69BDDB077B83A4615F793AC3B3EC417A90912BBA1A9192E94D28DB7D99ABA048",
+      "sha256": "7E12E51019B2FC23041C4211C742084F90B531A7F93CCF88EBD48AECCA27AF94",
       "sizeBytes": 27126969
     }
   }
