@@ -1,30 +1,30 @@
 {
-  "version": "1.6.4",
-  "buildNumber": 205,
+  "version": "1.7.0",
+  "buildNumber": 206,
   "releasedAt": "2026-12-29",
-  "title": "CineEcho v1.6.4（四大实战竞技场实时命中率遥测/全屏进度条与防剧透复制引擎化/通关庆祝震感 & 576/576 全绿）",
+  "title": "CineEcho v1.7.0 里程碑版（长片 H:MM:SS 时间码统一引擎/纯音频舞台琥珀金进度丝线/字幕台双震修复与 100% 无障碍 Tooltip & 580/580 里程碑全绿）",
   "notes": [
-    "【四大影院实战竞技场实时命中率遥测】挖空剧场、全片听力理解考场与 AI 情境接话演练全面接入 `computeArenaLiveAccuracyLabel`，作答过程中实时展示命中率。",
-    "【考场计时器与角色配音杀青引擎化】接入 `formatArenaElapsedClock`（防御负秒）与 `computeRolePlayWrapSubtitle`，消除内联计时与结案字符串拼接。",
-    "【四大竞技场收尾与切句全触觉闭环】补齐挖空返回工坊、考场完成交卷、配音棚切对手句与收工返回、情境演练返回影院全部 `selectionClick` 震感。",
-    "【全屏影院播控条滑杆定位震感与防剧透台词复制】全屏 `Slider.onChangeEnd` 补齐 `selectionClick`，台词复制接入 `computeFullscreenSubtitleCopyPayload` 严防盲听剧透与空译文。",
-    "【主舞台书签与三遍通关庆祝震感统一】主舞台字幕书签与全屏统一为 `lightImpact`，通关庆祝弹窗弹出同步触发 `mediumImpact` 仪式感。",
-    "【全套可测 v1.6.4 引擎 & 576/576 全绿】新增 `cinema_v1_arena_engine.dart` 与 4 项单元测试，`core_kit` 突破 550/550，三架构签名双端发布校验通过。"
+    "【播放时间码与语速纯逻辑引擎】新增 `cinema_v1_playback_engine.dart`：`formatPlaybackMillis` 支持长片 `H:MM:SS`（彻底消除两处 59:59 截断重复实现），并统一剩余时长与语速胶囊格式化。",
+    "【纯音频/海报舞台底部琥珀金进度丝线】`CinemaStageCanvas` 在纯音频通勤模式与海报舞台同步呈现 2.8dp 琥珀金进度细线，优先绑定真实播放进度并平滑回退至台词句序进度。",
+    "【字幕台微 Bug 修复：消除偷看中译/盲听双震】统一由 `CinemaSubtitleDock` 接管盲听偷看、关键词骨架与偷看中译三态 `selectionClick` 触觉，消除重复震动。",
+    "【字幕快捷条与盲听栏 100% 无障碍 Tooltip】为 `0.78x 慢听`、`复制本句`、`偷看中译`、`存金句`、`关键词` 与 `偷看 2 秒` 全部胶囊补齐无障碍语意提示与空文本防呆复制。",
+    "【主工坊播控条滑杆定位震感 & 舞台双击手感统一】`StudioTransportControls` 时间轴 `Slider.onChangeEnd` 补齐 `selectionClick`，舞台中央双击与单点播放统一为 `lightImpact`。",
+    "【跨越 580/580 自动化测试里程碑】新增 4 项单元测试，`core_kit` 达 554/554，全仓 520 档零警告零架构违规，三架构签名双端发布校验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "F10CF0D758AAF59668C464A5D128429941FBE1F39F3B8E13361B63997E80C813",
-      "sizeBytes": 25628282
+      "sha256": "873DFB3918A0EB5278FB6ADBE1530318E8A1EE7A60AC3B648C8C83F1A20CDA25",
+      "sizeBytes": 25628286
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "6ECAB78274D650F249B0DBE6743AA57A66B52B7D84D22946EE84BF2F442BD852",
+      "sha256": "3FA01B7F8E450C7E6C5077842362175BDE55845D49CC7EA4F634BE39097CA226",
       "sizeBytes": 23730860
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "7E12E51019B2FC23041C4211C742084F90B531A7F93CCF88EBD48AECCA27AF94",
+      "sha256": "A1981A09111EA38931D70EF3A3BB3BB672DB3EABCA7FD6CC63C3C4B59851A8F7",
       "sizeBytes": 27126969
     }
   }
