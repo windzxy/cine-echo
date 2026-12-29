@@ -1,30 +1,30 @@
 {
-  "version": "1.6.1",
-  "buildNumber": 202,
+  "version": "1.6.3",
+  "buildNumber": 204,
   "releasedAt": "2026-12-29",
-  "title": "CineEcho v1.6.1（睡前助眠电台到时安眠提示/通勤电台复制确认震感/连听马拉松与盲听闪电战全链路精修 & 564/564 全绿）",
+  "title": "CineEcho v1.6.3（字幕点词首尾引号/连字号真实 Bug 修复/全屏全手势分级触觉与纯逻辑引擎/剧照平滑淡入/原生播放边界防护 & 572/572 全绿）",
   "notes": [
-    "【睡前助眠电台到时温柔安眠提示】`sleep_timer_radio_sheet.dart` 倒计时归零自动停止时弹出温柔收尾提示（`🌙 睡前定时助眠磨耳已完成，祝你一夜好梦！`），频道副标题接入 `computeSleepRadioChannelSubtitle`。",
-    "【通勤磨耳电台复制本句确认震感】`commute_radio_sheet.dart` 播放卡「复制当前句」升级 `mediumImpact` 扎实确认震感。",
-    "【影院连听马拉松赛道副标题引擎化】`marathon_mode_sheet.dart` 接入 `computeMarathonTrackSubtitle` 安全统计预计时长与关卡攻克进度。",
-    "【跨片 5 句盲听闪电战 Pro 升级】顶栏接入 `computeBlindSprintHeader`、连中火焰接入 `computeBlindSprintStreakBadge`、结算页「完成热身」补齐 `selectionClick`。",
-    "【全套可测 v1.6.1 随身电台与闪电战核心引擎】新增 `computeSleepRadioChannelSubtitle`、`computeMarathonTrackSubtitle`、`computeBlindSprintHeader` 与 `computeBlindSprintStreakBadge`。",
-    "【全仓 512 档零架构违规 & 564/564 自动化测试一次全绿】三架构正式签名双端发布 & 不可变标签 v1.6.1 全链路 Range 206 核验通过。"
+    "【字幕点词真实 Bug 修复】新增 `normalizeTappedSubtitleWord` 剥离首尾多余引号与连字号（如 `'hello'`、`--wait--`、`don't-`），同时保留词中合法缩写与复合连字符，并补齐点词 `selectionClick` 触觉反馈。",
+    "【全屏影院全手势分级触觉闭环】双击左右 ±3s、横滑提交、锁屏提示、2.0x 松手配 `selectionClick`；双击暂停/播放、中央播放钮、全屏书签配 `lightImpact`；长按 2.0x 起步配 `mediumImpact`。",
+    "【全屏拖拽与快闪引擎化】新增 `computeFullscreenDragSeekLabel` 与 `computeFullscreenSeekFlashLabel`，彻底消除全屏叠加层内联文案拼接。",
+    "【电影剧照多源镜像平滑淡入】`MirrorNetworkImage` 接入 `gaplessPlayback: true` 与 220ms `AnimatedSwitcher` 缓出淡入，彻底消除裂图闪白与生硬弹入。",
+    "【原生硬解视频桥接防御边界】`NativeVideoController` 与 `NativeVideoPlayerSurface` 接入 `clampNativePlaybackRate`（0.5..2.5）与 `clampNativeSeekPositionMs`（>=0）安全钳制。",
+    "【全套可测 v1.6.3 引擎 & 572/572 全绿】新增 `cinema_v1_gesture_engine.dart` 与 4 项单元测试，全仓 516 档零告警，三架构签名双端发布校验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "60BA1A4FC548D2361FADFC9C9F2A17C96CC6D269842941BA4A04FF5B38135A09",
+      "sha256": "E0ACC9F08789DEBD3C5DD0CD3323A962B0D0698670AEBA33D8ACD57E46BE7D7B",
       "sizeBytes": 25628282
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "8EC171A644B843B6D3455D2F5AD958007B1FE22B6B3A4E8E7707D2F3A4C99420",
+      "sha256": "6248466FC9D8F86450DB64C45E28A00E5AC8E94574EE81BA2C849EFE8C93C633",
       "sizeBytes": 23714476
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "5568E80A174EAB1ACB54391954CA37A7ED760C2B429AFAF6E731AAEB4ED43024",
+      "sha256": "69BDDB077B83A4615F793AC3B3EC417A90912BBA1A9192E94D28DB7D99ABA048",
       "sizeBytes": 27126969
     }
   }
