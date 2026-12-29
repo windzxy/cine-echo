@@ -37,22 +37,22 @@
 
 大多数 Android 手机和平板请选择**标准版**。
 
-| 版本 | 适用设备 | 大小 | 下载 v1.4.3 |
+| 版本 | 适用设备 | 大小 | 下载 v1.4.4 |
 | --- | --- | ---: | --- |
-| **标准版（推荐）** | 64 位 ARM 手机、平板 | 24.44 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
+| **标准版（推荐）** | 64 位 ARM 手机、平板 | 24.50 MB | [下载 arm64-v8a](CineEcho-arm64-v8a-release.apk?raw=true) |
 | 老旧机型兼容版 | 32 位 ARM 手机、平板 | 22.65 MB | [下载 armeabi-v7a](CineEcho-armeabi-v7a-release.apk?raw=true) |
 | 模拟器版 | x86_64 安卓模拟器、平板 | 25.87 MB | [下载 x86_64](CineEcho-x86_64-release.apk?raw=true) |
 
 已安装旧版本的用户启动 App 即可自动检测并弹窗更新，安装前自动校验 SHA-256。
 
 <details>
-<summary>查看 v1.4.3 安装包的 SHA-256 校验值</summary>
+<summary>查看 v1.4.4 安装包的 SHA-256 校验值</summary>
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | ---: | :--- |
-| `CineEcho-arm64-v8a-release.apk` | `25628286` bytes | `8E319508A7789ED0A2FFAF00DE72B1D764F7A158678DB4B12FC1F500F541A45F` |
-| `CineEcho-armeabi-v7a-release.apk` | `23747244` bytes | `8D045961C134C4E65066D2FE807F80C892179C84DC74EB9088A3B308AE42865F` |
-| `CineEcho-x86_64-release.apk` | `27126973` bytes | `071EE11437DAC0A943846AD1E2620822DC418E6AD0C5E4783C1C0E5A34B65B32` |
+| `CineEcho-arm64-v8a-release.apk` | `25693818` bytes | `FCD9A6A5EB4434F6DD771CE647F7901800F67A6783390BF84BB3DD2201DDE8B3` |
+| `CineEcho-armeabi-v7a-release.apk` | `23747244` bytes | `CBC25585DA2051645569456E481075AFC76D3307DD150149B5EF796C170279D0` |
+| `CineEcho-x86_64-release.apk` | `27126969` bytes | `ED71546405C7CDFAA588806293BF2CE2AF23678DE0DADBE1DE1705CB58AF59A3` |
 
 </details>
 
