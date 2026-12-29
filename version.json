@@ -1,30 +1,30 @@
 {
-  "version": "1.7.2",
-  "buildNumber": 208,
+  "version": "1.7.3",
+  "buildNumber": 209,
   "releasedAt": "2026-12-29",
-  "title": "CineEcho v1.7.2（双处 TTS 音频残留泄漏 Bug 修复/掌握度诊断防溢出/语料与笔记全触觉无障碍 & 588/588 全绿）",
+  "title": "CineEcho v1.7.3（词单电台与金句连播 TTS 泄漏修复/闪卡 5 处双震清零/全字段忽略大小写检索/仿写卡片模块化拆分 & 592/592 全绿）",
   "notes": [
-    "【真实音频泄漏 Bug 修复：关联表达连播】`RelatedVocabStrip.dispose` 补齐 `NativeCineBridge.stopSpeak()`，关闭词卡弹窗时立刻中止后台朗读，并补全语速/连播按钮 `Tooltip` 与 `selectionClick`。",
-    "【真实音频泄漏 Bug 修复：语料闪卡自动磨耳】`LexiconPage.dispose` 在自动磨耳运行中离开页面时即时中止 TTS，消除后台残留发音。",
-    "【掌握度诊断面板防溢出重构】`showClipMasterySheet` 升级 `isScrollControlled: true` + `SafeArea` + `SingleChildScrollView`，小屏与横屏展示 5 枚快捷操作按钮零溢出。",
-    "【语料中心无障碍 Tooltip 与全操作触觉闭环】补全顶栏资产胶囊、重置计数按钮无障碍提示，以及翻牌、书签、删除词卡/仿写句的分级触觉反馈。",
-    "【精听笔记与主推海报卡引擎化】新增 `cinema_v1_notes_engine.dart` 统一驱动打卡分享卡、ISO 日期标签与 2026/2025 年份徽标，主推卡 WPM 与掌握度补齐等宽数字防抖动。",
-    "【4 项单元测试推升至 588/588 全绿】`core_kit` 达 562/562，全仓 524 档零告警零架构违规，三架构签名双端发布校验通过。"
+    "【双处 TTS 音频残留泄漏彻底根除】`ExpressionBankView` 停止连播/切换页签与 `ImitationNotebookView` 离开页面时同步触发 `NativeCineBridge.stopSpeak()`。",
+    "【闪卡快刷 5 处双震微 Bug 清零】移除翻牌、揭晓挖空、评分（还需巩固/记住了）与返回全部词卡的重复触觉触发，并统一复制双语例句为全站标准 `mediumImpact`。",
+    "【语料与句库全字段忽略大小写检索】新增 `matchesLexiconSearchText`，修复中英混排释义（如 VIP/AI/CEO）大小写敏感漏检问题。",
+    "【模块化拆分 `ImitationEntryCard`】从 `imitation_notebook_view.dart` 自然拆出独立仿写句卡片组件，保持全仓 `ARCH005` 优雅规模。",
+    "【「我的」英雄档案无障碍 Tooltip 与等宽数字】为版本胶囊与每日目标条补齐无障碍提示，并为 XP 与版本号启用 `FontFeature.tabularFigures()`。",
+    "【4 项单元测试推升至 592/592 全绿】新增 `cinema_v1_sprint_engine.dart`，`core_kit` 达 566/566，三架构签名双端发布校验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "647683BB488F87846A1487880F8992518ADF02A6B832699119E4A643B59E32CA",
+      "sha256": "675FB3A2C41FFE5A4145BCD4ADE23E1B9A47D1CBDE56970A031E1AC1051C3FF4",
       "sizeBytes": 25628286
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "1EBF6C5ED77F33D4E3B1B4F8C8AC3F6078D6567FA86C5D684356D90A6F1C9B5E",
+      "sha256": "53D257988114A9C5210D6C8BF411FD312A8E1E0D0186A262B44116D551359071",
       "sizeBytes": 23747244
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "25F5F303E95D1005139C8155BB228EE25B5D5090C3F8577C23F49B6FF1866E01",
+      "sha256": "05A3F72C4454ACF25F46F05D6943F3C5ED7750F71FD920C1F544FE31573C4752",
       "sizeBytes": 27126969
     }
   }
