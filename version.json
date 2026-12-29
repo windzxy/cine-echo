@@ -1,31 +1,31 @@
 {
-  "version": "1.10.3",
-  "buildNumber": 224,
+  "version": "1.10.4",
+  "buildNumber": 225,
   "releasedAt": "2026-12-29",
-  "title": "CineEcho v1.10.3（拍手节奏卡原片+TTS双播撞音根治/从句拆解·本片闪卡·语法透视镜TTS隔离与口音透传 & 652/652 全绿）",
+  "title": "CineEcho v1.10.4（Watchish直连防TTS撞音与口音透传/情绪教练并发竞态根治/词汇透视实时同步已藏状态与防空崩/连读密度雷达加固 & 656/656 全绿）",
   "notes": [
-    "【全新从句拆解与精背闪卡纯逻辑引擎】新增 `cinema_v1_syntax_engine.dart` 与 4 项单元测试，全工作区达 `9+626+13+4 = 652` 项测试一次全绿，全仓 558 档零告警零架构违规。",
-    "【重大音频碰撞修复——重音拍手节奏卡】根治 `RhythmBeatSheet` 点按喇叭同时触发原片 MP4 + TTS 叠音撞车缺陷，拆分为独立「TTS 节奏慢读」与「停播并跳转原片播放」双按钮，补齐 `dispose()` 停播与空态视图。",
-    "【真实 TTS 泄漏与音频隔离修复——长难句从句拆解工坊】`ClauseTreeSheet` 补齐 `dispose()` 离场停播，跳转原片播本句前自动终止 TTS，补齐筛选空态与引擎化标题。",
-    "【真实跨卡串音修复——本片黄金精背闪卡】`ClipFlashcardsSheet` 补齐 `dispose()`，并在切卡、评级、洗牌、重置与跳转原片时即刻停播上一张闪卡 TTS，杜绝跨卡叠音。",
-    "【真实口音遗漏与泄漏修复——电影语法结构透视镜】`StudioImmersiveShell` 补齐透传 `accentLocale` 至 `GrammarXraySheet`；补齐 `dispose()`、跳原片前停播 TTS 与无结果空态。",
-    "【三架构正式签名双端发布 & 本机自动零膨胀】云端 81.71.96.14:81 与 GitHub 不可变标签 v1.10.3 全链路核验通过。"
+    "【全新跨端直连与透视纯逻辑引擎】新增 `cinema_v1_handoff_engine.dart` 与 4 项单元测试，全工作区达 `9+630+13+4 = 656` 项测试一次全绿，全仓 560 档零告警零架构违规。",
+    "【真实 Watchish 联动防撞音 & 口音透传修复——原片直连弹窗】`WatchishHandoffSheet` 接收 `accentLocale`（替代硬编码 `en-US`），补齐 `dispose()` 与跳往 Watchish 正片／详情／搜索前自动停播 TTS，彻底消除跳转后双音频撞车。",
+    "【真实并发竞态与 TTS 泄漏修复——情绪语调演绎教练】`ToneEmotionCoachSheet` 引入 `_compareToken` 贯穿「示范→实战」连播与 `dispose()` 停播，切戏感、切句号或单听时立即中止旧连播队列。",
+    "【真实状态同步与防崩修复——词汇分级透视镜】`VocabTierXraySheet` 补齐 `dispose()` 停播、守卫空台词切片防 `StateError` 崩溃，并实时同步个人词库已藏 C1 词对勾与准确计数。",
+    "【真实口音遗漏与泄漏修复——连读弱读密度雷达】`StudioImmersiveShell` 补齐透传 `accentLocale` 至 `LinkingDensitySheet`，升级有状态组件补齐 `dispose()`、跳原片前停播 TTS 与无热点句空态。",
+    "【三架构正式签名双端发布 & 本机自动零膨胀】云端 81.71.96.14:81 与 GitHub 不可变标签 v1.10.4 全链路核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "13F5AA489971660357E708071C2050D04F04EA70108A2ADB747CAA0476CF96B8",
-      "sizeBytes": 25759498
+      "sha256": "3F460EA0544B8E382CD268C484F6E80ADC1F36A239FD0E1443EF36CCBB64E679",
+      "sizeBytes": 25759558
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "2C2342F59B3AD287C9DCB7B64F250CD5AFF835D2146CBEFEB43BDE6A40C12511",
-      "sizeBytes": 23780156
+      "sha256": "F8252151B1CA864960D2EA4B766A9BD6941A70FDAD15738A82A344822DEA674B",
+      "sizeBytes": 23780216
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "796D8D16FB3AE7AF0EBBF52D32C97CA23BE708B719A45D6445DE61A613C65F9C",
-      "sizeBytes": 27127113
+      "sha256": "C9FEFE89DFCC4F60C3D60266D5C763CCADAD293F873BAC0B4EF092103793CE95",
+      "sizeBytes": 27127173
     }
   }
 }
