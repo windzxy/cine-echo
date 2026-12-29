@@ -1,30 +1,30 @@
 {
-  "version": "1.8.4",
-  "buildNumber": 215,
+  "version": "1.9.0",
+  "buildNumber": 216,
   "releasedAt": "2026-12-29",
-  "title": "CineEcho v1.8.4（离线缓存完整校验与防空文件名/OTA 防重复点击/Watchish 热更新深链/通勤电台防溢出与 SRT 试听 TTS 清理 & 616/616 全绿）",
+  "title": "CineEcho v1.9.0 大里程碑版（跨越 620/620 自动化测试大关/片库 8 处父子双震清零/全字段忽略大小写检索/通关庆祝与微习惯防溢出及 TTS 清理）",
   "notes": [
-    "【真实缓存 Bug 修复——安全文件名防覆盖 & 截断残缺包拦截】新增 `sanitizeClipCacheFileStem` 与 `validateDownloadedMediaSize`，防纯中文/符号 ID 清洗为空互相覆盖，并在 `ClipCacheNotifier` 严格校验下载字节完整性防残缺 MP4 入库。",
-    "【真实 OTA 防重修复——防双击重下中断】`AppUpdateNotifier.downloadAndInstall` 补齐 `downloading` 防重守卫，并在下载成功后回报 `CineMirrorResolver.reportSuccess` 复用最快镜像。",
-    "【真实深链与反馈修复——Watchish 筛选热同步 & 批量缓存精准提示】`TheaterLibraryPage` 补齐 `didUpdateWidget` 实时响应外部 Watchish/搜索深链；批量缓存区分平台不支持/网络失败/部分成功，不再误报非 Android。",
-    "【真实布局与 TTS 清理修复——通勤磨耳电台防溢出 & SRT 试听防泄漏】`CommuteRadioSheet` 接入 `SafeArea + SingleChildScrollView` 与休眠倒计时重启；`ImportSrtDialog` 补齐 `dispose` 停播 TTS 与双击防重提交锁。",
-    "【影院双栏与检索全精修 & 616/616 全绿】修复 `TheaterMasterPane` 中英混合台词检索大小写漏检，独立拆分 `TheaterEmptyPreview` 补齐双栏全按钮触觉，新增 `cinema_v1_cache_engine.dart` 与 4 项单测，全仓 540 档零告警零违规。",
-    "【三架构正式签名双端发布 & 本机自动零膨胀】云端 81.71.96.14:81 与 GitHub 不可变标签 v1.8.4 全链路 Range 206 核验通过。"
+    "【突破 620/620 自动化测试大里程碑】新增 `cinema_v1_habit_engine.dart` 与 4 项单元测试，全工作区达 `9+594+13+4 = 620` 项测试一次全绿，全仓 542 档零告警零架构违规。",
+    "【真实检索 Bug 修复——影院片库中英混合词卡与字幕全字段忽略大小写】`TheaterFilterStrip` 接入 `matchesCaseInsensitiveClipQuery`，彻底解决搜 `vip/ai/ceo` 漏检中文字段内大写英文词。",
+    "【真实触觉精修——彻底清零片库筛选与盲盒开练 8 处父子双震】移除 `TheaterFilterStrip`（6 处）与 `DailyHabitRingBanner`（2 处）与父回调重叠的重复震动，交互干脆利落。",
+    "【真实口音与音频泄漏修复——通关庆祝卡口音透传 + 关闭自动停播 TTS】`showClipMasteredSnackBar` 透传用户 `accentLocale`、防小屏/横屏溢出滚动，并在关闭弹窗时自动停止片尾金句朗读。",
+    "【今日影语与微习惯弹窗双加固】`DailyQuoteCard` 离开页面自动清理试听 TTS；`DailyHabitRingBanner` 详情弹窗接入安全滚动与等宽数字排布。",
+    "【三架构正式签名双端发布 & 本机自动零膨胀】云端 81.71.96.14:81 与 GitHub 不可变标签 v1.9.0 全链路 Range 206 核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "2C99651E884B1644BBDC806CF22292B0EA6AE8496ECD34914C2E4BF55BECD1E1",
+      "sha256": "8D27770069210276A7EE5A0F2241542448C48DE72A6D604CDC6FDC059487EF68",
       "sizeBytes": 25628282
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "350F0E28360607B8438806A21E26E476E6895D00C1BCD2617429EDEAD94D7D1B",
+      "sha256": "22D9104E9951D298AAEE7E9EFAA4ACBB7D8764C1EB81BCDEBF7618C728EA92A7",
       "sizeBytes": 23747244
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "3B78582C555D6B3717D0BF982953A77A74E78E5F4E9235AEB06E57A7FFC8EB77",
+      "sha256": "64DB1E2CBA4F67E5146F0414C941ADB296616780EE3ECEDFDD90C0761E25EEF0",
       "sizeBytes": 27126969
     }
   }
