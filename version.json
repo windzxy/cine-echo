@@ -1,30 +1,30 @@
 {
-  "version": "1.5.4",
-  "buildNumber": 200,
+  "version": "1.6.0",
+  "buildNumber": 201,
   "releasedAt": "2026-12-29",
-  "title": "CineEcho v1.5.4（Build #200！全站 100% 弹窗导出确认震感收官统一/11 座个人成长弹层精修 & 556/556 全绿）",
+  "title": "CineEcho v1.6.0 里程碑版（睡前定时器即时反馈/自适应壳层与错误重试触觉闭环/工坊 Watchish 顶栏精修 & 560/560 里程碑全绿）",
   "notes": [
-    "【全站 100% 弹窗导出确认震感收官统一】完成个人成长中心最后 11 座弹层（名人堂、热力墙、CEFR 矩阵、里程碑、语速测评、30 天热力护盾、7 天课表、配置体检、语音档案、奖杯陈列、本周效率）全量升级 `mediumImpact`，全 App 剪贴板导出手感 100% 统一零遗漏。",
-    "【全套可测 v1.5.4 个人成长收官引擎】新增 `computeLibraryWallHeader`、`computeMilestoneTimelineHeader`、`computeWeeklyPlanSubtitle` 与 `computeVoiceDiaryHeader`。",
-    "【4 大成长面板标题与副标题引擎化】全库热力墙、成长里程碑、7 天精听课表与语音档案室接入纯函数安全裁剪统计，杜绝异常边界显示。",
-    "【语速测评与连胜护盾交互触觉闭环】「换句试听」与「继续保持连胜」关闭按钮补齐清脆 `selectionClick` 触觉。",
-    "【全仓 508 档零架构违规 & 556/556 自动化测试一次全绿】`core_kit` 达 530/530，全 7 个工作区包零分析告警。",
-    "【Android Build #200 三架构正式签名双端发布】云端 81.71.96.14:81 与 GitHub 不可变标签 v1.5.4 全链路 Range 206 核验通过，本机仅留最新版 APK。"
+    "【标准 SemVer 里程碑 v1.6.0 & 560/560 自动化测试达成】跨过 560 项自动化单元测试里程碑（9+534+13+4），全仓 510 档零架构违规、全 7 包零告警。",
+    "【睡前定时精听即时视觉与结束触觉】`StudioSleepTimerController.cycle` 每次切换档位即时弹出明确提示（`⏱ 睡前定时已开启：N 分钟后自动暂停播放` / `已关闭`），计时结束自动暂停同步触发 `lightImpact`。",
+    "【自适应全屏沉浸壳层触觉闭环】`AdaptiveFullscreenStage.immersive` 返回按钮补齐清脆 `selectionClick` 触觉反馈。",
+    "【全局错误状态与窗口断点组件升级】`AppErrorState` 错误码接入 `computeErrorStateCodeLabel`、「重新加载」补齐 `lightImpact`；`WindowAdaptiveBadge` 接入 `computeWindowAdaptiveBadgeLabel`。",
+    "【影院工坊顶栏 Watchish 直达 Pro 升级】悬停提示抽离至 `computeStudioWatchishTooltip`，点击直达 Watchish 起播原片补齐 `lightImpact`。",
+    "【三架构正式签名双端发布 & 本机自动零膨胀】云端 81.71.96.14:81 与 GitHub 不可变标签 v1.6.0 全链路 Range 206 核验通过，本机仅留最新版 APK。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "96947F0F45B4449035A37A96D096A1790A33DB0DD6F8E8B135FFB891B5D33B78",
+      "sha256": "6B18BEC0478DBD4B9713BF884D748C53915AD0853A329DC2DB545FBF01A1F08F",
       "sizeBytes": 25628282
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "C7A7FC2C27E488F6FCDC20A2F41B513A40262F138765F2F777786723F688FB35",
-      "sizeBytes": 23714472
+      "sha256": "B646058D7EDEC0349C54D9EDEF06462EE3BFA439ACC6290961EA55203AEAAB29",
+      "sizeBytes": 23714476
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "6A4EFCDC5C810D10B08ECA9C92761C7D5E29BA8547577ECF3C8F7F6C34779D7C",
+      "sha256": "67DFFCB39E3013304602C85380CE7FA9F0E9084967D12D403395B03C9BB72FCA",
       "sizeBytes": 27126969
     }
   }
