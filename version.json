@@ -1,31 +1,31 @@
 {
-  "version": "1.12.0",
-  "buildNumber": 231,
+  "version": "1.12.1",
+  "buildNumber": 232,
   "releasedAt": "2026-12-29",
-  "title": "CineEcho v1.12.0 大里程碑版（跨越 680/680 自动化测试大关/四大连播口语场馆双循环并发竞态与TTS泄漏全面根治/全软键盘适配与空态精修）",
+  "title": "CineEcho v1.12.1（词库四大收官场馆全面加固/三词短语双循环竞态与片单跳播串音根治/多义词与委婉否定软键盘防遮挡与684/684全绿）",
   "notes": [
-    "【突破 680/680 自动化测试大里程碑】新增 `cinema_v1_sequence_engine.dart` 与 4 项单元测试，全工作区达 `9+654+13+4 = 680` 项测试一次全绿，全仓 572 档零告警零架构违规。",
-    "【真实双循环竞态与软键盘防遮挡修复——口语连接词与过渡金句】`DiscourseMarkersSheet` 引入 `_seqToken` 根治停启双循环并发与离场/切类残留 TTS，叠加软键盘安全底距与搜索空态。",
-    "【真实双循环竞态与软键盘防遮挡修复——雅思/面试高分口语起手式】`ExamStartersSheet` 引入 `_seqToken` 隔离全组连播与点卡直听／切换场景，补齐 `dispose()` 停播、软键盘底距与空态视图。",
-    "【真实双循环竞态、TTS 泄漏与无障碍补齐——美英剧灵魂语气助词库】`InterjectionsSheet` 引入 `_seqToken` 根治连播竞态、补齐 `dispose()` 停播、朗读/复制 Tooltip、软键盘底距与空态。",
-    "【真实双循环竞态与软键盘防遮挡修复——4 大生活场景英语应急锦囊】`SurvivalScenariosSheet` 引入 `_seqToken` 隔离连播与点击揭晓、补齐停播 TTS、软键盘底距与全界面等宽数字精排。",
-    "【三架构正式签名双端发布 & 本机自动零膨胀】云端 81.71.96.14:81 与 GitHub 不可变标签 v1.12.0 全链路核验通过。"
+    "【684/684 自动化测试全绿】新增 `cinema_v1_phrasal_engine.dart` 与 4 项单元测试，全工作区达 `9+658+13+4 = 684` 项测试一次全绿，全仓 574 档零告警零架构违规。",
+    "【真实双循环竞态与软键盘防遮挡修复——三词地道短语库】`ThreeWordPhrasalSheet` 引入 `_seqToken` 彻底根治停启双循环并发竞态与离场/点听残留 TTS，叠加软键盘安全底距与 `AppEmptyState`。",
+    "【真实片单跳播串音与批量连播诚实计数修复——按片单精读词卡库】`ClipVocabBrowserSheet` 补齐 `dispose()` 与跳回影院前 `stopSpeak()` 杜绝 TTS 与 MP4 原片串音，并以 `formatClipVocabBatchPlayLabel` 精准展示实播数量，补齐软键盘底距与空态。",
+    "【真实 TTS 泄漏与软键盘防遮挡修复——熟词僻义多义词库】`PolysemySheet` 补齐 `dispose()` 自动停播 TTS、软键盘底部内边距、`AppEmptyState` 空态视图与 `formatPolysemyHeader` 等宽数字计数。",
+    "【真实 TTS 泄漏与软键盘防遮挡修复——委婉否定表达馆】`SubtleNegationSheet` 补齐 `dispose()` 自动停播 TTS、软键盘安全底距、搜索空态视图与 `formatSubtleNegationHeader` 等宽数字精排。",
+    "【三架构正式签名双端发布 & 本机自动零膨胀】云端 81.71.96.14:81 与 GitHub 不可变标签 v1.12.1 全链路核验通过。"
   ],
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-arm64-v8a-release.apk",
-      "sha256": "A2F7710729A56BE77A97346EDBB10749B19D339256BA990D2D3BE0647E295B8F",
+      "sha256": "01BA4718A31F5304342D4C4D0744D12A42385929DCD48FCB8ADD626132BE2814",
       "sizeBytes": 25759558
     },
     "armeabi-v7a": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-armeabi-v7a-release.apk",
-      "sha256": "55CEF1A2A6403D95E0B9E6E8590BEC361612C2BB4FB31E162E6E8E859F364811",
-      "sizeBytes": 23780216
+      "sha256": "1FBB825A48C15C3DFD57F5CF7A0B573A179BF94BDE3B76942918DD512C4D31E4",
+      "sizeBytes": 23796596
     },
     "x86_64": {
       "url": "https://github.com/windzxy/cine-echo/raw/main/CineEcho-x86_64-release.apk",
-      "sha256": "7A79466DD7FA6A1398486A4EBDAE886E4B36F3822AB08A94E29D7C3E1D2E8C8B",
-      "sizeBytes": 27127173
+      "sha256": "63B1B3B7F098188A90DCD95DAC59F761398B380CA9F403CD09DD2F175F72921D",
+      "sizeBytes": 27192709
     }
   }
 }
